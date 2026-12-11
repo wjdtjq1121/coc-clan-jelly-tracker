@@ -3,7 +3,7 @@
 //
 // 환경 변수
 //   COC_API_TOKEN  developer.clashofclans.com 에서 만든 키 (필수)
-//   COC_API_BASE   기본값 https://proxy.royaleapi.dev/v1
+//   COC_API_BASE   기본값 https://cocproxy.royaleapi.dev/v1
 //                  (Actions 서버 IP가 매번 바뀌어서 고정 IP 프록시를 거쳐요.
 //                   키를 만들 때 허용 IP에 45.79.218.79 를 넣어야 해요.)
 
@@ -14,7 +14,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = path.join(ROOT, 'data');
 const TOKEN = process.env.COC_API_TOKEN;
-const BASE = (process.env.COC_API_BASE || 'https://proxy.royaleapi.dev/v1').replace(/\/$/, '');
+const BASE = (process.env.COC_API_BASE || 'https://cocproxy.royaleapi.dev/v1').replace(/\/$/, '');
 const CONCURRENCY = 6;
 const EVENT_KEEP_DAYS = 30;
 
