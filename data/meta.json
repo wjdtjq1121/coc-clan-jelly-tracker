@@ -1,16 +1,7 @@
 {
- "updatedAt": "2026-12-11T08:27:34.705Z",
- "clansOk": 0,
+ "updatedAt": "2026-12-11T08:28:54.667Z",
+ "clansOk": 8,
  "clansTotal": 8,
- "members": 0,
- "errors": [
-  "클랜 하리보: /clans/%232JQUQ2CPL: HTTP 403 accessDenied.invalidScope",
-  "클랜 젤리젤리: /clans/%232JL02Y00L: HTTP 403 accessDenied.invalidScope",
-  "클랜 Team SunnySide: /clans/%232GRCVJQ2C: HTTP 403 accessDenied.invalidScope",
-  "클랜 전설: /clans/%232G0Q00Y8Y: HTTP 403 accessDenied.invalidScope",
-  "클랜 왕꿈틀이: /clans/%232RVVU0PQR: HTTP 403 accessDenied.invalidScope",
-  "클랜 대구: /clans/%239JP888QL: HTTP 403 accessDenied.invalidScope",
-  "클랜 마이구미: /clans/%232R8G098CP: HTTP 403 accessDenied.invalidScope",
-  "클랜 유니콘: /clans/%232G9LQG029: HTTP 403 accessDenied.invalidScope"
- ]
+ "members": 161,
+ "errors": []
 }

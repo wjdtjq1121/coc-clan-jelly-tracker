@@ -2,41 +2,97 @@
  {
   "tag": "#2JL02Y00L",
   "name": "젤리젤리",
-  "color": "#A78BFA"
+  "color": "#A78BFA",
+  "level": 21,
+  "members": 40,
+  "warLeague": "Champion League II",
+  "capitalLeague": "Champion League I",
+  "warLogPublic": false,
+  "warWins": 93,
+  "badge": "https://api-assets.clashofclans.com/badges/70/9VWeGlDarwg69s2Sm8KDiu-RCLQeP3_CAeiKxjDtNO8.png"
  },
  {
   "tag": "#2JQUQ2CPL",
   "name": "하리보",
-  "color": "#00F0FF"
+  "color": "#00F0FF",
+  "level": 17,
+  "members": 43,
+  "warLeague": "Champion League III",
+  "capitalLeague": "Champion League II",
+  "warLogPublic": true,
+  "warWins": 54,
+  "badge": "https://api-assets.clashofclans.com/badges/70/T1VJQX5AbBcBxaK9xJ6MZwisLDhMcmbhMh8Nbdl0q0w.png"
  },
  {
   "tag": "#2GRCVJQ2C",
   "name": "Team SunnySide",
-  "color": "#F472B6"
+  "color": "#F472B6",
+  "level": 19,
+  "members": 31,
+  "warLeague": "Champion League III",
+  "capitalLeague": "Master League II",
+  "warLogPublic": true,
+  "warWins": 78,
+  "badge": "https://api-assets.clashofclans.com/badges/70/aLO7GMF0he-qQJy4RkYn0AXj0YsS9ud788MfzFZlf08.png"
  },
  {
   "tag": "#2G0Q00Y8Y",
   "name": "전설",
-  "color": "#4ADE80"
+  "color": "#4ADE80",
+  "level": 13,
+  "members": 5,
+  "warLeague": "Master League III",
+  "capitalLeague": "Unranked",
+  "warLogPublic": true,
+  "warWins": 58,
+  "badge": "https://api-assets.clashofclans.com/badges/70/gYlJqUmKfajHSBXI7dWGqW2asU5ttdXBUsrgGE8AYuA.png"
  },
  {
   "tag": "#2RVVU0PQR",
   "name": "왕꿈틀이",
-  "color": "#FB923C"
+  "color": "#FB923C",
+  "level": 7,
+  "members": 11,
+  "warLeague": "Master League II",
+  "capitalLeague": "Unranked",
+  "warLogPublic": true,
+  "warWins": 0,
+  "badge": "https://api-assets.clashofclans.com/badges/70/Q6YhVl9faz4xjhJh9GydtHBrGYQCVm61PVfKXqRFuyg.png"
  },
  {
   "tag": "#9JP888QL",
   "name": "대구",
-  "color": "#60A5FA"
+  "color": "#60A5FA",
+  "level": 10,
+  "members": 2,
+  "warLeague": "Gold League II",
+  "capitalLeague": "Unranked",
+  "warLogPublic": true,
+  "warWins": 150,
+  "badge": "https://api-assets.clashofclans.com/badges/70/b40Uyr0ummyQRX3TuurLLul0iREloJJZeJFBm2ZYICA.png"
  },
  {
   "tag": "#2R8G098CP",
   "name": "마이구미",
-  "color": "#FACC15"
+  "color": "#FACC15",
+  "level": 13,
+  "members": 26,
+  "warLeague": "Master League I",
+  "capitalLeague": "Gold League II",
+  "warLogPublic": true,
+  "warWins": 37,
+  "badge": "https://api-assets.clashofclans.com/badges/70/7CNWRPzKpkF9diXJ7wJQ7Lq6GOPHHnK4FD6lCZ4rDuo.png"
  },
  {
   "tag": "#2G9LQG029",
   "name": "유니콘",
-  "color": "#E879F9"
+  "color": "#E879F9",
+  "level": 6,
+  "members": 3,
+  "warLeague": "Master League III",
+  "capitalLeague": "Unranked",
+  "warLogPublic": true,
+  "warWins": 22,
+  "badge": "https://api-assets.clashofclans.com/badges/70/cjTvwCTCok_-NCvMZCRugrlHixNsXrPmvZZ-ylZtLNQ.png"
  }
 ]

@@ -1,1 +1,167 @@
-{}
+{
+ "#2JL02Y00L": {
+  "state": "ongoing",
+  "startTime": "2026-12-11T07:00:00.000Z",
+  "endTime": "2026-12-14T07:00:00.000Z",
+  "members": []
+ },
+ "#2GRCVJQ2C": {
+  "state": "ongoing",
+  "startTime": "2026-12-11T07:00:00.000Z",
+  "endTime": "2026-12-14T07:00:00.000Z",
+  "members": []
+ },
+ "#2JQUQ2CPL": {
+  "state": "ongoing",
+  "startTime": "2026-12-11T07:00:00.000Z",
+  "endTime": "2026-12-14T07:00:00.000Z",
+  "members": [
+   {
+    "tag": "#9J2JQUGP",
+    "name": "졸렬BoY",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#R282YVGRJ",
+    "name": "또히낭군",
+    "attacks": 6,
+    "limit": 6
+   }
+  ]
+ },
+ "#2G0Q00Y8Y": {
+  "state": "ended",
+  "startTime": "2026-11-27T07:00:00.000Z",
+  "endTime": "2026-11-30T07:00:00.000Z",
+  "members": []
+ },
+ "#2RVVU0PQR": {
+  "state": "ended",
+  "startTime": "2026-12-04T07:00:00.000Z",
+  "endTime": "2026-12-07T07:00:00.000Z",
+  "members": [
+   {
+    "tag": "#UVL2GJ89",
+    "name": "Dok2 Gonzo",
+    "attacks": 6,
+    "limit": 6
+   }
+  ]
+ },
+ "#2R8G098CP": {
+  "state": "ended",
+  "startTime": "2026-12-04T07:00:00.000Z",
+  "endTime": "2026-12-07T07:00:00.000Z",
+  "members": [
+   {
+    "tag": "#G8RR280QP",
+    "name": "트리플리99",
+    "attacks": 4,
+    "limit": 6
+   },
+   {
+    "tag": "#QUPUUGR8J",
+    "name": "홍이5호",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#8PGU29YR2",
+    "name": "홍이3호",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#QJYLLR9QC",
+    "name": "마파두부",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#QUCYCCQ00",
+    "name": "권기백",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#22J8Y09VL",
+    "name": "Alexio",
+    "attacks": 2,
+    "limit": 6
+   },
+   {
+    "tag": "#UJRJC0P2",
+    "name": "찐찐대장님",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#QV9U9Q08V",
+    "name": "장밀크",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#YYVU280R",
+    "name": "홍이1호",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#R2VPUJLLV",
+    "name": "홍이6호",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#2CQUVY00V",
+    "name": "홍이2호",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#L290QYR2Q",
+    "name": "우라공",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#290GQU0V2",
+    "name": "니니니",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#PP809RCVV",
+    "name": "홍이4호",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#LGLVG9GUR",
+    "name": "GangGang223",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#QRJPV8VCV",
+    "name": "ㅔㅔㅔㅔㅔ",
+    "attacks": 5,
+    "limit": 5
+   }
+  ]
+ },
+ "#2G9LQG029": {
+  "state": "ended",
+  "startTime": "2026-12-04T07:00:00.000Z",
+  "endTime": "2026-12-07T07:00:00.000Z",
+  "members": []
+ },
+ "#9JP888QL": {
+  "state": "ended",
+  "startTime": "2026-11-20T07:00:00.000Z",
+  "endTime": "2026-11-23T07:00:00.000Z",
+  "members": []
+ }
+}
