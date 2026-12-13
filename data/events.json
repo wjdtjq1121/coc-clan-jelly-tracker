@@ -162,5 +162,21 @@
   "name": "메기코코",
   "clanTag": "#2GRCVJQ2C",
   "th": 16
+ },
+ {
+  "type": "join",
+  "at": "2026-12-13T23:41:58.825Z",
+  "tag": "#RP9CLUGUQ",
+  "name": "니쿠",
+  "clanTag": "#2JQUQ2CPL",
+  "th": 3
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-13T23:41:58.825Z",
+  "tag": "#20CL0GVGC",
+  "name": "joon",
+  "clanTag": "#2GRCVJQ2C",
+  "th": 19
  }
 ]
