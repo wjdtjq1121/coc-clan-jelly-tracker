@@ -19,6 +19,7 @@ async function req(path, { method = 'GET', body } = {}) {
   const { url, key } = cfg();
   const res = await fetch(`${url}/rest/v1/${path}`, {
     method,
+    cache: 'no-store',
     headers: { apikey: key, 'Content-Type': 'application/json', Accept: 'application/json' },
     body: body ? JSON.stringify(body) : undefined,
   });

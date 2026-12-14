@@ -11,6 +11,7 @@ const shiftMonth = (s, d) => {
 
 const ui = { season: null };
 
+// 명단 모델: clan 이 있으면 그 클랜 주전, null 이면 후보
 export default async function roster(root) {
   ui.season ||= targetSeason();
   const season = ui.season;
@@ -42,13 +43,70 @@ export default async function roster(root) {
   const cands = [...buildCandidates(prevSeason), ...extra];
   const candBy = Object.fromEntries(cands.map((c) => [c.tag, c]));
   const rosterClans = (store.config.roster?.clans || []).map((r) => ({ ...r, clan: store.clanByTag[r.tag] }));
+  const rosterTags = new Set(rosterClans.map((r) => r.tag));
 
   // 작업용 명단: 저장본이 있으면 저장본, 없으면 자동 추천
   const fromSaved = () =>
-    saved.map((r) => ({ tag: r.player_tag, name: r.player_name, clan: r.clan_tag, position: r.position, order: r.sort_order, reason: candBy[r.player_tag]?.reason || r.reason }));
-  let plan = saved.length ? fromSaved() : recommend(cands, votes);
-  let dirty = false;
+    saved.map((r) => ({
+      tag: r.player_tag,
+      name: r.player_name,
+      clan: r.position === 'main' && rosterTags.has(r.clan_tag) ? r.clan_tag : null,
+      order: r.sort_order,
+      reason: candBy[r.player_tag]?.reason || r.reason,
+    }));
+  const fromRecommend = () => recommend(cands, votes).map((p) => ({ tag: p.tag, name: p.name, clan: p.clan, order: p.order, reason: p.reason }));
+  let plan = saved.length ? fromSaved() : fromRecommend();
   let msg = '';
+
+  // ---------- 자동 저장 ----------
+  const save = { state: saved.length ? 'saved' : 'unsaved', at: saved[0]?.updated_at || null, inflight: null, again: false };
+  async function persist() {
+    if (!admin.ok) return;
+    if (save.inflight) {
+      save.again = true;
+      return save.inflight;
+    }
+    save.state = 'saving';
+    drawStatus();
+    const rows = [...plan]
+      .sort((a, b) => a.order - b.order)
+      .map((p, i) => ({ tag: p.tag, name: p.name, clan: p.clan, position: p.clan ? 'main' : 'sub', order: i + 1, reason: candBy[p.tag]?.reason || p.reason }));
+    save.inflight = adminCall(() => saveRoster(season, rows))
+      .then(() => {
+        save.state = 'saved';
+        save.at = new Date().toISOString();
+      })
+      .catch((err) => {
+        save.state = 'error';
+        msg = `저장 실패: ${err.message}`;
+      })
+      .finally(() => {
+        save.inflight = null;
+        drawStatus();
+        if (save.again) {
+          save.again = false;
+          persist();
+        } else if (save.state === 'error') draw();
+      });
+    return save.inflight;
+  }
+  const changed = () => {
+    msg = '';
+    draw();
+    persist();
+  };
+
+  const statusHtml = () =>
+    ({
+      saving: '<b class="stat-warn">저장 중…</b>',
+      saved: `<span class="stat-good">저장됨</span> <span class="muted">(${timeAgo(save.at)})</span>`,
+      unsaved: '<b class="stat-warn">자동 추천 (아직 저장 안 함)</b>',
+      error: '<b class="stat-bad">저장 실패 · 저장 버튼으로 다시 시도해 주세요</b>',
+    })[save.state];
+  function drawStatus() {
+    const el = root.querySelector('#save-status');
+    if (el) el.innerHTML = statusHtml();
+  }
 
   const inPlan = () => new Set(plan.map((p) => p.tag));
 
@@ -58,7 +116,11 @@ export default async function roster(root) {
     const v = votes[p.tag]?.vote;
     const warn = v === 'out' ? '<span class="badge badge-out">불참인데 배정</span>' : !v ? '<span class="badge">미응답</span>' : '';
     const gone = !m ? (isManualTag(p.tag) ? '<span class="badge badge-new">수동 추가</span>' : '<span class="badge badge-out">연합에 없음</span>') : '';
-    const clanOpts = [...rosterClans.map((r) => [r.tag, r.clan?.name || r.tag]), ['', '후보 (클랜 미정)'], ['__remove', '명단에서 빼기']]
+    const clanOpts = [
+      ...(p.clan ? [] : [['', '클랜 선택']]),
+      ...rosterClans.map((r) => [r.tag, r.clan?.name || r.tag]),
+      ['__remove', '명단에서 빼기'],
+    ]
       .map(([val, label]) => `<option value="${esc(val)}" ${val === (p.clan || '') ? 'selected' : ''}>${esc(label)}</option>`)
       .join('');
     return `<tr data-tag="${esc(p.tag)}" class="${c?.perfect ? 'row-perfect' : ''}">
@@ -67,7 +129,7 @@ export default async function roster(root) {
       <td>${m ? `<a href="#/me/${esc(tagPath(p.tag))}"><b>${esc(p.name)}</b></a>` : `<b>${esc(p.name)}</b>`} ${m && m.clanTag !== p.clan && p.clan ? `<small class="muted">현재 ${esc(store.clanByTag[m.clanTag]?.name || '')}</small>` : ''} ${warn}${gone}</td>
       <td class="reason">${esc(c?.reason || p.reason)}</td>
       ${editable ? `<td class="nowrap"><select data-field="clan" aria-label="${esc(p.name)} 배정 클랜">${clanOpts}</select>
-        ${p.clan ? `<select data-field="position" aria-label="${esc(p.name)} 포지션"><option value="main" ${p.position === 'main' ? 'selected' : ''}>주전</option><option value="sub" ${p.position === 'sub' ? 'selected' : ''}>후보</option></select>` : ''}</td>` : ''}
+        ${p.clan ? `<button type="button" class="btn btn-sm" data-sub>후보</button>` : ''}</td>` : ''}
     </tr>`;
   }
 
@@ -91,15 +153,14 @@ export default async function roster(root) {
     const outs = store.members.filter((m) => votes[m.tag]?.vote === 'out');
 
     const sections = rosterClans
-      .map((r) => section(`${clanChip(r.clan || { name: r.tag, color: '#888' })} 주전`, ordered.filter((p) => p.clan === r.tag && p.position === 'main'), r.size, editable))
+      .map((r) => section(`${clanChip(r.clan || { name: r.tag, color: '#888' })} 주전`, ordered.filter((p) => p.clan === r.tag), r.size, editable))
       .join('');
-    const subs = ordered.filter((p) => !p.clan || p.position === 'sub');
+    const subs = ordered.filter((p) => !p.clan);
 
     root.innerHTML = `
       <div class="page-head"><p class="eyebrow">// CWL · 명단 배정</p>
         <h1>${monthLabel(season)} 리그전 명단</h1>
-        <p class="muted">추천 기준: ${prevKey ? `${esc(prevKey.slice(0, 7))} 리그전 기록` : '지난 리그전 기록 없음'} · 참여 신청 ${inN}명 ·
-          ${saved.length ? `저장된 명단 (${timeAgo(saved[0].updated_at)} 저장)` : '<b class="stat-warn">자동 추천 (아직 저장 안 함)</b>'}${dirty ? ' · <b class="stat-warn">저장하지 않은 변경이 있어요</b>' : ''}</p>
+        <p class="muted">추천 기준: ${prevKey ? `${esc(prevKey.slice(0, 7))} 리그전 기록` : '지난 리그전 기록 없음'} · 참여 신청 ${inN}명 · <span id="save-status">${statusHtml()}</span></p>
       </div>
       <div class="filters">
         <button class="btn btn-ghost" id="prev">← ${monthLabel(shiftMonth(season, -1))}</button>
@@ -107,10 +168,10 @@ export default async function roster(root) {
         <span class="spacer"></span>
         <a class="btn btn-ghost" href="#/apply">참여 신청 페이지</a>
         <button class="btn" id="copy">텍스트 복사</button>
-        ${editable ? '<button class="btn" id="auto">자동 추천 다시 적용</button><button class="btn btn-primary" id="save">저장</button>' : ''}
+        ${editable ? '<button class="btn" id="auto">자동 추천 다시 적용</button><button class="btn" id="clear">비우기</button><button class="btn btn-primary" id="save">저장</button>' : ''}
       </div>
       ${msg ? `<p class="notice">${esc(msg)}</p>` : ''}
-      ${editable ? '' : '<p class="muted">보기 전용이에요. 배정을 바꾸려면 오른쪽 위 관리자 모드로 들어와 주세요.</p>'}
+      ${editable ? '<p class="muted">관리자 모드 · 바꾸면 바로 저장돼요.</p>' : '<p class="muted">보기 전용이에요. 배정을 바꾸려면 오른쪽 위 관리자 모드로 들어와 주세요.</p>'}
       <details class="panel rule"><summary>자동 추천 기준</summary>
         <ol>
           <li><b>지난달 리그전 7전 21★ 퍼펙트</b>는 무조건 맨 앞이에요. 그 안에서는 TH → 3성률 → 영웅 순.</li>
@@ -120,7 +181,7 @@ export default async function roster(root) {
         </ol></details>
       ${sections}
       ${section('후보', subs, null, editable)}
-      ${newVoters.length ? `<section class="panel"><header class="panel-head"><div><h2>명단에 없는 새 참여자</h2><p class="muted">저장 뒤에 참여를 누른 사람이에요.</p></div>${editable ? '<button class="btn" id="addnew">모두 후보로 추가</button>' : ''}</header>
+      ${newVoters.length ? `<section class="panel"><header class="panel-head"><div><h2>명단에 없는 새 참여자</h2><p class="muted">명단을 만든 뒤에 참여를 누른 사람이에요.</p></div>${editable ? '<button class="btn" id="addnew">모두 후보로 추가</button>' : ''}</header>
         <ul class="rows">${newVoters.map((c) => `<li>${thBadge(c.th)} <b>${esc(c.name)}</b><span class="muted reason">${esc(c.reason)}</span></li>`).join('')}</ul></section>` : ''}
       <details class="panel"><summary>미응답 ${noAnswer.length}명 · 불참 ${outs.length}명</summary>
         <ul class="rows">${[...noAnswer, ...outs]
@@ -131,54 +192,60 @@ export default async function roster(root) {
     bind();
   }
 
+  // 후보로 옮길 때는 후보 맨 아래로 보내요
+  const nextOrder = () => Math.max(0, ...plan.map((p) => p.order)) + 1;
+
   function bind() {
     root.querySelector('#prev').onclick = () => ((ui.season = shiftMonth(season, -1)), roster(root));
     root.querySelector('#next').onclick = () => ((ui.season = shiftMonth(season, 1)), roster(root));
     root.querySelector('#copy').onclick = copyText;
     if (!admin.ok) return;
     root.querySelector('#auto').onclick = () => {
-      if (dirty || saved.length) if (!confirm('지금 명단을 자동 추천으로 바꿀까요? 저장 전까지는 DB에 반영되지 않아요.')) return;
-      plan = recommend(cands, votes);
-      dirty = true;
-      msg = '자동 추천을 적용했어요. 확인하고 저장을 눌러 주세요.';
+      if (!confirm('지금 명단을 자동 추천으로 바꿀까요? 바로 저장돼요.')) return;
+      plan = fromRecommend();
+      changed();
+      msg = '자동 추천을 적용했어요.';
       draw();
     };
-    root.querySelector('#save').onclick = async (e) => {
-      e.target.disabled = true;
-      try {
-        const rows = [...plan].sort((a, b) => a.order - b.order).map((p, i) => ({ tag: p.tag, name: p.name, clan: p.clan, position: p.clan ? p.position : 'sub', order: i + 1, reason: candBy[p.tag]?.reason || p.reason }));
-        await adminCall(() => saveRoster(season, rows));
-        saved = await getRoster(season);
-        plan = fromSaved();
-        dirty = false;
-        msg = `저장했어요. (${rows.length}명)`;
-      } catch (err) {
-        msg = `저장 실패: ${err.message}`;
-      }
+    root.querySelector('#clear').onclick = () => {
+      if (!confirm('모든 멤버를 후보로 옮기고 팀 명단을 비울까요? 바로 저장돼요.')) return;
+      // 지금 명단 + 아직 명단에 없는 참여자까지 전부 후보로, 추천 순서대로
+      const planned = inPlan();
+      const rest = cands.filter((c) => votes[c.tag]?.vote === 'in' && !planned.has(c.tag)).sort(candidateCmp);
+      const all = [...plan.map((p) => ({ ...p, clan: null })), ...rest.map((c) => ({ tag: c.tag, name: c.name, clan: null, reason: c.reason }))];
+      all.sort((a, b) => {
+        const ca = candBy[a.tag];
+        const cb = candBy[b.tag];
+        return ca && cb ? candidateCmp(ca, cb) : ca ? -1 : cb ? 1 : 0;
+      });
+      plan = all.map((p, i) => ({ ...p, order: i + 1 }));
+      changed();
+      msg = '팀 명단을 비웠어요. 모든 멤버가 후보에 있어요.';
       draw();
     };
+    root.querySelector('#save').onclick = () => persist();
     root.querySelector('#addnew')?.addEventListener('click', () => {
       const planned = inPlan();
-      let order = Math.max(0, ...plan.map((p) => p.order));
+      let order = nextOrder() - 1;
       for (const c of cands.filter((c) => votes[c.tag]?.vote === 'in' && !planned.has(c.tag)).sort(candidateCmp))
-        plan.push({ tag: c.tag, name: c.name, clan: null, position: 'sub', order: ++order, reason: c.reason });
-      dirty = true;
-      draw();
+        plan.push({ tag: c.tag, name: c.name, clan: null, order: ++order, reason: c.reason });
+      changed();
     });
-    root.querySelectorAll('select[data-field]').forEach((sel) =>
+    root.querySelectorAll('select[data-field="clan"]').forEach((sel) =>
       sel.addEventListener('change', () => {
         const tag = sel.closest('[data-tag]').dataset.tag;
-        const p = plan.find((x) => x.tag === tag);
-        if (sel.dataset.field === 'clan') {
-          if (sel.value === '__remove') plan = plan.filter((x) => x.tag !== tag);
-          else {
-            p.clan = sel.value || null;
-            p.position = p.clan ? 'main' : 'sub';
-          }
-        } else p.position = sel.value;
-        dirty = true;
-        msg = '';
-        draw();
+        if (sel.value === '__remove') plan = plan.filter((x) => x.tag !== tag);
+        else if (sel.value) plan.find((x) => x.tag === tag).clan = sel.value;
+        else return;
+        changed();
+      }),
+    );
+    root.querySelectorAll('[data-sub]').forEach((b) =>
+      b.addEventListener('click', () => {
+        const p = plan.find((x) => x.tag === b.closest('[data-tag]').dataset.tag);
+        p.clan = null;
+        p.order = nextOrder();
+        changed();
       }),
     );
     root.querySelectorAll('[data-setvote]').forEach((b) =>
@@ -201,12 +268,12 @@ export default async function roster(root) {
     const ordered = [...plan].sort((a, b) => a.order - b.order);
     const lines = [`📋 ${monthLabel(season)} 리그전 명단`, ''];
     for (const r of rosterClans) {
-      const list = ordered.filter((p) => p.clan === r.tag && p.position === 'main');
+      const list = ordered.filter((p) => p.clan === r.tag);
       lines.push(`[${r.clan?.name || r.tag}] ${list.length}/${r.size}명`);
       list.forEach((p, i) => lines.push(`${i + 1}. ${p.name} (TH${store.memberByTag[p.tag]?.th ?? '?'})`));
       lines.push('');
     }
-    const subs = ordered.filter((p) => !p.clan || p.position === 'sub');
+    const subs = ordered.filter((p) => !p.clan);
     if (subs.length) lines.push(`후보: ${subs.map((p) => p.name).join(', ')}`);
     try {
       await navigator.clipboard.writeText(lines.join('\n'));
@@ -219,8 +286,5 @@ export default async function roster(root) {
 
   const off = onAdminChange(() => draw());
   draw();
-  return () => {
-    off();
-    if (dirty) msg = '';
-  };
+  return () => off();
 }
