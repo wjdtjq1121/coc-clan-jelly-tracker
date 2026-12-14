@@ -8,6 +8,7 @@ import league from './pages/league.js';
 import me from './pages/me.js';
 import apply from './pages/apply.js';
 import roster from './pages/roster.js';
+import timer from './pages/timer.js';
 import { admin, adminInit, adminLogin, adminLogout, onAdminChange, triggerSync } from './db.js';
 import { WEIGHTS } from './recommend.js';
 
@@ -21,6 +22,10 @@ const ROUTES = [
   { path: 'roster', label: '리그전 명단', icon: '✎', page: roster, admin: true },
   { path: 'me', label: '내 정보', icon: '●', page: me },
 ];
+
+// 메뉴에 없고 링크로만 들어오는 독립 페이지 (사이트 상단·메뉴·데이터 없이 그려요)
+const HIDDEN = { 'london-private': timer };
+const BASE_TITLE = document.title;
 
 const view = document.getElementById('view');
 const nav = document.getElementById('nav');
@@ -154,16 +159,26 @@ function renderSync() {
 let cleanup = null;
 async function route() {
   const { path, params } = parseHash();
+  const hidden = HIDDEN[path];
+  // 독립 페이지는 데이터 갱신 때 다시 그리지 않아요 (입력 중인 칸 유지)
+  if (hidden && view.dataset.page === path) return;
+  view.dataset.page = hidden ? path : '';
+  if (typeof cleanup === 'function') cleanup();
+  cleanup = null;
+  view.innerHTML = '';
+  view.onclick = view.onchange = view.oninput = view.onkeydown = null; // 이전 화면의 처리기 제거
+  document.body.classList.toggle('standalone', !!hidden);
+  if (hidden) {
+    cleanup = hidden(view, params);
+    return;
+  }
+  document.title = BASE_TITLE;
   const r = ROUTES.find((x) => x.path === path);
   if (!r) {
     location.hash = '#/dashboard';
     return;
   }
   renderNav(path);
-  if (typeof cleanup === 'function') cleanup();
-  cleanup = null;
-  view.innerHTML = '';
-  view.onclick = null; // 이전 화면의 클릭 처리기 제거
   if (store.status === 'loading') {
     view.innerHTML = '<p class="empty">데이터를 불러오는 중이에요.</p>';
     return;
@@ -186,6 +201,7 @@ window.addEventListener('hashchange', route);
 
 renderNav(parseHash().path);
 renderSync();
+if (HIDDEN[parseHash().path]) route();
 loadAll()
   .catch((e) => {
     console.error(e);

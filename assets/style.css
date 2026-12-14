@@ -317,3 +317,19 @@ tr.row-selected td { background: rgba(167, 139, 250, 0.1); }
 .nag-line { margin: 0 0 10px; }
 .nag-btn { border-color: rgba(250, 204, 21, 0.5); color: var(--warn); }
 .nag-btn:hover { border-color: var(--warn); }
+
+/* ---------- 링크 전용 독립 페이지 (건물 완료 시간 계산기) ---------- */
+body.standalone .topbar, body.standalone .nav, body.standalone .foot { display: none; }
+.t-rows { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.t-row { display: grid; grid-template-columns: 1.6em 6.5em minmax(0, 1fr) 15.5em auto; gap: 8px; align-items: center; }
+.t-row input { width: 100%; min-width: 0; padding: 9px 10px; border-radius: 8px; border: 1px solid var(--line, #2e2645); background: var(--bg2, #171126); color: inherit; font: inherit; }
+.t-row input:focus { outline: 2px solid var(--accent, #a78bfa); outline-offset: -1px; }
+.t-no { text-align: right; font-variant-numeric: tabular-nums; }
+.t-end { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.t-end small { margin-left: 4px; }
+.t-actions { display: flex; gap: 8px; margin-top: 12px; }
+.t-out { margin: 0; white-space: pre-wrap; font: inherit; line-height: 1.8; font-variant-numeric: tabular-nums; }
+@media (max-width: 640px) {
+  .t-row { grid-template-columns: 1.4em 5.5em minmax(0, 1fr) auto; }
+  .t-end { grid-column: 2 / -1; grid-row: 2; }
+}
