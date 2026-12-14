@@ -8,7 +8,8 @@ import league from './pages/league.js';
 import me from './pages/me.js';
 import apply from './pages/apply.js';
 import roster from './pages/roster.js';
-import { admin, adminInit, adminLogin, adminLogout, onAdminChange } from './db.js';
+import { admin, adminInit, adminLogin, adminLogout, onAdminChange, triggerSync } from './db.js';
+import { WEIGHTS } from './recommend.js';
 
 const ROUTES = [
   { path: 'dashboard', label: '대시보드', icon: '◆', page: dashboard },
@@ -17,7 +18,7 @@ const ROUTES = [
   { path: 'raid', label: '습격전', icon: '⛏', page: raid },
   { path: 'league', label: '리그전', icon: '♛', page: league },
   { path: 'apply', label: '참여 신청', icon: '✋', page: apply },
-  { path: 'roster', label: '리그전 명단', icon: '✎', page: roster },
+  { path: 'roster', label: '리그전 명단', icon: '✎', page: roster, admin: true },
   { path: 'me', label: '내 정보', icon: '●', page: me },
 ];
 
@@ -27,19 +28,79 @@ const syncEl = document.getElementById('sync');
 const adminBtn = document.getElementById('admin-btn');
 const dlg = document.getElementById('admin-dlg');
 
+const rulesDlg = document.getElementById('rules-dlg');
+
 function renderAdmin() {
   adminBtn.textContent = admin.ok ? '관리자 모드 ✓' : '관리자';
   adminBtn.classList.toggle('btn-on', admin.ok);
+  renderSync();
+  if (store.status !== 'loading') {
+    const { path } = parseHash();
+    renderNav(path);
+    // 관리자 전용 화면에 있으면 권한이 바뀔 때 다시 그려요
+    if (ROUTES.find((r) => r.path === path)?.admin) route();
+  }
 }
 onAdminChange(renderAdmin);
+const openLogin = () => {
+  dlg.querySelector('#admin-msg').textContent = '';
+  dlg.querySelector('#admin-code').value = '';
+  dlg.showModal();
+};
 adminBtn.addEventListener('click', async () => {
   if (admin.ok) {
     if (confirm('이 기기의 관리자 인증을 해제할까요?')) await adminLogout();
     return;
   }
-  dlg.querySelector('#admin-msg').textContent = '';
-  dlg.querySelector('#admin-code').value = '';
-  dlg.showModal();
+  openLogin();
+});
+
+// ---------- 자동 추천 방식 안내 ----------
+function openRules() {
+  const order = (store.config?.roster?.clans || []).map((r) => `${esc(store.clanByTag[r.tag]?.name || r.tag)} ${r.size}명`).join(' → ');
+  rulesDlg.querySelector('#rules-body').innerHTML = `<ol>
+    <li>지난달 리그전에서 <b>7전 21★</b>을 기록한 사람이 맨 앞이에요. 그 안에서는 TH → 3성률 → 영웅 순으로 정렬해요.</li>
+    <li>나머지는 점수 순이에요. 리그전 별 ${WEIGHTS.cwl}점, 타운홀 ${WEIGHTS.th}점, 클랜전 3성률 ${WEIGHTS.rate}점이고, 동점이면 영웅 진행률을 봐요.</li>
+    <li>센 순서대로 ${order}을 채우고, 남는 참여자는 후보로 둬요.</li>
+    <li>사람마다 추천 이유가 붙어요. 예: <code>21★ 퍼펙트 (지난달 리그전) · TH19 · 3성률 100% (7/7, 리그전)</code></li>
+  </ol>
+  <p class="muted">추천은 참고용이고, 최종 명단은 관리자가 확인하고 정해요.</p>`;
+  rulesDlg.showModal();
+}
+nav.addEventListener('click', (e) => {
+  if (e.target.closest('#rules-open')) openRules();
+});
+
+// ---------- 수동 동기화 (관리자) ----------
+const syncState = { busy: false, note: '' };
+syncEl.addEventListener('click', async (e) => {
+  if (!e.target.closest('#sync-now') || syncState.busy) return;
+  syncState.busy = true;
+  syncState.note = '';
+  renderSync();
+  const before = store.meta?.updatedAt;
+  try {
+    const r = await triggerSync();
+    syncState.note = r.running ? '이미 동기화가 돌고 있어요' : '';
+    // 새 데이터가 배포될 때까지 15초마다 확인 (최대 8분)
+    const until = Date.now() + 8 * 60 * 1000;
+    while (Date.now() < until) {
+      await new Promise((res) => setTimeout(res, 15000));
+      const res = await fetch(`./data/meta.json?v=${Date.now()}`, { cache: 'no-store' }).catch(() => null);
+      const meta = res?.ok ? await res.json() : null;
+      if (meta?.updatedAt && meta.updatedAt !== before) {
+        await loadAll();
+        syncState.note = '';
+        if (parseHash().path !== 'roster') route();
+        break;
+      }
+    }
+    if (store.meta?.updatedAt === before) syncState.note = '아직 반영되지 않았어요. 잠시 뒤 새로고침해 주세요';
+  } catch (err) {
+    syncState.note = `동기화 실패: ${err.message}`;
+  }
+  syncState.busy = false;
+  renderSync();
 });
 dlg.querySelector('form').addEventListener('submit', async (e) => {
   e.preventDefault();
@@ -64,10 +125,12 @@ function parseHash() {
 }
 
 function renderNav(active) {
-  nav.innerHTML = ROUTES.map(
-    (r) => `<a href="#/${r.path}" class="${r.path === active ? 'active' : ''}" ${r.path === active ? 'aria-current="page"' : ''}>
+  nav.innerHTML = ROUTES.filter((r) => !r.admin || admin.ok)
+    .map(
+      (r) => `${r.path === 'apply' ? '<button type="button" class="nav-btn" id="rules-open"><span class="nav-icon" aria-hidden="true">?</span><span>자동 추천 방식</span></button>' : ''}<a href="#/${r.path}" class="${r.path === active ? 'active' : ''}" ${r.path === active ? 'aria-current="page"' : ''}>
       <span class="nav-icon" aria-hidden="true">${r.icon}</span><span>${r.label}</span></a>`,
-  ).join('');
+    )
+    .join('');
 }
 
 function renderSync() {
@@ -81,7 +144,11 @@ function renderSync() {
   }
   const m = store.meta;
   const err = m.errors?.length ? ` · <span class="stat-warn" title="${esc(m.errors.join('\n'))}">오류 ${m.errors.length}건</span>` : '';
-  syncEl.innerHTML = `<span class="pulse ok"></span><span title="${esc(dateTime(m.updatedAt))}">${timeAgo(m.updatedAt)} 동기화</span> · 매시간${err}`;
+  const btn = admin.ok
+    ? `<button type="button" class="btn btn-sm" id="sync-now" ${syncState.busy ? 'disabled' : ''}>${syncState.busy ? '동기화 중… (1~3분)' : '수동 동기화'}</button>`
+    : '';
+  const note = syncState.note ? `<span class="stat-warn">${esc(syncState.note)}</span>` : '';
+  syncEl.innerHTML = `${btn}${note}<span class="pulse ok"></span><span title="${esc(dateTime(m.updatedAt))}">${timeAgo(m.updatedAt)} 동기화</span> · 매시간${err}`;
 }
 
 let cleanup = null;
@@ -98,6 +165,11 @@ async function route() {
   view.innerHTML = '';
   if (store.status === 'loading') {
     view.innerHTML = '<p class="empty">데이터를 불러오는 중이에요.</p>';
+    return;
+  }
+  if (r.admin && !admin.ok) {
+    view.innerHTML = `<div class="empty"><p>${r.label}은 관리자 모드에서만 볼 수 있어요.</p><button class="btn btn-primary" id="guard-login">관리자 모드로 들어가기</button></div>`;
+    view.querySelector('#guard-login').onclick = openLogin;
     return;
   }
   try {

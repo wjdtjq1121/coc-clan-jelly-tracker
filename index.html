@@ -16,6 +16,13 @@
     <a class="brand" href="#/dashboard"><span class="brand-mark" aria-hidden="true">J</span><span>젤리 클랜 트래커</span></a>
     <div class="topbar-right"><div class="sync" id="sync" aria-live="polite"></div><button class="btn btn-sm" id="admin-btn" type="button">관리자</button></div>
   </header>
+  <dialog id="rules-dlg" class="dlg dlg-wide" aria-labelledby="rules-title">
+    <form method="dialog">
+      <h2 id="rules-title">리그전 멤버 자동 추천 방식</h2>
+      <div id="rules-body"></div>
+      <div class="actions"><button class="btn btn-primary" value="close">확인</button></div>
+    </form>
+  </dialog>
   <dialog id="admin-dlg" class="dlg" aria-labelledby="admin-title">
     <form method="dialog">
       <h2 id="admin-title">관리자 모드</h2>

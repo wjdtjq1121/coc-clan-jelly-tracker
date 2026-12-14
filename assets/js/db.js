@@ -114,3 +114,30 @@ export async function adminCall(fn) {
     throw e;
   }
 }
+
+// ---------- 수동 동기화 (Edge Function → GitHub Actions) ----------
+export async function triggerSync() {
+  const { url, key } = cfg();
+  const res = await fetch(`${url}/functions/v1/trigger-sync`, {
+    method: 'POST',
+    headers: { apikey: key, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ token: admin.token }),
+  });
+  const data = await res.json().catch(() => ({}));
+  if (res.status === 401) {
+    await adminLogout();
+    throw new Error('관리자 인증이 해제됐어요. 다시 관리자 모드로 들어와 주세요.');
+  }
+  if (!data.ok) throw new Error(data.error === 'not_configured' ? 'GitHub 토큰이 아직 등록되지 않았어요' : data.error || `HTTP ${res.status}`);
+  return data;
+}
+
+// ---------- 수동 추가 참여자 ----------
+// 게임 태그에는 M이 쓰이지 않아서 "#M..." 은 실제 태그와 겹치지 않아요
+export const isManualTag = (tag) => /^#M/.test(tag);
+export function manualTag() {
+  const chars = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+  let t = '#M';
+  for (let i = 0; i < 9; i++) t += chars[Math.floor(Math.random() * chars.length)];
+  return t;
+}

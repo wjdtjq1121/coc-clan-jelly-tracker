@@ -278,3 +278,31 @@ tr.row-zero td { background: rgba(248, 113, 113, 0.07); }
 .nowrap { white-space: nowrap; }
 tr.row-perfect td:first-child { box-shadow: inset 3px 0 0 var(--warn); }
 @media (max-width: 640px) { .sync { display: none; } }
+
+/* ---------- 참여 신청 보드 / 추천 방식 ---------- */
+.nav-btn { display: flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 10px; white-space: nowrap; color: var(--accent2); font-weight: 600; background: transparent; border: 1px dashed var(--line); cursor: pointer; }
+.nav-btn:hover { background: var(--panel); }
+.dlg-wide { width: min(560px, 94vw); }
+.dlg ol { padding-left: 20px; line-height: 1.7; }
+.dlg code { font-family: var(--mono); font-size: 12px; background: var(--bg2); padding: 1px 5px; border-radius: 5px; }
+.manual-line { display: flex; align-items: center; gap: 10px; margin-top: 12px; }
+.manual-form { display: flex; gap: 8px; margin-top: 10px; }
+.manual-form input { flex: 1; background: var(--bg2); border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; }
+.section-title { font-size: 18px; margin: 24px 0 2px; }
+.section-sub { margin: 0 0 12px; font-size: 13px; }
+.board-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; align-items: start; }
+.board-grid > .panel { margin: 0; }
+.clan-board { border-top: 3px solid var(--c); }
+.pick-list { display: flex; flex-wrap: wrap; gap: 6px; }
+.pick { display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 99px; background: var(--bg2); border: 1px solid var(--line); cursor: pointer; font-size: 13px; max-width: 100%; }
+.pick:hover { border-color: var(--accent); }
+.pick-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 140px; }
+.pick-mark { color: var(--muted); font-weight: 700; }
+.th-mini { font-size: 11px; color: var(--accent2); }
+.pick.is-in { background: rgba(74, 222, 128, 0.14); border-color: var(--good); }
+.pick.is-in .pick-mark { color: var(--good); }
+.pick.is-out { opacity: 0.55; }
+.pick.is-out .pick-mark { color: var(--bad); }
+.sync .btn { margin-right: 4px; }
+#guard-login { margin-top: 12px; }
+.manual-form[hidden] { display: none; }

@@ -1,5 +1,5 @@
 import { store, loadSeason } from '../data.js';
-import { admin, onAdminChange, getVotes, getRoster, saveRoster, adminSetVote, adminCall, targetSeason } from '../db.js';
+import { admin, onAdminChange, getVotes, getRoster, saveRoster, adminSetVote, adminCall, targetSeason, isManualTag } from '../db.js';
 import { buildCandidates, recommend, previousSeasonKey, candidateCmp, WEIGHTS } from '../recommend.js';
 import { esc, clanChip, thBadge, tagPath, timeAgo } from '../util.js';
 
@@ -25,7 +25,21 @@ export default async function roster(root) {
   }
   const prevKey = previousSeasonKey(season);
   const prevSeason = await loadSeason(prevKey);
-  const cands = buildCandidates(prevSeason);
+  // 연합 데이터에 없는 참여자(수동 추가, 탈퇴 등)도 후보로 넣어요. 점수는 가장 낮게.
+  const extra = Object.values(votes)
+    .filter((v) => !store.memberByTag[v.player_tag])
+    .map((v) => ({
+      m: { heroPct: null },
+      tag: v.player_tag,
+      name: v.player_name,
+      th: null,
+      cwl: null,
+      perfect: false,
+      rate: null,
+      score: -1,
+      reason: isManualTag(v.player_tag) ? '수동 추가 (게임 데이터 없음)' : '연합에 없음 (탈퇴 또는 태그 변경)',
+    }));
+  const cands = [...buildCandidates(prevSeason), ...extra];
   const candBy = Object.fromEntries(cands.map((c) => [c.tag, c]));
   const rosterClans = (store.config.roster?.clans || []).map((r) => ({ ...r, clan: store.clanByTag[r.tag] }));
 
@@ -43,7 +57,7 @@ export default async function roster(root) {
     const m = store.memberByTag[p.tag];
     const v = votes[p.tag]?.vote;
     const warn = v === 'out' ? '<span class="badge badge-out">불참인데 배정</span>' : !v ? '<span class="badge">미응답</span>' : '';
-    const gone = !m ? '<span class="badge badge-out">연합에 없음</span>' : '';
+    const gone = !m ? (isManualTag(p.tag) ? '<span class="badge badge-new">수동 추가</span>' : '<span class="badge badge-out">연합에 없음</span>') : '';
     const clanOpts = [...rosterClans.map((r) => [r.tag, r.clan?.name || r.tag]), ['', '후보 (클랜 미정)'], ['__remove', '명단에서 빼기']]
       .map(([val, label]) => `<option value="${esc(val)}" ${val === (p.clan || '') ? 'selected' : ''}>${esc(label)}</option>`)
       .join('');
