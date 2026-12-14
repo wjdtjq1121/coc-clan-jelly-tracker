@@ -1,11 +1,4 @@
 {
- "#2JL02Y00L": {
-  "state": "private"
- },
- "#2G0Q00Y8Y": {
-  "state": "notInWar",
-  "last": null
- },
  "#2JQUQ2CPL": {
   "state": "preparation",
   "type": "regular",
@@ -294,6 +287,10 @@
    }
   ]
  },
+ "#2G0Q00Y8Y": {
+  "state": "notInWar",
+  "last": null
+ },
  "#2GRCVJQ2C": {
   "state": "preparation",
   "type": "regular",
@@ -581,6 +578,9 @@
     "three": 0
    }
   ]
+ },
+ "#2JL02Y00L": {
+  "state": "private"
  },
  "#9JP888QL": {
   "state": "notInWar",
@@ -923,14 +923,6 @@
    ]
   }
  },
- "#2RVVU0PQR": {
-  "state": "notInWar",
-  "last": null
- },
- "#2G9LQG029": {
-  "state": "notInWar",
-  "last": null
- },
  "#2R8G098CP": {
   "state": "warEnded",
   "type": "regular",
@@ -1128,5 +1120,13 @@
     "three": 0
    }
   ]
+ },
+ "#2RVVU0PQR": {
+  "state": "notInWar",
+  "last": null
+ },
+ "#2G9LQG029": {
+  "state": "notInWar",
+  "last": null
  }
 }
