@@ -142,3 +142,6 @@ export function manualTag() {
   for (let i = 0; i < 9; i++) t += chars[Math.floor(Math.random() * chars.length)];
   return t;
 }
+
+// 관리자: 여러 명을 참여 목록에서 빼기 (투표·명단 모두 삭제)
+export const adminClearVotes = (season, tags) => rpc('admin_clear_votes', { p_token: admin.token, p_season: season, p_tags: tags });

@@ -57,7 +57,9 @@ export function buildCandidates(lastSeason) {
     const parts = [];
     if (perfect) parts.push('21★ 퍼펙트 (지난달 리그전)');
     else if (p) parts.push(`${p.stars}★ (지난달 리그전 ${p.attacks}/${p.rounds}공${p.missed ? ` · 미공격 ${p.missed}` : ''})`);
-    else parts.push('지난달 리그전 미출전');
+    else if (lastSeason?.clans?.[m.clanTag]) parts.push('지난달 리그전 미출전');
+    // 지금 소속 클랜의 지난 시즌 기록이 수집되지 않았으면 출전 여부를 알 수 없어요
+    else parts.push('지난달 리그전 기록 없음 (수집 전)');
     parts.push(`TH${m.th}`);
     if (rate) parts.push(`3성률 ${Math.round(rate.v * 100)}% (${rate.three}/${rate.attacks}${rateSrc === '리그전' ? ', 리그전' : ''})`);
     if (m.heroPct != null) parts.push(`영웅 ${Math.round(m.heroPct)}%`);

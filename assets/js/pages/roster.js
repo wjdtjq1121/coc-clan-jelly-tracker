@@ -1,5 +1,5 @@
 import { store, loadSeason } from '../data.js';
-import { admin, onAdminChange, getVotes, getRoster, saveRoster, adminSetVote, adminCall, targetSeason, isManualTag } from '../db.js';
+import { admin, onAdminChange, getVotes, getRoster, saveRoster, adminSetVote, adminClearVotes, adminCall, targetSeason, isManualTag } from '../db.js';
 import { buildCandidates, recommend, previousSeasonKey, candidateCmp, WEIGHTS } from '../recommend.js';
 import { esc, clanChip, thBadge, tagPath, timeAgo } from '../util.js';
 
@@ -57,6 +57,7 @@ export default async function roster(root) {
   const fromRecommend = () => recommend(cands, votes).map((p) => ({ tag: p.tag, name: p.name, clan: p.clan, order: p.order, reason: p.reason }));
   let plan = saved.length ? fromSaved() : fromRecommend();
   let msg = '';
+  const selected = new Set(); // 후보에서 체크한 사람
 
   // ---------- 자동 저장 ----------
   const save = { state: saved.length ? 'saved' : 'unsaved', at: saved[0]?.updated_at || null, inflight: null, again: false };
@@ -110,7 +111,7 @@ export default async function roster(root) {
 
   const inPlan = () => new Set(plan.map((p) => p.tag));
 
-  function rowHtml(p, i, editable) {
+  function rowHtml(p, i, editable, selectable) {
     const c = candBy[p.tag];
     const m = store.memberByTag[p.tag];
     const v = votes[p.tag]?.vote;
@@ -123,7 +124,8 @@ export default async function roster(root) {
     ]
       .map(([val, label]) => `<option value="${esc(val)}" ${val === (p.clan || '') ? 'selected' : ''}>${esc(label)}</option>`)
       .join('');
-    return `<tr data-tag="${esc(p.tag)}" class="${c?.perfect ? 'row-perfect' : ''}">
+    return `<tr data-tag="${esc(p.tag)}" class="${c?.perfect ? 'row-perfect' : ''} ${selected.has(p.tag) ? 'row-selected' : ''}">
+      ${selectable ? `<td><input type="checkbox" data-select aria-label="${esc(p.name)} 선택" ${selected.has(p.tag) ? 'checked' : ''}></td>` : ''}
       <td class="mono muted">${i + 1}</td>
       <td>${thBadge(m?.th ?? c?.th)}</td>
       <td>${m ? `<a href="#/me/${esc(tagPath(p.tag))}"><b>${esc(p.name)}</b></a>` : `<b>${esc(p.name)}</b>`} ${m && m.clanTag !== p.clan && p.clan ? `<small class="muted">현재 ${esc(store.clanByTag[m.clanTag]?.name || '')}</small>` : ''} ${warn}${gone}</td>
@@ -133,13 +135,24 @@ export default async function roster(root) {
     </tr>`;
   }
 
-  function section(title, list, size, editable) {
+  function section(title, list, size, editable, selectable = false) {
     const n = list.length;
+    const allOn = selectable && n > 0 && list.every((p) => selected.has(p.tag));
+    const selN = selectable ? list.filter((p) => selected.has(p.tag)).length : 0;
+    const bulk = selectable && n
+      ? `<div class="bulk-bar">
+          <label class="toggle"><input type="checkbox" id="select-all" ${allOn ? 'checked' : ''}> 전체 선택</label>
+          <span class="muted">${selN}명 선택</span><span class="spacer"></span>
+          <select id="bulk-move" aria-label="선택한 인원 팀으로 이동" ${selN ? '' : 'disabled'}><option value="">선택한 인원 팀으로 이동…</option>${rosterClans.map((r) => `<option value="${esc(r.tag)}">${esc(r.clan?.name || r.tag)}</option>`).join('')}</select>
+          <button type="button" class="btn btn-sm btn-danger" id="bulk-remove" ${selN ? '' : 'disabled'}>참여 목록에서 빼기</button>
+        </div>`
+      : '';
     const st = size == null ? '' : n === size ? '<span class="stat-good">충족</span>' : n > size ? `<span class="stat-bad">${n - size}명 초과</span>` : `<span class="stat-warn">${size - n}명 부족</span>`;
     return `<section class="panel">
       <header class="panel-head"><div><h2>${title}</h2></div><span class="mono">${n}${size != null ? `/${size}` : ''}명 ${st}</span></header>
-      ${n ? `<div class="table-wrap"><table class="tbl tbl-sm roster-tbl"><thead><tr><th>#</th><th>TH</th><th>닉네임</th><th>추천 이유</th>${editable ? '<th>배정</th>' : ''}</tr></thead>
-      <tbody>${list.map((p, i) => rowHtml(p, i, editable)).join('')}</tbody></table></div>` : '<p class="muted">아직 없어요.</p>'}
+      ${bulk}
+      ${n ? `<div class="table-wrap"><table class="tbl tbl-sm roster-tbl"><thead><tr>${selectable ? '<th></th>' : ''}<th>#</th><th>TH</th><th>닉네임</th><th>추천 이유</th>${editable ? '<th>배정</th>' : ''}</tr></thead>
+      <tbody>${list.map((p, i) => rowHtml(p, i, editable, selectable)).join('')}</tbody></table></div>` : '<p class="muted">아직 없어요.</p>'}
     </section>`;
   }
 
@@ -180,7 +193,7 @@ export default async function roster(root) {
           <li>센 순서대로 ${rosterClans.map((r) => `${esc(r.clan?.name || r.tag)} ${r.size}명`).join(' → ')}을 채우고 남는 참여자는 후보예요.</li>
         </ol></details>
       ${sections}
-      ${section('후보', subs, null, editable)}
+      ${section('후보', subs, null, editable, editable)}
       ${newVoters.length ? `<section class="panel"><header class="panel-head"><div><h2>명단에 없는 새 참여자</h2><p class="muted">명단을 만든 뒤에 참여를 누른 사람이에요.</p></div>${editable ? '<button class="btn" id="addnew">모두 후보로 추가</button>' : ''}</header>
         <ul class="rows">${newVoters.map((c) => `<li>${thBadge(c.th)} <b>${esc(c.name)}</b><span class="muted reason">${esc(c.reason)}</span></li>`).join('')}</ul></section>` : ''}
       <details class="panel"><summary>미응답 ${noAnswer.length}명 · 불참 ${outs.length}명</summary>
@@ -224,6 +237,50 @@ export default async function roster(root) {
       draw();
     };
     root.querySelector('#save').onclick = () => persist();
+
+    // ---------- 후보 일괄 선택 ----------
+    const subTags = () => plan.filter((p) => !p.clan).map((p) => p.tag);
+    root.querySelectorAll('[data-select]').forEach((cb) =>
+      cb.addEventListener('change', () => {
+        const tag = cb.closest('[data-tag]').dataset.tag;
+        if (cb.checked) selected.add(tag);
+        else selected.delete(tag);
+        draw();
+      }),
+    );
+    root.querySelector('#select-all')?.addEventListener('change', (e) => {
+      for (const t of subTags()) e.target.checked ? selected.add(t) : selected.delete(t);
+      draw();
+    });
+    root.querySelector('#bulk-move')?.addEventListener('change', (e) => {
+      const clan = e.target.value;
+      if (!clan) return;
+      const tags = subTags().filter((t) => selected.has(t));
+      for (const p of plan) if (tags.includes(p.tag)) p.clan = clan;
+      tags.forEach((t) => selected.delete(t));
+      changed();
+      msg = `${tags.length}명을 ${store.clanByTag[clan]?.name || clan}(으)로 옮겼어요.`;
+      draw();
+    });
+    root.querySelector('#bulk-remove')?.addEventListener('click', async (e) => {
+      const tags = subTags().filter((t) => selected.has(t));
+      if (!tags.length) return;
+      if (!confirm(`선택한 ${tags.length}명을 참여 목록에서 뺄까요? 참여 신청 기록도 지워져서 다시 신청해야 해요.`)) return;
+      e.target.disabled = true;
+      try {
+        await adminCall(() => adminClearVotes(season, tags));
+        plan = plan.filter((p) => !tags.includes(p.tag));
+        for (const t of tags) {
+          delete votes[t];
+          selected.delete(t);
+        }
+        changed();
+        msg = `${tags.length}명을 참여 목록에서 뺐어요.`;
+      } catch (err) {
+        msg = `빼지 못했어요: ${err.message}`;
+      }
+      draw();
+    });
     root.querySelector('#addnew')?.addEventListener('click', () => {
       const planned = inPlan();
       let order = nextOrder() - 1;
