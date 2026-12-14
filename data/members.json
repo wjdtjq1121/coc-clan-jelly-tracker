@@ -474,7 +474,7 @@
   "role": "admin",
   "th": 19,
   "exp": 217,
-  "trophies": 200,
+  "trophies": 214,
   "donations": 8,
   "received": 295,
   "warPreference": "in",
@@ -669,9 +669,9 @@
   "role": "admin",
   "th": 19,
   "exp": 251,
-  "trophies": 823,
-  "donations": 2801,
-  "received": 893,
+  "trophies": 1157,
+  "donations": 3022,
+  "received": 894,
   "warPreference": "in",
   "heroes": [
    {
@@ -942,9 +942,9 @@
   "role": "admin",
   "th": 19,
   "exp": 223,
-  "trophies": 615,
+  "trophies": 655,
   "donations": 1088,
-  "received": 1064,
+  "received": 1149,
   "warPreference": "in",
   "heroes": [
    {
@@ -1295,7 +1295,7 @@
   "exp": 219,
   "trophies": 464,
   "donations": 546,
-  "received": 450,
+  "received": 497,
   "warPreference": "in",
   "heroes": [
    {
@@ -1410,7 +1410,7 @@
   "role": "admin",
   "th": 19,
   "exp": 229,
-  "trophies": 805,
+  "trophies": 840,
   "donations": 1140,
   "received": 910,
   "warPreference": "in",
@@ -2457,45 +2457,6 @@
   "firstSeen": null
  },
  {
-  "tag": "#PG9U8988P",
-  "name": "천마",
-  "clanTag": "#2JL02Y00L",
-  "role": "coLeader",
-  "th": 19,
-  "exp": 241,
-  "trophies": 214,
-  "donations": 2626,
-  "received": 790,
-  "warPreference": "in",
-  "heroes": [
-   {
-    "name": "Barbarian King",
-    "level": 106
-   },
-   {
-    "name": "Archer Queen",
-    "level": 108
-   },
-   {
-    "name": "Grand Warden",
-    "level": 85
-   },
-   {
-    "name": "Royal Champion",
-    "level": 55
-   },
-   {
-    "name": "Minion Prince",
-    "level": 95
-   },
-   {
-    "name": "Dragon Duke",
-    "level": 25
-   }
-  ],
-  "firstSeen": null
- },
- {
   "tag": "#VRJ2G20V",
   "name": "츠바오",
   "clanTag": "#2GRCVJQ2C",
@@ -2503,7 +2464,7 @@
   "th": 19,
   "exp": 232,
   "trophies": 1111,
-  "donations": 103,
+  "donations": 150,
   "received": 1150,
   "warPreference": "in",
   "heroes": [
@@ -4140,8 +4101,8 @@
   "role": "admin",
   "th": 17,
   "exp": 184,
-  "trophies": 172,
-  "donations": 157,
+  "trophies": 230,
+  "donations": 158,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -5039,7 +5000,7 @@
   "exp": 182,
   "trophies": 530,
   "donations": 315,
-  "received": 566,
+  "received": 702,
   "warPreference": "in",
   "heroes": [
    {
@@ -5259,7 +5220,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 6
+    "level": 7
    }
   ],
   "firstSeen": null
@@ -5991,11 +5952,25 @@
   "clanTag": "#2R8G098CP",
   "role": "coLeader",
   "th": 4,
-  "exp": 6,
+  "exp": 7,
   "trophies": 0,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
+  "heroes": [],
+  "firstSeen": null
+ },
+ {
+  "tag": "#RL8PC09Y0",
+  "name": "쥬디",
+  "clanTag": "#2GRCVJQ2C",
+  "role": "leader",
+  "th": 4,
+  "exp": 5,
+  "trophies": 0,
+  "donations": 0,
+  "received": 0,
+  "warPreference": "out",
   "heroes": [],
   "firstSeen": null
  },
@@ -6012,19 +5987,5 @@
   "warPreference": "in",
   "heroes": [],
   "firstSeen": "2026-12-13T23:41:58.825Z"
- },
- {
-  "tag": "#RL8PC09Y0",
-  "name": "쥬디",
-  "clanTag": "#2GRCVJQ2C",
-  "role": "leader",
-  "th": 3,
-  "exp": 5,
-  "trophies": 0,
-  "donations": 0,
-  "received": 0,
-  "warPreference": "out",
-  "heroes": [],
-  "firstSeen": null
  }
 ]
