@@ -1,0 +1,116 @@
+// Supabase REST 호출 (라이브러리 없이 fetch 로)
+import { store } from './data.js';
+
+const TOKEN_KEY = 'admin-token';
+const DEVICE_KEY = 'device-id';
+
+export const admin = { ok: false, token: localStorage.getItem(TOKEN_KEY) };
+const listeners = new Set();
+export const onAdminChange = (fn) => (listeners.add(fn), () => listeners.delete(fn));
+const emit = () => listeners.forEach((fn) => fn(admin.ok));
+
+function cfg() {
+  const s = store.config?.supabase;
+  if (!s?.url || !s?.key) throw new Error('Supabase 설정이 없어요.');
+  return s;
+}
+
+async function req(path, { method = 'GET', body } = {}) {
+  const { url, key } = cfg();
+  const res = await fetch(`${url}/rest/v1/${path}`, {
+    method,
+    headers: { apikey: key, 'Content-Type': 'application/json', Accept: 'application/json' },
+    body: body ? JSON.stringify(body) : undefined,
+  });
+  const text = await res.text();
+  const data = text ? JSON.parse(text) : null;
+  if (!res.ok) throw new Error(data?.message || `HTTP ${res.status}`);
+  return data;
+}
+const rpc = (fn, args) => req(`rpc/${fn}`, { method: 'POST', body: args });
+
+export function deviceId() {
+  let id = localStorage.getItem(DEVICE_KEY);
+  if (!id) {
+    id = crypto.randomUUID?.() || String(Math.random()).slice(2);
+    localStorage.setItem(DEVICE_KEY, id);
+  }
+  return id;
+}
+
+// 다음 리그전 시즌: 10일까지는 이번 달, 그 뒤로는 다음 달
+export function targetSeason(d = new Date()) {
+  const t = new Date(d.getFullYear(), d.getMonth() + (d.getDate() > 10 ? 1 : 0), 1);
+  return `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, '0')}`;
+}
+
+// ---------- 참여 신청 ----------
+export async function getVotes(season) {
+  const rows = await req(`cwl_votes?season=eq.${encodeURIComponent(season)}&select=player_tag,player_name,vote,source,updated_at`);
+  return Object.fromEntries(rows.map((r) => [r.player_tag, r]));
+}
+export const castVote = (season, tag, name, vote) =>
+  rpc('cast_vote', { p_season: season, p_tag: tag, p_name: name, p_vote: vote, p_device: deviceId() });
+export const adminSetVote = (season, tag, name, vote) =>
+  rpc('admin_set_vote', { p_token: admin.token, p_season: season, p_tag: tag, p_name: name, p_vote: vote });
+
+// ---------- 명단 ----------
+export const getRoster = (season) =>
+  req(`cwl_roster?season=eq.${encodeURIComponent(season)}&select=player_tag,player_name,clan_tag,position,sort_order,reason,updated_at&order=sort_order`);
+export const saveRoster = (season, rows) => rpc('admin_save_roster', { p_token: admin.token, p_season: season, p_rows: rows });
+
+// ---------- 관리자 ----------
+export async function adminInit() {
+  if (!admin.token) return false;
+  try {
+    admin.ok = await rpc('admin_check', { p_token: admin.token });
+  } catch {
+    admin.ok = false;
+  }
+  if (!admin.ok) {
+    admin.token = null;
+    localStorage.removeItem(TOKEN_KEY);
+  }
+  emit();
+  return admin.ok;
+}
+
+export async function adminLogin(code) {
+  const r = await rpc('admin_login', { p_code: code });
+  if (r?.ok) {
+    admin.token = r.token;
+    admin.ok = true;
+    localStorage.setItem(TOKEN_KEY, r.token);
+    emit();
+    return { ok: true };
+  }
+  const msg = {
+    wrong: `코드가 맞지 않아요.${r?.left != null ? ` (${r.left}번 더 틀리면 10분 잠금)` : ''}`,
+    locked: '여러 번 틀려서 잠겼어요. 10분 뒤에 다시 시도해 주세요.',
+    not_configured: '아직 관리자 코드가 설정되지 않았어요.',
+  }[r?.error];
+  return { ok: false, message: msg || '로그인하지 못했어요.' };
+}
+
+export async function adminLogout() {
+  try {
+    if (admin.token) await rpc('admin_logout', { p_token: admin.token });
+  } catch {}
+  admin.token = null;
+  admin.ok = false;
+  localStorage.removeItem(TOKEN_KEY);
+  emit();
+}
+
+// 관리자 요청이 unauthorized 로 실패하면 인증을 풀어요
+export async function adminCall(fn) {
+  try {
+    return await fn();
+  } catch (e) {
+    if (/unauthorized/.test(e.message)) {
+      await adminLogout();
+      throw new Error('관리자 인증이 해제됐어요. 다시 관리자 모드로 들어와 주세요.');
+    }
+    throw e;
+  }
+}

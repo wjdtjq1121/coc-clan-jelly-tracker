@@ -14,8 +14,17 @@
 <body>
   <header class="topbar">
     <a class="brand" href="#/dashboard"><span class="brand-mark" aria-hidden="true">J</span><span>젤리 클랜 트래커</span></a>
-    <div class="sync" id="sync" aria-live="polite"></div>
+    <div class="topbar-right"><div class="sync" id="sync" aria-live="polite"></div><button class="btn btn-sm" id="admin-btn" type="button">관리자</button></div>
   </header>
+  <dialog id="admin-dlg" class="dlg" aria-labelledby="admin-title">
+    <form method="dialog">
+      <h2 id="admin-title">관리자 모드</h2>
+      <p class="muted">관리자 코드를 입력하면 이 기기에서 리그전 명단과 참여 여부를 수정할 수 있어요. 인증은 이 기기에 유지돼요.</p>
+      <input id="admin-code" type="password" inputmode="numeric" placeholder="관리자 코드" aria-label="관리자 코드" autocomplete="off" required>
+      <p id="admin-msg" class="stat-bad" role="alert"></p>
+      <div class="actions"><button class="btn btn-ghost" value="cancel" formnovalidate>닫기</button><button class="btn btn-primary" id="admin-ok" value="ok">인증하기</button></div>
+    </form>
+  </dialog>
   <nav class="nav" id="nav" aria-label="주 메뉴"></nav>
   <main class="view" id="view"></main>
   <footer class="foot muted">Clash of Clans 공식 API 데이터 · 매시간 자동 동기화 · 이 사이트는 Supercell과 관련이 없어요.</footer>

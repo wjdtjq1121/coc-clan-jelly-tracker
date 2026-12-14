@@ -28,12 +28,13 @@ export const store = {
   heroCaps: {},
   cwlSeasons: [],
   cwlCache: {},
+  warHistory: [],
 };
 
 export async function loadAll() {
   const meta = await getJson('meta.json', Date.now(), null);
   const v = meta?.updatedAt || Date.now();
-  const [config, clans, members, events, wars, raids, heroCaps, cwlSeasons] = await Promise.all([
+  const [config, clans, members, events, wars, raids, heroCaps, cwlSeasons, warHistory] = await Promise.all([
     getJson('config.json', v, { clans: [] }),
     getJson('clans.json', v, []),
     getJson('members.json', v, []),
@@ -42,6 +43,7 @@ export async function loadAll() {
     getJson('raids.json', v, {}),
     getJson('hero_caps.json', v, {}),
     getJson('cwl/index.json', v, []),
+    getJson('war_history.json', v, []),
   ]);
   store.meta = meta;
   store.config = config;
@@ -54,6 +56,7 @@ export async function loadAll() {
   store.wars = wars;
   store.raids = raids;
   store.cwlSeasons = cwlSeasons;
+  store.warHistory = warHistory;
   store.cwlCache = {};
   store.members = members.map(enrich);
   store.memberByTag = Object.fromEntries(store.members.map((m) => [m.tag, m]));

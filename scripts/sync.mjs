@@ -101,6 +101,9 @@ const prevByTag = new Map(prevMembers.map((m) => [m.tag, m]));
 const prevClans = await readJson('clans.json', []);
 const prevWars = await readJson('wars.json', {});
 const prevRaids = await readJson('raids.json', {});
+// 끝난 일반 클랜전 기록 (3성률 계산용). 클랜당 최근 30개까지 보관
+const warHistory = await readJson('war_history.json', []);
+const WAR_HISTORY_PER_CLAN = 30;
 let events = await readJson('events.json', []);
 
 // ---------- clans + members ----------
@@ -232,6 +235,7 @@ await pool(config.clans, async (c) => {
           pos: m.mapPosition,
           attacks: m.attacks?.length || 0,
           stars: (m.attacks || []).reduce((s, a) => s + a.stars, 0),
+          three: (m.attacks || []).filter((a) => a.stars === 3).length,
         }))
         .sort((a, b) => a.pos - b.pos),
     };
@@ -376,6 +380,22 @@ await writeJson('members.json', members);
 await writeJson('events.json', events);
 await writeJson('wars.json', wars);
 await writeJson('raids.json', raids);
+
+// 끝난 일반 클랜전을 기록에 추가 (같은 전쟁은 덮어써요)
+for (const [clanTag, w] of Object.entries(wars)) {
+  if (w?.state !== 'warEnded' || w.type !== 'regular' || !w.members) continue;
+  const id = `${clanTag}|${w.startTime}`;
+  const rec = {
+    id, clanTag, startTime: w.startTime, endTime: w.endTime, opponent: w.opponent?.name, attacksPerMember: w.attacksPerMember,
+    members: w.members.map((m) => ({ tag: m.tag, name: m.name, th: m.th, attacks: m.attacks, three: m.three ?? 0, stars: m.stars })),
+  };
+  const i = warHistory.findIndex((x) => x.id === id);
+  if (i >= 0) warHistory[i] = rec;
+  else warHistory.push(rec);
+}
+warHistory.sort((a, b) => (a.startTime < b.startTime ? 1 : -1));
+const perClanCount = {};
+await writeJson('war_history.json', warHistory.filter((r) => (perClanCount[r.clanTag] = (perClanCount[r.clanTag] || 0) + 1) <= WAR_HISTORY_PER_CLAN));
 await writeJson('cwl/index.json', cwlIndex);
 await writeJson('meta.json', {
   updatedAt: nowIso,
