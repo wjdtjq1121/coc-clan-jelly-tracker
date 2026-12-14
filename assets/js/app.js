@@ -163,6 +163,7 @@ async function route() {
   if (typeof cleanup === 'function') cleanup();
   cleanup = null;
   view.innerHTML = '';
+  view.onclick = null; // 이전 화면의 클릭 처리기 제거
   if (store.status === 'loading') {
     view.innerHTML = '<p class="empty">데이터를 불러오는 중이에요.</p>';
     return;

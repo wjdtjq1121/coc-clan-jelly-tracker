@@ -153,7 +153,7 @@ export default async function apply(root) {
     ui.manualOpen = false;
     draw();
   });
-  root.addEventListener('click', async (e) => {
+  root.onclick = async (e) => {
     const pick = e.target.closest('[data-pick]');
     if (pick) {
       const m = store.memberByTag[pick.dataset.pick];
@@ -168,6 +168,6 @@ export default async function apply(root) {
     const tag = li.dataset.tag;
     const name = store.memberByTag[tag]?.name || li.dataset.name || votes[tag]?.player_name || '';
     await vote(tag, name, btn.dataset.vote, btn);
-  });
+  };
   draw();
 }

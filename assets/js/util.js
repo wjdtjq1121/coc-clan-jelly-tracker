@@ -88,3 +88,30 @@ export const debounce = (fn, ms = 150) => {
     t = setTimeout(() => fn(...a), ms);
   };
 };
+
+// 클립보드 복사. 막히면 직접 복사할 수 있게 창을 띄워요.
+export async function copyText(text, btn) {
+  let ok = true;
+  try {
+    await navigator.clipboard.writeText(text);
+  } catch {
+    ok = false;
+    window.prompt('자동 복사가 막혔어요. 아래 내용을 복사해 주세요.', text);
+  }
+  if (btn && ok) {
+    const label = btn.textContent;
+    btn.textContent = '복사됨! 카톡에 붙여 넣으세요';
+    btn.disabled = true;
+    setTimeout(() => {
+      btn.textContent = label;
+      btn.disabled = false;
+    }, 2000);
+  }
+  return ok;
+}
+
+// 재촉 텍스트 조립: lines 가 비면 null
+export function nagMessage(title, sub, names, closing = '공격 가주세요 🙏') {
+  if (!names.length) return null;
+  return [title, sub, '', '아직 공격권이 남은 분들:', ...names.map((n) => `- ${n}`), '', closing].filter((l) => l !== null && l !== undefined).join('\n');
+}

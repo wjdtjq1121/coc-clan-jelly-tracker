@@ -312,3 +312,8 @@ tr.row-perfect td:first-child { box-shadow: inset 3px 0 0 var(--warn); }
 .btn-danger { border-color: rgba(248, 113, 113, 0.5); color: var(--bad); }
 .btn-danger:hover { border-color: var(--bad); }
 tr.row-selected td { background: rgba(167, 139, 250, 0.1); }
+.toolbar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+.toolbar .toggle { margin: 0; }
+.nag-line { margin: 0 0 10px; }
+.nag-btn { border-color: rgba(250, 204, 21, 0.5); color: var(--warn); }
+.nag-btn:hover { border-color: var(--warn); }

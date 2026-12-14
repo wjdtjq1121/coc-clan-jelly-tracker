@@ -1,5 +1,25 @@
 import { store } from '../data.js';
-import { esc, clanChip, thBadge, dots, tagPath, WAR_STATE, remaining, dateTime, pct } from '../util.js';
+import { esc, clanChip, thBadge, dots, tagPath, WAR_STATE, remaining, dateTime, pct, copyText, nagMessage } from '../util.js';
+
+// 진행 중인 클랜전에서 공격권이 남은 사람 재촉 문구
+function warNag(c) {
+  const w = store.wars[c.tag];
+  if (!w?.members || w.state !== 'inWar') return null;
+  const per = w.attacksPerMember ?? 2;
+  const left = w.members.filter((m) => m.attacks < per);
+  return nagMessage(
+    `⚔️ [${c.name}] 클랜전 공격 부탁드려요!`,
+    `vs ${w.opponent?.name ?? ''} · ${remaining(w.endTime)}`,
+    left.map((m) => `${m.name} (${m.attacks}/${per})`),
+  );
+}
+
+const nagButton = (c, text, live) =>
+  live
+    ? text
+      ? `<button type="button" class="btn btn-sm nag-btn" data-nag="${esc(c.tag)}">미공격 클랜원 재촉 복사</button>`
+      : '<span class="badge badge-full">모두 공격 완료</span>'
+    : '';
 
 const ui = { onlyLeft: false };
 
@@ -39,6 +59,7 @@ function warCard(c) {
       <span class="muted">${w.teamSize}:${w.teamSize}</span>
       <div><b class="mono">★ ${w.opponent?.stars ?? 0}</b><small class="mono muted">${pct(w.opponent?.destruction, 1)}</small></div>
     </div>
+    <div class="nag-line">${nagButton(c, warNag(c), w.state === 'inWar')}</div>
     <p class="war-sum"><span>공격 <b class="mono">${used}/${max}</b></span>
       ${w.state !== 'preparation' ? `<span>미완료 <b class="mono stat-warn">${notDone.length}명</b></span><span>0회 <b class="mono stat-bad">${zero}명</b></span>` : ''}
       <span class="muted">${time}</span></p>
@@ -50,8 +71,17 @@ export default function war(root) {
   root.innerHTML = `
     <div class="page-head"><p class="eyebrow">// CLAN WAR · 공격 횟수</p><h1>클랜전</h1>
       <p class="muted">진행 중인 일반 클랜전에서 클랜원별로 공격을 몇 번 했는지 보여요. 리그전은 리그전 메뉴에서 볼 수 있어요.</p></div>
-    <label class="toggle"><input type="checkbox" id="only" ${ui.onlyLeft ? 'checked' : ''}> 공격 남은 사람만 보기</label>
+    <div class="toolbar"><label class="toggle"><input type="checkbox" id="only" ${ui.onlyLeft ? 'checked' : ''}> 공격 남은 사람만 보기</label>
+      <span class="spacer"></span><button type="button" class="btn nag-btn" data-nag="all">전체 클랜 미공격 재촉 복사</button></div>
     <div class="war-grid" id="wars"></div>`;
+  root.onclick = (e) => {
+    const b = e.target.closest('[data-nag]');
+    if (!b) return;
+    const list = b.dataset.nag === 'all' ? store.clans : store.clans.filter((c) => c.tag === b.dataset.nag);
+    const text = list.map(warNag).filter(Boolean).join('\n\n────────\n\n');
+    if (!text) return alert('지금 공격이 남은 진행 중인 클랜전이 없어요.');
+    copyText(text, b);
+  };
   const draw = () => {
     root.querySelector('#wars').innerHTML = store.clans.map(warCard).join('');
   };

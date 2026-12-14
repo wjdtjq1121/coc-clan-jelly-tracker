@@ -1,5 +1,23 @@
 import { store } from '../data.js';
-import { esc, clanChip, thBadge, dots, tagPath, remaining, dateTime } from '../util.js';
+import { esc, clanChip, thBadge, dots, tagPath, remaining, dateTime, copyText, nagMessage } from '../util.js';
+
+// 현재 클랜원 + 참여했지만 지금은 클랜에 없는 사람
+function raidRows(c, r) {
+  const byTag = new Map((r.members || []).map((m) => [m.tag, m]));
+  const rows = store.members
+    .filter((m) => m.clanTag === c.tag)
+    .map((m) => ({ tag: m.tag, name: m.name, th: m.th, used: byTag.get(m.tag)?.attacks ?? 0, max: byTag.get(m.tag)?.limit ?? 6, inClan: true }));
+  for (const m of r.members || []) if (!rows.some((x) => x.tag === m.tag)) rows.push({ tag: m.tag, name: m.name, th: null, used: m.attacks, max: m.limit, inClan: false });
+  return rows.sort((a, b) => a.used - b.used || (b.th || 0) - (a.th || 0));
+}
+
+// 진행 중인 습격전에서 공격권이 남은 현재 클랜원 재촉 문구
+function raidNag(c) {
+  const r = store.raids[c.tag];
+  if (!r || r.state !== 'ongoing') return null;
+  const left = raidRows(c, r).filter((m) => m.inClan && m.used < m.max);
+  return nagMessage(`🏰 [${c.name}] 습격전 공격 부탁드려요!`, remaining(r.endTime), left.map((m) => `${m.name} (${m.used}/${m.max})`));
+}
 
 const ui = { onlyLeft: false };
 
@@ -9,13 +27,8 @@ function raidCard(c) {
   if (!r) return `<section class="panel war-card" style="--c:${esc(c.color)}">${head('')}<p class="muted">습격전 기록이 없어요.</p></section>`;
 
   const ongoing = r.state === 'ongoing';
-  const byTag = new Map((r.members || []).map((m) => [m.tag, m]));
-  // 현재 클랜원 + 참여했지만 지금은 클랜에 없는 사람
-  const rows = store.members
-    .filter((m) => m.clanTag === c.tag)
-    .map((m) => ({ tag: m.tag, name: m.name, th: m.th, used: byTag.get(m.tag)?.attacks ?? 0, max: byTag.get(m.tag)?.limit ?? 6, inClan: true }));
-  for (const m of r.members || []) if (!rows.some((x) => x.tag === m.tag)) rows.push({ tag: m.tag, name: m.name, th: null, used: m.attacks, max: m.limit, inClan: false });
-  rows.sort((a, b) => a.used - b.used || (b.th || 0) - (a.th || 0));
+  const rows = raidRows(c, r);
+  const nag = ongoing ? raidNag(c) : null;
 
   const used = rows.reduce((s, m) => s + m.used, 0);
   const joined = rows.filter((m) => m.used > 0).length;
@@ -31,6 +44,7 @@ function raidCard(c) {
 
   return `<section class="panel war-card" style="--c:${esc(c.color)}">
     ${head(`<span class="state state-${ongoing ? 'inWar' : 'warEnded'}">${ongoing ? '진행 중' : '종료'}</span>`)}
+    ${ongoing ? `<div class="nag-line">${nag ? `<button type="button" class="btn btn-sm nag-btn" data-nag="${esc(c.tag)}">미공격 클랜원 재촉 복사</button>` : '<span class="badge badge-full">모두 공격 완료</span>'}</div>` : ''}
     <p class="war-sum"><span>참여 <b class="mono">${joined}명</b></span><span>공격 <b class="mono">${used}회</b></span>
       <span>0회 <b class="mono stat-bad">${zero}명</b></span>
       <span class="muted">${ongoing ? remaining(r.endTime) : `${dateTime(r.startTime)} ~ ${dateTime(r.endTime)}`}</span></p>
@@ -42,8 +56,17 @@ export default function raid(root) {
   root.innerHTML = `
     <div class="page-head"><p class="eyebrow">// CAPITAL RAID · 공격 횟수</p><h1>습격전</h1>
       <p class="muted">이번 주(또는 가장 최근) 습격전에서 클랜원별로 공격을 몇 번 했는지 보여요. 기본 5회, 보너스 포함 최대 6회예요.</p></div>
-    <label class="toggle"><input type="checkbox" id="only" ${ui.onlyLeft ? 'checked' : ''}> 공격 남은 사람만 보기</label>
+    <div class="toolbar"><label class="toggle"><input type="checkbox" id="only" ${ui.onlyLeft ? 'checked' : ''}> 공격 남은 사람만 보기</label>
+      <span class="spacer"></span><button type="button" class="btn nag-btn" data-nag="all">전체 클랜 미공격 재촉 복사</button></div>
     <div class="war-grid" id="raids"></div>`;
+  root.onclick = (e) => {
+    const b = e.target.closest('[data-nag]');
+    if (!b) return;
+    const list = b.dataset.nag === 'all' ? store.clans : store.clans.filter((c) => c.tag === b.dataset.nag);
+    const text = list.map(raidNag).filter(Boolean).join('\n\n────────\n\n');
+    if (!text) return alert('지금 공격이 남은 진행 중인 습격전이 없어요.');
+    copyText(text, b);
+  };
   const draw = () => {
     root.querySelector('#raids').innerHTML = store.clans.map(raidCard).join('');
   };
