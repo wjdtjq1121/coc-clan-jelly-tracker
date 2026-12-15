@@ -1,25 +1,18 @@
 {
- "#2G0Q00Y8Y": {
-  "state": "notInWar",
-  "last": null
- },
- "#2JL02Y00L": {
-  "state": "private"
- },
  "#2GRCVJQ2C": {
-  "state": "inWar",
+  "state": "warEnded",
   "type": "regular",
   "teamSize": 30,
   "attacksPerMember": 2,
   "startTime": "2026-12-14T10:20:30.000Z",
   "endTime": "2026-12-15T10:20:30.000Z",
-  "stars": 62,
-  "destruction": 72.666664,
+  "stars": 90,
+  "destruction": 100,
   "opponent": {
    "tag": "#2JCYPRJC2",
    "name": "วัยรุ่นทรงลุง",
-   "stars": 89,
-   "destruction": 99.3
+   "stars": 90,
+   "destruction": 100
   },
   "members": [
    {
@@ -45,8 +38,8 @@
     "name": "고블린 일병",
     "th": 19,
     "pos": 3,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 2,
     "three": 0
    },
    {
@@ -63,9 +56,9 @@
     "name": "koc",
     "th": 19,
     "pos": 5,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 5,
+    "three": 1
    },
    {
     "tag": "#2QVRQU0GQ",
@@ -81,9 +74,9 @@
     "name": "bins",
     "th": 19,
     "pos": 7,
-    "attacks": 1,
-    "stars": 3,
-    "three": 1
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#GJY2YY9VJ",
@@ -99,9 +92,9 @@
     "name": "GangGang223",
     "th": 19,
     "pos": 9,
-    "attacks": 1,
-    "stars": 2,
-    "three": 0
+    "attacks": 2,
+    "stars": 5,
+    "three": 1
    },
    {
     "tag": "#G82YJC9UR",
@@ -126,8 +119,8 @@
     "name": "ＴＲＵＳＴ",
     "th": 18,
     "pos": 12,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 4,
     "three": 0
    },
    {
@@ -144,26 +137,26 @@
     "name": "Hamza3",
     "th": 19,
     "pos": 14,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 4,
+    "three": 1
    },
    {
     "tag": "#Q9YCRCPQY",
     "name": "Reyad10",
     "th": 19,
     "pos": 15,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#8LC0998UJ",
     "name": "고블린 상병",
     "th": 18,
     "pos": 16,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 2,
     "three": 0
    },
    {
@@ -171,9 +164,9 @@
     "name": "공든탑",
     "th": 19,
     "pos": 17,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#2L28PLUYQ",
@@ -189,9 +182,9 @@
     "name": "공든탑v2",
     "th": 19,
     "pos": 19,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#VRQ88VV2",
@@ -207,8 +200,8 @@
     "name": "혼남",
     "th": 18,
     "pos": 21,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 2,
     "three": 0
    },
    {
@@ -216,17 +209,17 @@
     "name": "흔남",
     "th": 18,
     "pos": 22,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#GJQY0CJU9",
     "name": "승진",
     "th": 18,
     "pos": 23,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 2,
     "three": 0
    },
    {
@@ -252,8 +245,8 @@
     "name": "고블린 병장",
     "th": 17,
     "pos": 26,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 2,
     "three": 0
    },
    {
@@ -261,8 +254,8 @@
     "name": "고블린 이병",
     "th": 17,
     "pos": 27,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 2,
     "three": 0
    },
    {
@@ -279,8 +272,8 @@
     "name": "고블린 훈련병",
     "th": 17,
     "pos": 29,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 2,
     "three": 0
    },
    {
@@ -288,30 +281,33 @@
     "name": "공든탑v3",
     "th": 16,
     "pos": 30,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 2,
     "three": 0
    }
   ]
  },
- "#2RVVU0PQR": {
+ "#2JL02Y00L": {
+  "state": "private"
+ },
+ "#2G0Q00Y8Y": {
   "state": "notInWar",
   "last": null
  },
  "#2JQUQ2CPL": {
-  "state": "inWar",
+  "state": "warEnded",
   "type": "regular",
   "teamSize": 30,
   "attacksPerMember": 2,
   "startTime": "2026-12-14T10:25:20.000Z",
   "endTime": "2026-12-15T10:25:20.000Z",
-  "stars": 89,
-  "destruction": 99.26667,
+  "stars": 90,
+  "destruction": 100,
   "opponent": {
    "tag": "#9P8VRPUL",
    "name": "Clash of PinoY",
-   "stars": 78,
-   "destruction": 88.833336
+   "stars": 90,
+   "destruction": 100
   },
   "members": [
    {
@@ -319,8 +315,8 @@
     "name": "leejieun",
     "th": 19,
     "pos": 1,
-    "attacks": 1,
-    "stars": 3,
+    "attacks": 2,
+    "stars": 4,
     "three": 1
    },
    {
@@ -337,8 +333,8 @@
     "name": "kfc",
     "th": 19,
     "pos": 3,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 4,
     "three": 0
    },
    {
@@ -355,26 +351,26 @@
     "name": "용봉구리",
     "th": 19,
     "pos": 5,
-    "attacks": 1,
-    "stars": 2,
-    "three": 0
+    "attacks": 2,
+    "stars": 5,
+    "three": 1
    },
    {
     "tag": "#9UVR9U2GJ",
     "name": "WIZ*ONE",
     "th": 19,
     "pos": 6,
-    "attacks": 1,
-    "stars": 2,
-    "three": 0
+    "attacks": 2,
+    "stars": 5,
+    "three": 1
    },
    {
     "tag": "#290GQU0V2",
     "name": "니니니",
     "th": 19,
     "pos": 7,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 2,
     "three": 0
    },
    {
@@ -436,9 +432,9 @@
     "name": "wooksama",
     "th": 19,
     "pos": 14,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 4,
+    "three": 1
    },
    {
     "tag": "#GYGG2L0GR",
@@ -463,18 +459,18 @@
     "name": "강생구",
     "th": 18,
     "pos": 17,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 5,
+    "three": 1
    },
    {
     "tag": "#9YP9LY00L",
     "name": "jason",
     "th": 18,
     "pos": 18,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 5,
+    "three": 1
    },
    {
     "tag": "#QJ8GYCU9P",
@@ -571,8 +567,8 @@
     "name": "또히공주",
     "th": 15,
     "pos": 29,
-    "attacks": 1,
-    "stars": 3,
+    "attacks": 2,
+    "stars": 5,
     "three": 1
    },
    {
@@ -586,203 +582,9 @@
    }
   ]
  },
- "#2R8G098CP": {
-  "state": "warEnded",
-  "type": "regular",
-  "teamSize": 20,
-  "attacksPerMember": 2,
-  "startTime": "2026-12-10T11:09:25.000Z",
-  "endTime": "2026-12-11T11:59:52.000Z",
-  "stars": 60,
-  "destruction": 100,
-  "opponent": {
-   "tag": "#2QULJJ0U0",
-   "name": "Việt Nam Hội",
-   "stars": 60,
-   "destruction": 100
-  },
-  "members": [
-   {
-    "tag": "#QV9U9Q08V",
-    "name": "장밀크",
-    "th": 19,
-    "pos": 1,
-    "attacks": 2,
-    "stars": 5,
-    "three": 1
-   },
-   {
-    "tag": "#GYLPLCC9",
-    "name": "bins",
-    "th": 19,
-    "pos": 2,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#290GQU0V2",
-    "name": "니니니",
-    "th": 19,
-    "pos": 3,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#UJRJC0P2",
-    "name": "찐찐대장님",
-    "th": 19,
-    "pos": 4,
-    "attacks": 2,
-    "stars": 6,
-    "three": 2
-   },
-   {
-    "tag": "#GR20CYYP9",
-    "name": "Named_Master",
-    "th": 19,
-    "pos": 5,
-    "attacks": 2,
-    "stars": 6,
-    "three": 2
-   },
-   {
-    "tag": "#YYVU280R",
-    "name": "홍이1호",
-    "th": 19,
-    "pos": 6,
-    "attacks": 2,
-    "stars": 6,
-    "three": 2
-   },
-   {
-    "tag": "#2CQUVY00V",
-    "name": "홍이2호",
-    "th": 19,
-    "pos": 7,
-    "attacks": 2,
-    "stars": 4,
-    "three": 1
-   },
-   {
-    "tag": "#8RRVY8UY0",
-    "name": "Alexandre",
-    "th": 19,
-    "pos": 8,
-    "attacks": 2,
-    "stars": 5,
-    "three": 1
-   },
-   {
-    "tag": "#YCGCUUC9U",
-    "name": "Daniel",
-    "th": 19,
-    "pos": 9,
-    "attacks": 2,
-    "stars": 4,
-    "three": 0
-   },
-   {
-    "tag": "#22J8Y09VL",
-    "name": "Alexio",
-    "th": 19,
-    "pos": 10,
-    "attacks": 2,
-    "stars": 5,
-    "three": 1
-   },
-   {
-    "tag": "#QUCYCCQ00",
-    "name": "권기백",
-    "th": 18,
-    "pos": 11,
-    "attacks": 2,
-    "stars": 6,
-    "three": 2
-   },
-   {
-    "tag": "#8PGU29YR2",
-    "name": "홍이3호",
-    "th": 18,
-    "pos": 12,
-    "attacks": 2,
-    "stars": 6,
-    "three": 2
-   },
-   {
-    "tag": "#PP809RCVV",
-    "name": "홍이4호",
-    "th": 18,
-    "pos": 13,
-    "attacks": 2,
-    "stars": 6,
-    "three": 2
-   },
-   {
-    "tag": "#VRQ88VV2",
-    "name": "피순대",
-    "th": 17,
-    "pos": 14,
-    "attacks": 2,
-    "stars": 6,
-    "three": 2
-   },
-   {
-    "tag": "#QJYLLR9QC",
-    "name": "마파두부",
-    "th": 17,
-    "pos": 15,
-    "attacks": 2,
-    "stars": 3,
-    "three": 0
-   },
-   {
-    "tag": "#QUPUUGR8J",
-    "name": "홍이5호",
-    "th": 17,
-    "pos": 16,
-    "attacks": 2,
-    "stars": 6,
-    "three": 2
-   },
-   {
-    "tag": "#YLG9U28RG",
-    "name": "불꽃염력사",
-    "th": 16,
-    "pos": 17,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#GJGUV9PJG",
-    "name": "서든",
-    "th": 16,
-    "pos": 18,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#QRJPV8VCV",
-    "name": "ㅔㅔㅔㅔㅔ",
-    "th": 12,
-    "pos": 19,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#R2VPUJLLV",
-    "name": "홍이6호",
-    "th": 9,
-    "pos": 20,
-    "attacks": 2,
-    "stars": 1,
-    "three": 0
-   }
-  ]
+ "#2RVVU0PQR": {
+  "state": "notInWar",
+  "last": null
  },
  "#9JP888QL": {
   "state": "notInWar",
@@ -1128,5 +930,203 @@
  "#2G9LQG029": {
   "state": "notInWar",
   "last": null
+ },
+ "#2R8G098CP": {
+  "state": "warEnded",
+  "type": "regular",
+  "teamSize": 20,
+  "attacksPerMember": 2,
+  "startTime": "2026-12-10T11:09:25.000Z",
+  "endTime": "2026-12-11T11:59:52.000Z",
+  "stars": 60,
+  "destruction": 100,
+  "opponent": {
+   "tag": "#2QULJJ0U0",
+   "name": "Việt Nam Hội",
+   "stars": 60,
+   "destruction": 100
+  },
+  "members": [
+   {
+    "tag": "#QV9U9Q08V",
+    "name": "장밀크",
+    "th": 19,
+    "pos": 1,
+    "attacks": 2,
+    "stars": 5,
+    "three": 1
+   },
+   {
+    "tag": "#GYLPLCC9",
+    "name": "bins",
+    "th": 19,
+    "pos": 2,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#290GQU0V2",
+    "name": "니니니",
+    "th": 19,
+    "pos": 3,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#UJRJC0P2",
+    "name": "찐찐대장님",
+    "th": 19,
+    "pos": 4,
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
+   },
+   {
+    "tag": "#GR20CYYP9",
+    "name": "Named_Master",
+    "th": 19,
+    "pos": 5,
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
+   },
+   {
+    "tag": "#YYVU280R",
+    "name": "홍이1호",
+    "th": 19,
+    "pos": 6,
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
+   },
+   {
+    "tag": "#2CQUVY00V",
+    "name": "홍이2호",
+    "th": 19,
+    "pos": 7,
+    "attacks": 2,
+    "stars": 4,
+    "three": 1
+   },
+   {
+    "tag": "#8RRVY8UY0",
+    "name": "Alexandre",
+    "th": 19,
+    "pos": 8,
+    "attacks": 2,
+    "stars": 5,
+    "three": 1
+   },
+   {
+    "tag": "#YCGCUUC9U",
+    "name": "Daniel",
+    "th": 19,
+    "pos": 9,
+    "attacks": 2,
+    "stars": 4,
+    "three": 0
+   },
+   {
+    "tag": "#22J8Y09VL",
+    "name": "Alexio",
+    "th": 19,
+    "pos": 10,
+    "attacks": 2,
+    "stars": 5,
+    "three": 1
+   },
+   {
+    "tag": "#QUCYCCQ00",
+    "name": "권기백",
+    "th": 18,
+    "pos": 11,
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
+   },
+   {
+    "tag": "#8PGU29YR2",
+    "name": "홍이3호",
+    "th": 18,
+    "pos": 12,
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
+   },
+   {
+    "tag": "#PP809RCVV",
+    "name": "홍이4호",
+    "th": 18,
+    "pos": 13,
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
+   },
+   {
+    "tag": "#VRQ88VV2",
+    "name": "피순대",
+    "th": 17,
+    "pos": 14,
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
+   },
+   {
+    "tag": "#QJYLLR9QC",
+    "name": "마파두부",
+    "th": 17,
+    "pos": 15,
+    "attacks": 2,
+    "stars": 3,
+    "three": 0
+   },
+   {
+    "tag": "#QUPUUGR8J",
+    "name": "홍이5호",
+    "th": 17,
+    "pos": 16,
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
+   },
+   {
+    "tag": "#YLG9U28RG",
+    "name": "불꽃염력사",
+    "th": 16,
+    "pos": 17,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#GJGUV9PJG",
+    "name": "서든",
+    "th": 16,
+    "pos": 18,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#QRJPV8VCV",
+    "name": "ㅔㅔㅔㅔㅔ",
+    "th": 12,
+    "pos": 19,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#R2VPUJLLV",
+    "name": "홍이6호",
+    "th": 9,
+    "pos": 20,
+    "attacks": 2,
+    "stars": 1,
+    "three": 0
+   }
+  ]
  }
 }
