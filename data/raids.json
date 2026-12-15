@@ -1,10 +1,4 @@
 {
- "#2G0Q00Y8Y": {
-  "state": "ended",
-  "startTime": "2026-11-27T07:00:00.000Z",
-  "endTime": "2026-11-30T07:00:00.000Z",
-  "members": []
- },
  "#2JL02Y00L": {
   "state": "ended",
   "startTime": "2026-12-11T07:00:00.000Z",
@@ -187,6 +181,205 @@
    {
     "tag": "#YQYR9V8U2",
     "name": "⁰ˣ선이♡",
+    "attacks": 6,
+    "limit": 6
+   }
+  ]
+ },
+ "#2G0Q00Y8Y": {
+  "state": "ended",
+  "startTime": "2026-11-27T07:00:00.000Z",
+  "endTime": "2026-11-30T07:00:00.000Z",
+  "members": []
+ },
+ "#2GRCVJQ2C": {
+  "state": "ended",
+  "startTime": "2026-12-11T07:00:00.000Z",
+  "endTime": "2026-12-14T07:00:00.000Z",
+  "members": [
+   {
+    "tag": "#PGRYUU000",
+    "name": "다원파파",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#Q8922PC0J",
+    "name": "츤데레 아재",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#2PGRLGQUJ",
+    "name": "이승편",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GJY2YY9VJ",
+    "name": "찰쓰",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GYLPLCC9",
+    "name": "bins",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#VRQ88VV2",
+    "name": "피순대",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GUGQ2U908",
+    "name": "제피로스",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#8PQ2C020C",
+    "name": "ＴＲＵＳＴ",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#VRJ2G20V",
+    "name": "츠바오",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GU92V29UY",
+    "name": "고블린 병장",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GUGJJJQP0",
+    "name": "생산관리",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#G82YJC9UR",
+    "name": "남풍",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#PJ2RYRVG",
+    "name": "고블린 일병",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GJUQCQ2J8",
+    "name": "공든탑v2",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#LQY0R2P88",
+    "name": "RUNVANCE",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#R990Y2LLQ",
+    "name": "흔남",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#QP80YRR9",
+    "name": "파이리리자몽",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#G8LGR2YCJ",
+    "name": "Hamza3",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#R222UR2CJ",
+    "name": "고블린 이병",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#RY02V2PY8",
+    "name": "메기코코",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GPV9Q9PVP",
+    "name": "바람",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#R8GQ88UQ9",
+    "name": "혼남",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#R0J8GGUJC",
+    "name": "고블린 훈련병",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#Q9YCRCPQY",
+    "name": "Reyad10",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#QRUPGYU0R",
+    "name": "연혜",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#8LC0998UJ",
+    "name": "고블린 상병",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#QVPPVV090",
+    "name": "koc",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GRPCV0JVL",
+    "name": "공든탑",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#LGLVG9GUR",
+    "name": "GangGang223",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GVP29YP8L",
+    "name": "공든탑v3",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GJQY0CJU9",
+    "name": "승진",
     "attacks": 6,
     "limit": 6
    }
@@ -422,199 +615,6 @@
    {
     "tag": "#GYGG2L0GR",
     "name": "런던",
-    "attacks": 6,
-    "limit": 6
-   }
-  ]
- },
- "#2GRCVJQ2C": {
-  "state": "ended",
-  "startTime": "2026-12-11T07:00:00.000Z",
-  "endTime": "2026-12-14T07:00:00.000Z",
-  "members": [
-   {
-    "tag": "#PGRYUU000",
-    "name": "다원파파",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#Q8922PC0J",
-    "name": "츤데레 아재",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#2PGRLGQUJ",
-    "name": "이승편",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#GJY2YY9VJ",
-    "name": "찰쓰",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#GYLPLCC9",
-    "name": "bins",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#VRQ88VV2",
-    "name": "피순대",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#GUGQ2U908",
-    "name": "제피로스",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#8PQ2C020C",
-    "name": "ＴＲＵＳＴ",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#VRJ2G20V",
-    "name": "츠바오",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#GU92V29UY",
-    "name": "고블린 병장",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#GUGJJJQP0",
-    "name": "생산관리",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#G82YJC9UR",
-    "name": "남풍",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#PJ2RYRVG",
-    "name": "고블린 일병",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#GJUQCQ2J8",
-    "name": "공든탑v2",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#LQY0R2P88",
-    "name": "RUNVANCE",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#R990Y2LLQ",
-    "name": "흔남",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#QP80YRR9",
-    "name": "파이리리자몽",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#G8LGR2YCJ",
-    "name": "Hamza3",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#R222UR2CJ",
-    "name": "고블린 이병",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#RY02V2PY8",
-    "name": "메기코코",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#GPV9Q9PVP",
-    "name": "바람",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#R8GQ88UQ9",
-    "name": "혼남",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#R0J8GGUJC",
-    "name": "고블린 훈련병",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#Q9YCRCPQY",
-    "name": "Reyad10",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#QRUPGYU0R",
-    "name": "연혜",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#8LC0998UJ",
-    "name": "고블린 상병",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#QVPPVV090",
-    "name": "koc",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#GRPCV0JVL",
-    "name": "공든탑",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#LGLVG9GUR",
-    "name": "GangGang223",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#GVP29YP8L",
-    "name": "공든탑v3",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#GJQY0CJU9",
-    "name": "승진",
     "attacks": 6,
     "limit": 6
    }

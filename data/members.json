@@ -436,7 +436,7 @@
   "th": 19,
   "exp": 217,
   "trophies": 13,
-  "donations": 368,
+  "donations": 376,
   "received": 821,
   "warPreference": "in",
   "heroes": [
@@ -670,7 +670,7 @@
   "th": 19,
   "exp": 251,
   "trophies": 141,
-  "donations": 4432,
+  "donations": 4530,
   "received": 1243,
   "warPreference": "in",
   "heroes": [
@@ -897,45 +897,6 @@
   "firstSeen": null
  },
  {
-  "tag": "#G09C2U9UL",
-  "name": "thv",
-  "clanTag": "#2JL02Y00L",
-  "role": "member",
-  "th": 19,
-  "exp": 229,
-  "trophies": 4983,
-  "donations": 0,
-  "received": 0,
-  "warPreference": "in",
-  "heroes": [
-   {
-    "name": "Barbarian King",
-    "level": 89
-   },
-   {
-    "name": "Archer Queen",
-    "level": 89
-   },
-   {
-    "name": "Grand Warden",
-    "level": 74
-   },
-   {
-    "name": "Royal Champion",
-    "level": 55
-   },
-   {
-    "name": "Minion Prince",
-    "level": 75
-   },
-   {
-    "name": "Dragon Duke",
-    "level": 25
-   }
-  ],
-  "firstSeen": "2026-12-15T10:48:48.248Z"
- },
- {
   "tag": "#9UVR9U2GJ",
   "name": "WIZ*ONE",
   "clanTag": "#2JQUQ2CPL",
@@ -1060,7 +1021,7 @@
   "th": 19,
   "exp": 238,
   "trophies": 88,
-  "donations": 0,
+  "donations": 62,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1099,8 +1060,8 @@
   "th": 19,
   "exp": 221,
   "trophies": 0,
-  "donations": 7348,
-  "received": 4337,
+  "donations": 7518,
+  "received": 4481,
   "warPreference": "in",
   "heroes": [
    {
@@ -1255,7 +1216,7 @@
   "th": 19,
   "exp": 159,
   "trophies": 160,
-  "donations": 1081,
+  "donations": 1083,
   "received": 1184,
   "warPreference": "in",
   "heroes": [
@@ -1334,7 +1295,7 @@
   "exp": 219,
   "trophies": 162,
   "donations": 678,
-  "received": 896,
+  "received": 953,
   "warPreference": "in",
   "heroes": [
    {
@@ -1371,9 +1332,9 @@
   "role": "admin",
   "th": 19,
   "exp": 243,
-  "trophies": 212,
-  "donations": 2240,
-  "received": 2326,
+  "trophies": 292,
+  "donations": 2260,
+  "received": 2500,
   "warPreference": "out",
   "heroes": [
    {
@@ -1488,9 +1449,9 @@
   "role": "admin",
   "th": 19,
   "exp": 239,
-  "trophies": 4981,
+  "trophies": 5063,
   "donations": 62,
-  "received": 414,
+  "received": 480,
   "warPreference": "in",
   "heroes": [
    {
@@ -1762,7 +1723,7 @@
   "th": 19,
   "exp": 115,
   "trophies": 695,
-  "donations": 0,
+  "donations": 4,
   "received": 0,
   "warPreference": "out",
   "heroes": [
@@ -2386,7 +2347,7 @@
   "th": 19,
   "exp": 232,
   "trophies": 0,
-  "donations": 810,
+  "donations": 857,
   "received": 1150,
   "warPreference": "in",
   "heroes": [
@@ -2464,7 +2425,7 @@
   "th": 19,
   "exp": 163,
   "trophies": 53,
-  "donations": 1491,
+  "donations": 1521,
   "received": 2072,
   "warPreference": "in",
   "heroes": [
@@ -3627,45 +3588,6 @@
   "firstSeen": null
  },
  {
-  "tag": "#2JLUPQ08",
-  "name": "☆☆선이씨☆☆",
-  "clanTag": "#2JL02Y00L",
-  "role": "admin",
-  "th": 17,
-  "exp": 191,
-  "trophies": 0,
-  "donations": 60,
-  "received": 88,
-  "warPreference": "out",
-  "heroes": [
-   {
-    "name": "Barbarian King",
-    "level": 95
-   },
-   {
-    "name": "Archer Queen",
-    "level": 96
-   },
-   {
-    "name": "Grand Warden",
-    "level": 72
-   },
-   {
-    "name": "Royal Champion",
-    "level": 46
-   },
-   {
-    "name": "Minion Prince",
-    "level": 80
-   },
-   {
-    "name": "Dragon Duke",
-    "level": 17
-   }
-  ],
-  "firstSeen": null
- },
- {
   "tag": "#Y00JUU289",
   "name": "Cheneee",
   "clanTag": "#2JQUQ2CPL",
@@ -3856,45 +3778,6 @@
    {
     "name": "Dragon Duke",
     "level": 18
-   }
-  ],
-  "firstSeen": null
- },
- {
-  "tag": "#9LR8CLP00",
-  "name": "yh_holics",
-  "clanTag": "#2JL02Y00L",
-  "role": "admin",
-  "th": 17,
-  "exp": 178,
-  "trophies": 0,
-  "donations": 0,
-  "received": 88,
-  "warPreference": "out",
-  "heroes": [
-   {
-    "name": "Barbarian King",
-    "level": 95
-   },
-   {
-    "name": "Archer Queen",
-    "level": 96
-   },
-   {
-    "name": "Grand Warden",
-    "level": 72
-   },
-   {
-    "name": "Royal Champion",
-    "level": 45
-   },
-   {
-    "name": "Minion Prince",
-    "level": 80
-   },
-   {
-    "name": "Dragon Duke",
-    "level": 16
    }
   ],
   "firstSeen": null
@@ -4093,45 +3976,6 @@
    }
   ],
   "firstSeen": "2026-12-12T02:22:42.976Z"
- },
- {
-  "tag": "#GYPV2PLU8",
-  "name": "선이가해줌!!!",
-  "clanTag": "#2JL02Y00L",
-  "role": "admin",
-  "th": 17,
-  "exp": 192,
-  "trophies": 79,
-  "donations": 0,
-  "received": 0,
-  "warPreference": "out",
-  "heroes": [
-   {
-    "name": "Barbarian King",
-    "level": 98
-   },
-   {
-    "name": "Archer Queen",
-    "level": 96
-   },
-   {
-    "name": "Grand Warden",
-    "level": 75
-   },
-   {
-    "name": "Royal Champion",
-    "level": 45
-   },
-   {
-    "name": "Minion Prince",
-    "level": 82
-   },
-   {
-    "name": "Dragon Duke",
-    "level": 20
-   }
-  ],
-  "firstSeen": "2026-12-12T17:58:08.910Z"
  },
  {
   "tag": "#20U9800YC",
@@ -4368,84 +4212,6 @@
   "firstSeen": null
  },
  {
-  "tag": "#QP229GYL2",
-  "name": "- ` 천마 바라기 ´ -",
-  "clanTag": "#2JL02Y00L",
-  "role": "admin",
-  "th": 16,
-  "exp": 190,
-  "trophies": 0,
-  "donations": 0,
-  "received": 83,
-  "warPreference": "out",
-  "heroes": [
-   {
-    "name": "Barbarian King",
-    "level": 89
-   },
-   {
-    "name": "Archer Queen",
-    "level": 87
-   },
-   {
-    "name": "Grand Warden",
-    "level": 66
-   },
-   {
-    "name": "Royal Champion",
-    "level": 40
-   },
-   {
-    "name": "Minion Prince",
-    "level": 70
-   },
-   {
-    "name": "Dragon Duke",
-    "level": 12
-   }
-  ],
-  "firstSeen": "2026-12-12T17:58:08.910Z"
- },
- {
-  "tag": "#YYPRJRYJ",
-  "name": "⁰ˣ쭈선♡",
-  "clanTag": "#2JL02Y00L",
-  "role": "admin",
-  "th": 16,
-  "exp": 184,
-  "trophies": 42,
-  "donations": 60,
-  "received": 0,
-  "warPreference": "out",
-  "heroes": [
-   {
-    "name": "Barbarian King",
-    "level": 94
-   },
-   {
-    "name": "Archer Queen",
-    "level": 95
-   },
-   {
-    "name": "Grand Warden",
-    "level": 70
-   },
-   {
-    "name": "Royal Champion",
-    "level": 45
-   },
-   {
-    "name": "Minion Prince",
-    "level": 73
-   },
-   {
-    "name": "Dragon Duke",
-    "level": 15
-   }
-  ],
-  "firstSeen": "2026-12-12T17:58:08.910Z"
- },
- {
   "tag": "#8YR99RVU",
   "name": "MeltingACE",
   "clanTag": "#2JQUQ2CPL",
@@ -4678,45 +4444,6 @@
    }
   ],
   "firstSeen": null
- },
- {
-  "tag": "#L99UJG289",
-  "name": "선이쮸♡",
-  "clanTag": "#2JL02Y00L",
-  "role": "admin",
-  "th": 16,
-  "exp": 168,
-  "trophies": 0,
-  "donations": 0,
-  "received": 0,
-  "warPreference": "in",
-  "heroes": [
-   {
-    "name": "Barbarian King",
-    "level": 90
-   },
-   {
-    "name": "Archer Queen",
-    "level": 90
-   },
-   {
-    "name": "Grand Warden",
-    "level": 67
-   },
-   {
-    "name": "Royal Champion",
-    "level": 41
-   },
-   {
-    "name": "Minion Prince",
-    "level": 72
-   },
-   {
-    "name": "Dragon Duke",
-    "level": 13
-   }
-  ],
-  "firstSeen": "2026-12-12T17:58:08.910Z"
  },
  {
   "tag": "#R2U82RRC2",
@@ -5105,41 +4832,6 @@
   "firstSeen": null
  },
  {
-  "tag": "#YQUYVJJCR",
-  "name": "선이♡",
-  "clanTag": "#2JL02Y00L",
-  "role": "coLeader",
-  "th": 14,
-  "exp": 140,
-  "trophies": 0,
-  "donations": 5,
-  "received": 0,
-  "warPreference": "out",
-  "heroes": [
-   {
-    "name": "Barbarian King",
-    "level": 75
-   },
-   {
-    "name": "Archer Queen",
-    "level": 77
-   },
-   {
-    "name": "Grand Warden",
-    "level": 53
-   },
-   {
-    "name": "Royal Champion",
-    "level": 26
-   },
-   {
-    "name": "Minion Prince",
-    "level": 52
-   }
-  ],
-  "firstSeen": null
- },
- {
   "tag": "#YVVJUQUJC",
   "name": "실력자",
   "clanTag": "#2RVVU0PQR",
@@ -5173,41 +4865,6 @@
    }
   ],
   "firstSeen": null
- },
- {
-  "tag": "#GQCGYU28U",
-  "name": "또써니야!!",
-  "clanTag": "#2JL02Y00L",
-  "role": "admin",
-  "th": 13,
-  "exp": 108,
-  "trophies": 0,
-  "donations": 0,
-  "received": 0,
-  "warPreference": "out",
-  "heroes": [
-   {
-    "name": "Barbarian King",
-    "level": 66
-   },
-   {
-    "name": "Archer Queen",
-    "level": 71
-   },
-   {
-    "name": "Grand Warden",
-    "level": 50
-   },
-   {
-    "name": "Royal Champion",
-    "level": 25
-   },
-   {
-    "name": "Minion Prince",
-    "level": 50
-   }
-  ],
-  "firstSeen": "2026-12-12T17:58:08.910Z"
  },
  {
   "tag": "#YGJYLJUR2",
