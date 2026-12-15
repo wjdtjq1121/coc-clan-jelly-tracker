@@ -285,5 +285,190 @@
   "name": "카르페디엠",
   "clanTag": "#2JL02Y00L",
   "th": 18
+ },
+ {
+  "type": "move",
+  "at": "2026-12-15T01:21:18.251Z",
+  "tag": "#L290QYR2Q",
+  "name": "우라공",
+  "clanTag": "#2GRCVJQ2C",
+  "from": "#2JL02Y00L",
+  "th": 19
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-15T01:21:18.251Z",
+  "tag": "#880LPRPYL",
+  "name": "Blaze669",
+  "clanTag": "#2JL02Y00L",
+  "th": 19
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-15T01:21:18.251Z",
+  "tag": "#2UJY0V8QP",
+  "name": "crira",
+  "clanTag": "#2JL02Y00L",
+  "th": 19
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-15T01:21:18.251Z",
+  "tag": "#GJVYPQRRG",
+  "name": "Jun",
+  "clanTag": "#2JL02Y00L",
+  "th": 19
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-15T01:21:18.251Z",
+  "tag": "#J0G28QPG",
+  "name": "xido",
+  "clanTag": "#2JL02Y00L",
+  "th": 19
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-15T01:21:18.251Z",
+  "tag": "#G2RCR8RJ",
+  "name": "ZERO",
+  "clanTag": "#2JL02Y00L",
+  "th": 19
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-15T01:21:18.251Z",
+  "tag": "#GVCRRVY2",
+  "name": "달이",
+  "clanTag": "#2JL02Y00L",
+  "th": 19
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-15T01:21:18.251Z",
+  "tag": "#8PG92RQUG",
+  "name": "데우스 마칼리안",
+  "clanTag": "#2JL02Y00L",
+  "th": 19
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-15T01:21:18.251Z",
+  "tag": "#2L9YVGJUG",
+  "name": "백만불쌍꺼풀",
+  "clanTag": "#2JL02Y00L",
+  "th": 19
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-15T01:21:18.251Z",
+  "tag": "#2RU2JC09L",
+  "name": "뵈년",
+  "clanTag": "#2JL02Y00L",
+  "th": 19
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-15T01:21:18.251Z",
+  "tag": "#9YP92L0UL",
+  "name": "생이",
+  "clanTag": "#2JL02Y00L",
+  "th": 19
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-15T01:21:18.251Z",
+  "tag": "#GCUJQYCCG",
+  "name": "쉿궁",
+  "clanTag": "#2JL02Y00L",
+  "th": 19
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-15T01:21:18.251Z",
+  "tag": "#R999V209",
+  "name": "스머프",
+  "clanTag": "#2JL02Y00L",
+  "th": 19
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-15T01:21:18.251Z",
+  "tag": "#GCQP2YJ2P",
+  "name": "억조",
+  "clanTag": "#2JL02Y00L",
+  "th": 19
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-15T01:21:18.251Z",
+  "tag": "#GVRJPG9GJ",
+  "name": "억조창생",
+  "clanTag": "#2JL02Y00L",
+  "th": 19
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-15T01:21:18.251Z",
+  "tag": "#UJ0UQ8L9",
+  "name": "운영자",
+  "clanTag": "#2JL02Y00L",
+  "th": 19
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-15T01:21:18.251Z",
+  "tag": "#CUCY28R0",
+  "name": "육개장",
+  "clanTag": "#2JL02Y00L",
+  "th": 19
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-15T01:21:18.251Z",
+  "tag": "#GCJULPYGR",
+  "name": "중생",
+  "clanTag": "#2JL02Y00L",
+  "th": 19
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-15T01:21:18.251Z",
+  "tag": "#28G8U0C82",
+  "name": "창생",
+  "clanTag": "#2JL02Y00L",
+  "th": 19
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-15T01:21:18.251Z",
+  "tag": "#GC2CCUGQC",
+  "name": "창생이",
+  "clanTag": "#2JL02Y00L",
+  "th": 19
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-15T01:21:18.251Z",
+  "tag": "#Q0PVRUJ2J",
+  "name": "혜연",
+  "clanTag": "#2JL02Y00L",
+  "th": 19
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-15T01:21:18.251Z",
+  "tag": "#Y2L09LRUQ",
+  "name": "HORIZON",
+  "clanTag": "#2JL02Y00L",
+  "th": 17
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-15T01:21:18.251Z",
+  "tag": "#QRUPGYU0R",
+  "name": "연혜",
+  "clanTag": "#2JL02Y00L",
+  "th": 15
  }
 ]
