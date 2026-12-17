@@ -95,7 +95,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 109
+    "level": 110
    },
    {
     "name": "Grand Warden",
@@ -124,8 +124,8 @@
   "th": 19,
   "exp": 251,
   "trophies": 0,
-  "donations": 2385,
-  "received": 5068,
+  "donations": 2440,
+  "received": 5162,
   "warPreference": "in",
   "heroes": [
    {
@@ -437,7 +437,7 @@
   "exp": 251,
   "trophies": 496,
   "donations": 5637,
-  "received": 1995,
+  "received": 2089,
   "warPreference": "in",
   "heroes": [
    {
@@ -670,8 +670,8 @@
   "th": 19,
   "exp": 231,
   "trophies": 134,
-  "donations": 202,
-  "received": 462,
+  "donations": 242,
+  "received": 522,
   "warPreference": "in",
   "heroes": [
    {
@@ -709,7 +709,7 @@
   "th": 19,
   "exp": 224,
   "trophies": 104,
-  "donations": 1487,
+  "donations": 1529,
   "received": 1919,
   "warPreference": "in",
   "heroes": [
@@ -748,7 +748,7 @@
   "th": 19,
   "exp": 221,
   "trophies": 0,
-  "donations": 8801,
+  "donations": 8825,
   "received": 4855,
   "warPreference": "in",
   "heroes": [
@@ -1059,9 +1059,9 @@
   "role": "admin",
   "th": 19,
   "exp": 229,
-  "trophies": 326,
-  "donations": 1746,
-  "received": 1556,
+  "trophies": 449,
+  "donations": 2152,
+  "received": 1724,
   "warPreference": "in",
   "heroes": [
    {
@@ -1138,7 +1138,7 @@
   "th": 19,
   "exp": 155,
   "trophies": 182,
-  "donations": 1101,
+  "donations": 1146,
   "received": 5472,
   "warPreference": "in",
   "heroes": [
@@ -1160,7 +1160,7 @@
    },
    {
     "name": "Minion Prince",
-    "level": 78
+    "level": 79
    },
    {
     "name": "Dragon Duke",
@@ -1178,7 +1178,7 @@
   "exp": 136,
   "trophies": 183,
   "donations": 1396,
-  "received": 4490,
+  "received": 4674,
   "warPreference": "in",
   "heroes": [
    {
@@ -1255,7 +1255,7 @@
   "th": 19,
   "exp": 233,
   "trophies": 47,
-  "donations": 1061,
+  "donations": 1118,
   "received": 731,
   "warPreference": "in",
   "heroes": [
@@ -1411,8 +1411,8 @@
   "th": 19,
   "exp": 251,
   "trophies": 494,
-  "donations": 5304,
-  "received": 1818,
+  "donations": 5324,
+  "received": 1907,
   "warPreference": "in",
   "heroes": [
    {
