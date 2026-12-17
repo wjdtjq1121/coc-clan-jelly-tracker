@@ -825,7 +825,7 @@
   "role": "admin",
   "th": 19,
   "exp": 277,
-  "trophies": 112,
+  "trophies": 137,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -1137,7 +1137,7 @@
   "role": "coLeader",
   "th": 19,
   "exp": 155,
-  "trophies": 250,
+  "trophies": 265,
   "donations": 1146,
   "received": 5848,
   "warPreference": "in",
@@ -2424,7 +2424,7 @@
   "role": "admin",
   "th": 18,
   "exp": 205,
-  "trophies": 213,
+  "trophies": 222,
   "donations": 1132,
   "received": 1947,
   "warPreference": "in",
@@ -2548,7 +2548,7 @@
   "heroes": [
    {
     "name": "Barbarian King",
-    "level": 68
+    "level": 69
    },
    {
     "name": "Archer Queen",
@@ -2580,7 +2580,7 @@
   "role": "admin",
   "th": 18,
   "exp": 185,
-  "trophies": 265,
+  "trophies": 281,
   "donations": 1077,
   "received": 2378,
   "warPreference": "in",

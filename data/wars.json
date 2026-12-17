@@ -1,4 +1,11 @@
 {
+ "#2G0Q00Y8Y": {
+  "state": "notInWar",
+  "last": null
+ },
+ "#2JL02Y00L": {
+  "state": "private"
+ },
  "#2JQUQ2CPL": {
   "state": "preparation",
   "type": "regular",
@@ -331,13 +338,6 @@
     "three": 0
    }
   ]
- },
- "#2JL02Y00L": {
-  "state": "private"
- },
- "#2G0Q00Y8Y": {
-  "state": "notInWar",
-  "last": null
  },
  "#2GRCVJQ2C": {
   "state": "preparation",
@@ -934,13 +934,13 @@
   "attacksPerMember": 2,
   "startTime": "2026-12-17T00:41:15.000Z",
   "endTime": "2026-12-18T00:41:15.000Z",
-  "stars": 24,
-  "destruction": 61.266666,
+  "stars": 25,
+  "destruction": 61.733334,
   "opponent": {
    "tag": "#2PVRQUR2Q",
    "name": "ALFAS CHILLAN B",
-   "stars": 15,
-   "destruction": 38.6
+   "stars": 18,
+   "destruction": 45.266666
   },
   "members": [
    {
@@ -1002,9 +1002,9 @@
     "name": "Alexio",
     "th": 19,
     "pos": 7,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 5,
+    "three": 1
    },
    {
     "tag": "#8PGU29YR2",
