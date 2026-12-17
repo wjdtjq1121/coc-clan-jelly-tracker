@@ -280,7 +280,7 @@
   "th": 19,
   "exp": 232,
   "trophies": 1003,
-  "donations": 5465,
+  "donations": 5554,
   "received": 2603,
   "warPreference": "in",
   "heroes": [
@@ -475,8 +475,8 @@
   "th": 19,
   "exp": 231,
   "trophies": 0,
-  "donations": 3040,
-  "received": 2050,
+  "donations": 3103,
+  "received": 2292,
   "warPreference": "in",
   "heroes": [
    {
@@ -739,45 +739,6 @@
    }
   ],
   "firstSeen": null
- },
- {
-  "tag": "#J0G28QPG",
-  "name": "xido",
-  "clanTag": "#2JL02Y00L",
-  "role": "admin",
-  "th": 19,
-  "exp": 254,
-  "trophies": 0,
-  "donations": 64,
-  "received": 0,
-  "warPreference": "in",
-  "heroes": [
-   {
-    "name": "Barbarian King",
-    "level": 110
-   },
-   {
-    "name": "Archer Queen",
-    "level": 110
-   },
-   {
-    "name": "Grand Warden",
-    "level": 86
-   },
-   {
-    "name": "Royal Champion",
-    "level": 55
-   },
-   {
-    "name": "Minion Prince",
-    "level": 95
-   },
-   {
-    "name": "Dragon Duke",
-    "level": 25
-   }
-  ],
-  "firstSeen": "2026-12-15T10:48:48.248Z"
  },
  {
   "tag": "#82QQY2UCL",
@@ -1060,7 +1021,7 @@
   "th": 19,
   "exp": 229,
   "trophies": 250,
-  "donations": 2059,
+  "donations": 2442,
   "received": 218,
   "warPreference": "in",
   "heroes": [
@@ -1098,9 +1059,9 @@
   "role": "admin",
   "th": 19,
   "exp": 229,
-  "trophies": 187,
+  "trophies": 264,
   "donations": 1746,
-  "received": 1451,
+  "received": 1514,
   "warPreference": "in",
   "heroes": [
    {
@@ -1144,7 +1105,7 @@
   "heroes": [
    {
     "name": "Barbarian King",
-    "level": 52
+    "level": 53
    },
    {
     "name": "Archer Queen",
@@ -1255,7 +1216,7 @@
   "th": 19,
   "exp": 224,
   "trophies": 221,
-  "donations": 218,
+  "donations": 306,
   "received": 648,
   "warPreference": "in",
   "heroes": [
@@ -1333,7 +1294,7 @@
   "th": 19,
   "exp": 214,
   "trophies": 146,
-  "donations": 643,
+  "donations": 707,
   "received": 635,
   "warPreference": "in",
   "heroes": [
@@ -1371,7 +1332,7 @@
   "role": "admin",
   "th": 19,
   "exp": 222,
-  "trophies": 460,
+  "trophies": 500,
   "donations": 593,
   "received": 384,
   "warPreference": "in",
@@ -1449,8 +1410,8 @@
   "role": "admin",
   "th": 19,
   "exp": 251,
-  "trophies": 471,
-  "donations": 5302,
+  "trophies": 494,
+  "donations": 5304,
   "received": 1818,
   "warPreference": "in",
   "heroes": [
@@ -1526,10 +1487,10 @@
   "clanTag": "#2GRCVJQ2C",
   "role": "admin",
   "th": 19,
-  "exp": 142,
-  "trophies": 444,
+  "exp": 143,
+  "trophies": 531,
   "donations": 0,
-  "received": 1563,
+  "received": 1946,
   "warPreference": "in",
   "heroes": [
    {
@@ -1554,7 +1515,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 25
+    "level": 27
    }
   ],
   "firstSeen": "2026-12-12T02:22:42.976Z"
@@ -1567,8 +1528,8 @@
   "th": 19,
   "exp": 252,
   "trophies": 1010,
-  "donations": 9657,
-  "received": 5877,
+  "donations": 9789,
+  "received": 5879,
   "warPreference": "in",
   "heroes": [
    {
@@ -1917,7 +1878,7 @@
   "role": "admin",
   "th": 18,
   "exp": 233,
-  "trophies": 206,
+  "trophies": 236,
   "donations": 1084,
   "received": 796,
   "warPreference": "in",
@@ -2190,9 +2151,9 @@
   "role": "admin",
   "th": 18,
   "exp": 175,
-  "trophies": 512,
+  "trophies": 574,
   "donations": 783,
-  "received": 3976,
+  "received": 4154,
   "warPreference": "in",
   "heroes": [
    {
@@ -2230,8 +2191,8 @@
   "th": 18,
   "exp": 223,
   "trophies": 0,
-  "donations": 600,
-  "received": 767,
+  "donations": 689,
+  "received": 855,
   "warPreference": "out",
   "heroes": [
    {
@@ -2424,7 +2385,7 @@
   "role": "leader",
   "th": 18,
   "exp": 228,
-  "trophies": 75,
+  "trophies": 102,
   "donations": 266,
   "received": 174,
   "warPreference": "in",
@@ -2658,8 +2619,8 @@
   "role": "admin",
   "th": 18,
   "exp": 241,
-  "trophies": 384,
-  "donations": 1365,
+  "trophies": 424,
+  "donations": 1429,
   "received": 1988,
   "warPreference": "in",
   "heroes": [
@@ -3868,8 +3829,8 @@
   "th": 15,
   "exp": 113,
   "trophies": 411,
-  "donations": 672,
-  "received": 1866,
+  "donations": 722,
+  "received": 1934,
   "warPreference": "in",
   "heroes": [
    {

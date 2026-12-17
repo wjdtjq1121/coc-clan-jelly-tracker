@@ -1,7 +1,4 @@
 {
- "#2JL02Y00L": {
-  "state": "private"
- },
  "#2GRCVJQ2C": {
   "state": "inWar",
   "type": "regular",
@@ -14,8 +11,8 @@
   "opponent": {
    "tag": "#200CPV9VY",
    "name": "⭐️FREEDOM⭐️",
-   "stars": 72,
-   "destruction": 85.46667
+   "stars": 76,
+   "destruction": 86.933334
   },
   "members": [
    {
@@ -290,6 +287,10 @@
    }
   ]
  },
+ "#2G0Q00Y8Y": {
+  "state": "notInWar",
+  "last": null
+ },
  "#2JQUQ2CPL": {
   "state": "inWar",
   "type": "regular",
@@ -338,9 +339,9 @@
     "name": "MOSFET",
     "th": 19,
     "pos": 4,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 5,
+    "three": 1
    },
    {
     "tag": "#9J2JQUGP",
@@ -356,9 +357,9 @@
     "name": "용봉구리",
     "th": 19,
     "pos": 6,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#9UVR9U2GJ",
@@ -500,8 +501,8 @@
     "name": "강생구",
     "th": 18,
     "pos": 22,
-    "attacks": 1,
-    "stars": 3,
+    "attacks": 2,
+    "stars": 5,
     "three": 1
    },
    {
@@ -668,9 +669,8 @@
    }
   ]
  },
- "#2G0Q00Y8Y": {
-  "state": "notInWar",
-  "last": null
+ "#2JL02Y00L": {
+  "state": "private"
  },
  "#2RVVU0PQR": {
   "state": "notInWar",
@@ -1017,10 +1017,6 @@
    ]
   }
  },
- "#2G9LQG029": {
-  "state": "notInWar",
-  "last": null
- },
  "#2R8G098CP": {
   "state": "inWar",
   "type": "regular",
@@ -1173,5 +1169,9 @@
     "three": 0
    }
   ]
+ },
+ "#2G9LQG029": {
+  "state": "notInWar",
+  "last": null
  }
 }
