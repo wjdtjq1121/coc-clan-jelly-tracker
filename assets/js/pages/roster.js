@@ -1,6 +1,6 @@
 import { store, loadSeason } from '../data.js';
-import { admin, onAdminChange, getVotes, getRoster, saveRoster, adminSetVote, adminClearVotes, adminCall, targetSeason, isManualTag } from '../db.js';
-import { buildCandidates, recommend, previousSeasonKey, candidateCmp, WEIGHTS } from '../recommend.js';
+import { admin, onAdminChange, getVotes, getRoster, saveRoster, getRosterConfig, saveRosterConfig, ROSTER_SIZES, adminSetVote, adminClearVotes, adminCall, targetSeason, isManualTag } from '../db.js';
+import { buildCandidates, recommend, previousSeasonKey, thCmp, WEIGHTS } from '../recommend.js';
 import { esc, clanChip, thBadge, tagPath, timeAgo } from '../util.js';
 
 const monthLabel = (s) => `${s.slice(0, 4)}년 ${Number(s.slice(5, 7))}월`;
@@ -17,9 +17,9 @@ export default async function roster(root) {
   const season = ui.season;
   root.innerHTML = '<p class="empty">명단을 불러오는 중이에요.</p>';
 
-  let votes, saved;
+  let votes, saved, cfg;
   try {
-    [votes, saved] = await Promise.all([getVotes(season), getRoster(season)]);
+    [votes, saved, cfg] = await Promise.all([getVotes(season), getRoster(season), getRosterConfig(season)]);
   } catch (e) {
     root.innerHTML = `<p class="empty">명단을 불러오지 못했어요: ${esc(e.message)}</p>`;
     return;
@@ -42,8 +42,21 @@ export default async function roster(root) {
     }));
   const cands = [...buildCandidates(prevSeason), ...extra];
   const candBy = Object.fromEntries(cands.map((c) => [c.tag, c]));
-  const rosterClans = (store.config.roster?.clans || []).map((r) => ({ ...r, clan: store.clanByTag[r.tag] }));
-  const rosterTags = new Set(rosterClans.map((r) => r.tag));
+  // 리그전 구성: 쓸 클랜과 정원 (관리자가 바꿀 수 있어요)
+  let rosterClans, rosterTags;
+  const setClans = (list) => {
+    rosterClans = list.map((r) => ({ ...r, clan: store.clanByTag[r.tag] }));
+    rosterTags = new Set(list.map((r) => r.tag));
+  };
+  setClans(cfg.clans);
+  const clanName = (r) => r.clan?.name || r.tag;
+  // 화면과 저장 순서는 항상 홀 순 (같은 홀이면 추천 순서)
+  const planCmp = (a, b) => {
+    const ca = candBy[a.tag];
+    const cb = candBy[b.tag];
+    return ca && cb ? thCmp(ca, cb) : ca ? -1 : cb ? 1 : (a.order || 0) - (b.order || 0);
+  };
+  const sorted = () => [...plan].sort(planCmp);
 
   // 작업용 명단: 저장본이 있으면 저장본, 없으면 자동 추천
   const fromSaved = () =>
@@ -54,7 +67,7 @@ export default async function roster(root) {
       order: r.sort_order,
       reason: candBy[r.player_tag]?.reason || r.reason,
     }));
-  const fromRecommend = () => recommend(cands, votes).map((p) => ({ tag: p.tag, name: p.name, clan: p.clan, order: p.order, reason: p.reason }));
+  const fromRecommend = () => recommend(cands, votes, rosterClans).map((p) => ({ tag: p.tag, name: p.name, clan: p.clan, order: p.order, reason: p.reason }));
   let plan = saved.length ? fromSaved() : fromRecommend();
   let msg = '';
   const selected = new Set(); // 후보에서 체크한 사람
@@ -69,8 +82,7 @@ export default async function roster(root) {
     }
     save.state = 'saving';
     drawStatus();
-    const rows = [...plan]
-      .sort((a, b) => a.order - b.order)
+    const rows = sorted()
       .map((p, i) => ({ tag: p.tag, name: p.name, clan: p.clan, position: p.clan ? 'main' : 'sub', order: i + 1, reason: candBy[p.tag]?.reason || p.reason }));
     save.inflight = adminCall(() => saveRoster(season, rows))
       .then(() => {
@@ -119,7 +131,7 @@ export default async function roster(root) {
     const gone = !m ? (isManualTag(p.tag) ? '<span class="badge badge-new">수동 추가</span>' : '<span class="badge badge-out">연합에 없음</span>') : '';
     const clanOpts = [
       ...(p.clan ? [] : [['', '클랜 선택']]),
-      ...rosterClans.map((r) => [r.tag, r.clan?.name || r.tag]),
+      ...rosterClans.map((r) => [r.tag, clanName(r)]),
       ['__remove', '명단에서 빼기'],
     ]
       .map(([val, label]) => `<option value="${esc(val)}" ${val === (p.clan || '') ? 'selected' : ''}>${esc(label)}</option>`)
@@ -143,7 +155,7 @@ export default async function roster(root) {
       ? `<div class="bulk-bar">
           <label class="toggle"><input type="checkbox" id="select-all" ${allOn ? 'checked' : ''}> 전체 선택</label>
           <span class="muted">${selN}명 선택</span><span class="spacer"></span>
-          <select id="bulk-move" aria-label="선택한 인원 팀으로 이동" ${selN ? '' : 'disabled'}><option value="">선택한 인원 팀으로 이동…</option>${rosterClans.map((r) => `<option value="${esc(r.tag)}">${esc(r.clan?.name || r.tag)}</option>`).join('')}</select>
+          <select id="bulk-move" aria-label="선택한 인원 팀으로 이동" ${selN ? '' : 'disabled'}><option value="">선택한 인원 팀으로 이동…</option>${rosterClans.map((r) => `<option value="${esc(r.tag)}">${esc(clanName(r))}</option>`).join('')}</select>
           <button type="button" class="btn btn-sm btn-danger" id="bulk-remove" ${selN ? '' : 'disabled'}>참여 목록에서 빼기</button>
         </div>`
       : '';
@@ -158,10 +170,10 @@ export default async function roster(root) {
 
   function draw() {
     const editable = admin.ok;
-    const ordered = [...plan].sort((a, b) => a.order - b.order);
+    const ordered = sorted();
     const inN = Object.values(votes).filter((v) => v.vote === 'in').length;
     const planned = inPlan();
-    const newVoters = cands.filter((c) => votes[c.tag]?.vote === 'in' && !planned.has(c.tag)).sort(candidateCmp);
+    const newVoters = cands.filter((c) => votes[c.tag]?.vote === 'in' && !planned.has(c.tag)).sort(thCmp);
     const noAnswer = store.members.filter((m) => !votes[m.tag]).sort((a, b) => (b.th || 0) - (a.th || 0));
     const outs = store.members.filter((m) => votes[m.tag]?.vote === 'out');
 
@@ -183,14 +195,18 @@ export default async function roster(root) {
         <button class="btn" id="copy">텍스트 복사</button>
         ${editable ? '<button class="btn" id="auto">자동 추천 다시 적용</button><button class="btn" id="clear">비우기</button><button class="btn btn-primary" id="save">저장</button>' : ''}
       </div>
+      ${editable ? `<button type="button" class="cfg-btn" id="cfg-open">
+        <span class="cfg-btn-title">⚙ 리그전 구성</span>
+        <span class="cfg-btn-sub">${rosterClans.map((r) => `<span class="cfg-pill" style="--c:${esc(r.clan?.color || '#888')}">${esc(clanName(r))} <b>${r.size}인</b></span>`).join('')}<span class="muted">총 ${rosterClans.reduce((n, r) => n + r.size, 0)}명</span></span>
+        <span class="cfg-btn-go">클랜 · 인원수 바꾸기 →</span></button>` : ''}
       ${msg ? `<p class="notice">${esc(msg)}</p>` : ''}
       ${editable ? '<p class="muted">관리자 모드 · 바꾸면 바로 저장돼요.</p>' : '<p class="muted">보기 전용이에요. 배정을 바꾸려면 오른쪽 위 관리자 모드로 들어와 주세요.</p>'}
       <details class="panel rule"><summary>자동 추천 기준</summary>
         <ol>
-          <li><b>지난달 리그전 7전 21★ 퍼펙트</b>는 무조건 맨 앞이에요. 그 안에서는 TH → 3성률 → 영웅 순.</li>
-          <li>나머지는 점수 순: 리그전 별 ${WEIGHTS.cwl}점 + 타운홀 ${WEIGHTS.th}점 + 클랜전 3성률 ${WEIGHTS.rate}점 (동점이면 영웅 진행률).</li>
+          <li><b>타운홀이 높은 순서</b>대로 채워요. 주전도 후보도 홀 순으로 보여요.</li>
+          <li>타운홀이 같으면 <b>지난달 리그전 7전 21★ 퍼펙트</b>가 먼저, 그다음은 점수 순: 리그전 별 ${WEIGHTS.cwl}점 + 타운홀 ${WEIGHTS.th}점 + 클랜전 3성률 ${WEIGHTS.rate}점 (동점이면 영웅 진행률).</li>
           <li>3성률은 일반 클랜전 기록(공격 4회 이상)으로 계산하고, 기록이 부족하면 리그전 3성률을 써요.</li>
-          <li>센 순서대로 ${rosterClans.map((r) => `${esc(r.clan?.name || r.tag)} ${r.size}명`).join(' → ')}을 채우고 남는 참여자는 후보예요.</li>
+          <li>위에서부터 ${rosterClans.map((r) => `${esc(clanName(r))} ${r.size}명`).join(' → ')}을 채우고 남는 참여자는 후보예요. 클랜과 인원수는 리그전 구성에서 바꿔요.</li>
         </ol></details>
       ${sections}
       ${section('후보', subs, null, editable, editable)}
@@ -202,17 +218,113 @@ export default async function roster(root) {
             ${votes[m.tag]?.vote === 'out' ? '<span class="badge badge-out">불참</span>' : '<span class="badge">미응답</span>'}<span class="spacer"></span>
             ${editable ? `<button class="btn btn-sm" data-setvote="in">참여로</button><button class="btn btn-sm" data-setvote="out">불참으로</button>` : ''}</li>`)
           .join('')}</ul></details>`;
+    root.append(cfgDlg);
     bind();
   }
 
-  // 후보로 옮길 때는 후보 맨 아래로 보내요
-  const nextOrder = () => Math.max(0, ...plan.map((p) => p.order)) + 1;
+  // ---------- 리그전 구성 (쓸 클랜 · 15인/30인) ----------
+  const cfgDlg = document.createElement('dialog');
+  cfgDlg.className = 'dlg dlg-wide';
+  cfgDlg.setAttribute('aria-labelledby', 'cfg-title');
+  let draft = []; // [{tag, on, size}] 켜진 것들의 순서 = 채우는 순서
+  let cfgErr = '';
+  function drawCfg() {
+    const on = draft.filter((d) => d.on);
+    const total = on.reduce((n, d) => n + d.size, 0);
+    const inN = Object.values(votes).filter((v) => v.vote === 'in').length;
+    const gap = inN - total;
+    const row = (d) => {
+      const c = store.clanByTag[d.tag];
+      const i = on.indexOf(d);
+      const count = store.members.filter((m) => m.clanTag === d.tag).length;
+      return `<li class="cfg-row ${d.on ? 'is-on' : ''}" data-tag="${esc(d.tag)}">
+        <label class="cfg-pick"><input type="checkbox" data-on ${d.on ? 'checked' : ''}>
+          ${d.on ? `<span class="mono cfg-no">${i + 1}</span>` : ''}${clanChip(c)}<small class="muted">현재 ${count}명</small></label>
+        <span class="spacer"></span>
+        ${d.on ? `<div class="seg" role="group" aria-label="${esc(c?.name || d.tag)} 인원수">${ROSTER_SIZES.map((s) => `<button type="button" data-size="${s}" class="${d.size === s ? 'on' : ''}" aria-pressed="${d.size === s}">${s}인</button>`).join('')}</div>
+          <div class="cfg-move"><button type="button" class="btn btn-sm" data-move="-1" aria-label="위로" ${i === 0 ? 'disabled' : ''}>▲</button><button type="button" class="btn btn-sm" data-move="1" aria-label="아래로" ${i === on.length - 1 ? 'disabled' : ''}>▼</button></div>` : ''}
+      </li>`;
+    };
+    cfgDlg.innerHTML = `<form method="dialog">
+      <h2 id="cfg-title">${monthLabel(season)} 리그전 구성</h2>
+      <p class="muted">리그전에 쓸 클랜을 고르고 15인 · 30인을 정해요. 번호 순서대로 타운홀 높은 사람부터 채워요.</p>
+      <ul class="cfg-list">${[...on, ...draft.filter((d) => !d.on)].map(row).join('')}</ul>
+      <p class="cfg-sum"><b>${on.length}개 클랜 · 정원 ${total}명</b> <span class="muted">· 참여 신청 ${inN}명</span>
+        ${!on.length ? '' : gap > 0 ? `<span class="stat-warn">· ${gap}명은 후보</span>` : gap < 0 ? `<span class="stat-warn">· ${-gap}명 부족</span>` : '<span class="stat-good">· 딱 맞아요</span>'}</p>
+      <label class="toggle"><input type="checkbox" id="cfg-reassign" ${cfgDlg.dataset.reassign === '1' ? 'checked' : ''}> 저장하면서 홀 순으로 다시 자동 배정하기</label>
+      <p class="stat-bad" role="alert">${esc(cfgErr)}</p>
+      <div class="actions"><button type="button" class="btn btn-ghost" data-close>취소</button><button type="button" class="btn btn-primary" data-save ${on.length ? '' : 'disabled'}>구성 저장</button></div>
+    </form>`;
+  }
+  function openCfg() {
+    const cur = Object.fromEntries(rosterClans.map((r) => [r.tag, r]));
+    draft = [
+      ...rosterClans.map((r) => ({ tag: r.tag, on: true, size: r.size })),
+      ...store.clans.filter((c) => !cur[c.tag]).map((c) => ({ tag: c.tag, on: false, size: 15 })),
+    ];
+    cfgErr = '';
+    // 아직 손대지 않은 자동 추천 상태면 다시 배정하는 쪽이 기본
+    cfgDlg.dataset.reassign = save.state === 'unsaved' ? '1' : '0';
+    drawCfg();
+    cfgDlg.showModal();
+  }
+  cfgDlg.addEventListener('change', (e) => {
+    if (e.target.id === 'cfg-reassign') cfgDlg.dataset.reassign = e.target.checked ? '1' : '0';
+    if (!e.target.matches('[data-on]')) return;
+    const d = draft.find((x) => x.tag === e.target.closest('[data-tag]').dataset.tag);
+    d.on = e.target.checked;
+    // 새로 켠 클랜은 맨 뒤 순서로
+    if (d.on) draft.push(draft.splice(draft.indexOf(d), 1)[0]);
+    cfgErr = '';
+    drawCfg();
+  });
+  cfgDlg.addEventListener('click', async (e) => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    if (b.dataset.close != null) return cfgDlg.close();
+    const d = draft.find((x) => x.tag === b.closest('[data-tag]')?.dataset.tag);
+    if (b.dataset.size) {
+      d.size = Number(b.dataset.size);
+      return drawCfg();
+    }
+    if (b.dataset.move) {
+      const on = draft.filter((x) => x.on);
+      const other = on[on.indexOf(d) + Number(b.dataset.move)];
+      if (!other) return;
+      const [i, j] = [draft.indexOf(d), draft.indexOf(other)];
+      [draft[i], draft[j]] = [draft[j], draft[i]];
+      return drawCfg();
+    }
+    if (b.dataset.save == null) return;
+    const clans = draft.filter((x) => x.on).map((x) => ({ tag: x.tag, size: x.size }));
+    if (!clans.length) return;
+    const reassign = cfgDlg.dataset.reassign === '1';
+    b.disabled = true;
+    b.textContent = '저장 중…';
+    try {
+      await adminCall(() => saveRosterConfig(season, clans));
+    } catch (err) {
+      cfgErr = /admin_save_roster_config|cwl_roster_config|schema cache/.test(err.message)
+        ? '구성 저장 기능이 아직 서버(DB)에 적용되지 않았어요. 마이그레이션을 먼저 적용해 주세요.'
+        : `저장 실패: ${err.message}`;
+      return admin.ok ? drawCfg() : cfgDlg.close();
+    }
+    const wasAuto = save.state === 'unsaved';
+    setClans(clans);
+    if (reassign || wasAuto) plan = fromRecommend();
+    else for (const p of plan) if (p.clan && !rosterTags.has(p.clan)) p.clan = null; // 빠진 클랜의 주전은 후보로
+    cfgDlg.close();
+    msg = `리그전 구성을 저장했어요: ${rosterClans.map((r) => `${clanName(r)} ${r.size}인`).join(' · ')}${reassign || wasAuto ? ' · 홀 순으로 다시 배정했어요.' : ''}`;
+    draw();
+    if (reassign || !wasAuto) persist();
+  });
 
   function bind() {
     root.querySelector('#prev').onclick = () => ((ui.season = shiftMonth(season, -1)), roster(root));
     root.querySelector('#next').onclick = () => ((ui.season = shiftMonth(season, 1)), roster(root));
     root.querySelector('#copy').onclick = copyText;
     if (!admin.ok) return;
+    root.querySelector('#cfg-open').onclick = openCfg;
     root.querySelector('#auto').onclick = () => {
       if (!confirm('지금 명단을 자동 추천으로 바꿀까요? 바로 저장돼요.')) return;
       plan = fromRecommend();
@@ -222,16 +334,10 @@ export default async function roster(root) {
     };
     root.querySelector('#clear').onclick = () => {
       if (!confirm('모든 멤버를 후보로 옮기고 팀 명단을 비울까요? 바로 저장돼요.')) return;
-      // 지금 명단 + 아직 명단에 없는 참여자까지 전부 후보로, 추천 순서대로
+      // 지금 명단 + 아직 명단에 없는 참여자까지 전부 후보로
       const planned = inPlan();
-      const rest = cands.filter((c) => votes[c.tag]?.vote === 'in' && !planned.has(c.tag)).sort(candidateCmp);
-      const all = [...plan.map((p) => ({ ...p, clan: null })), ...rest.map((c) => ({ tag: c.tag, name: c.name, clan: null, reason: c.reason }))];
-      all.sort((a, b) => {
-        const ca = candBy[a.tag];
-        const cb = candBy[b.tag];
-        return ca && cb ? candidateCmp(ca, cb) : ca ? -1 : cb ? 1 : 0;
-      });
-      plan = all.map((p, i) => ({ ...p, order: i + 1 }));
+      const rest = cands.filter((c) => votes[c.tag]?.vote === 'in' && !planned.has(c.tag));
+      plan = [...plan.map((p) => ({ ...p, clan: null })), ...rest.map((c) => ({ tag: c.tag, name: c.name, clan: null, order: 0, reason: c.reason }))];
       changed();
       msg = '팀 명단을 비웠어요. 모든 멤버가 후보에 있어요.';
       draw();
@@ -283,9 +389,8 @@ export default async function roster(root) {
     });
     root.querySelector('#addnew')?.addEventListener('click', () => {
       const planned = inPlan();
-      let order = nextOrder() - 1;
-      for (const c of cands.filter((c) => votes[c.tag]?.vote === 'in' && !planned.has(c.tag)).sort(candidateCmp))
-        plan.push({ tag: c.tag, name: c.name, clan: null, order: ++order, reason: c.reason });
+      for (const c of cands.filter((c) => votes[c.tag]?.vote === 'in' && !planned.has(c.tag)))
+        plan.push({ tag: c.tag, name: c.name, clan: null, order: 0, reason: c.reason });
       changed();
     });
     root.querySelectorAll('select[data-field="clan"]').forEach((sel) =>
@@ -301,7 +406,6 @@ export default async function roster(root) {
       b.addEventListener('click', () => {
         const p = plan.find((x) => x.tag === b.closest('[data-tag]').dataset.tag);
         p.clan = null;
-        p.order = nextOrder();
         changed();
       }),
     );
@@ -322,11 +426,11 @@ export default async function roster(root) {
   }
 
   async function copyText() {
-    const ordered = [...plan].sort((a, b) => a.order - b.order);
+    const ordered = sorted();
     const lines = [`📋 ${monthLabel(season)} 리그전 명단`, ''];
     for (const r of rosterClans) {
       const list = ordered.filter((p) => p.clan === r.tag);
-      lines.push(`[${r.clan?.name || r.tag}] ${list.length}/${r.size}명`);
+      lines.push(`[${clanName(r)}] ${list.length}/${r.size}명`);
       list.forEach((p, i) => lines.push(`${i + 1}. ${p.name} (TH${store.memberByTag[p.tag]?.th ?? '?'})`));
       lines.push('');
     }

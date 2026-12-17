@@ -60,6 +60,21 @@ export const getRoster = (season) =>
   req(`cwl_roster?season=eq.${encodeURIComponent(season)}&select=player_tag,player_name,clan_tag,position,sort_order,reason,updated_at&order=sort_order`);
 export const saveRoster = (season, rows) => rpc('admin_save_roster', { p_token: admin.token, p_season: season, p_rows: rows });
 
+// ---------- 리그전 구성 (쓸 클랜과 15인/30인) ----------
+export const ROSTER_SIZES = [15, 30];
+// 그 시즌에 저장된 구성이 없으면 가장 최근 시즌 구성, 그것도 없으면 config.json 기본값을 써요
+export async function getRosterConfig(season) {
+  try {
+    const rows = await req(`cwl_roster_config?season=lte.${encodeURIComponent(season)}&select=season,clans&order=season.desc&limit=1`);
+    const clans = (rows[0]?.clans || [])
+      .filter((c) => store.clanByTag[c.tag] && ROSTER_SIZES.includes(c.size))
+      .map((c) => ({ tag: c.tag, size: c.size }));
+    if (clans.length) return { clans, from: rows[0].season };
+  } catch {}
+  return { clans: (store.config.roster?.clans || []).map((c) => ({ tag: c.tag, size: c.size })), from: null };
+}
+export const saveRosterConfig = (season, clans) => rpc('admin_save_roster_config', { p_token: admin.token, p_season: season, p_clans: clans });
+
 // ---------- 관리자 ----------
 export async function adminInit() {
   if (!admin.token) return false;

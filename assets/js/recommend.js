@@ -1,13 +1,14 @@
 // 리그전 추천 명단
 //
-// 정렬 규칙
-//   1. 지난달 리그전 7전 21★ 퍼펙트 → 무조건 맨 앞 (그 안에서는 TH → 3성률 → 영웅 순)
-//   2. 나머지는 점수 순. 리그전 기록이 가장 크게 반영돼요.
+// 정렬 규칙 (thCmp)
+//   1. 타운홀이 높은 순
+//   2. 타운홀이 같으면 지난달 리그전 7전 21★ 퍼펙트가 먼저 (그 안에서는 3성률 → 영웅 순)
+//   3. 그다음은 점수 순. 리그전 기록이 가장 크게 반영돼요.
 //        리그전 별 (21개 만점)        60점
 //        타운홀 (연합 최고 TH 기준)    25점
 //        클랜전 3성률                  15점
 //      동점이면 영웅 진행률이 높은 순
-//   3. 위에서부터 config.roster.clans 순서대로 정원을 채우고, 남는 참여자는 후보
+//   4. 위에서부터 리그전 구성(관리자가 정한 클랜 순서·정원)대로 채우고, 남는 참여자는 후보
 
 import { store, seasonPlayers } from './data.js';
 
@@ -74,10 +75,13 @@ export const candidateCmp = (a, b) => {
   return b.score - a.score || (b.m.heroPct || 0) - (a.m.heroPct || 0);
 };
 
-// 참여자 → 클랜 배정. 반환: [{tag,name,clan,position,order,reason}]
-export function recommend(candidates, votes) {
-  const pool = candidates.filter((c) => votes[c.tag]?.vote === 'in').sort(candidateCmp);
-  const slots = (store.config.roster?.clans || []).map((c) => ({ ...c, left: c.size }));
+// 홀(타운홀) 순. 같은 홀 안에서는 기존 추천 순서
+export const thCmp = (a, b) => (b.th || 0) - (a.th || 0) || candidateCmp(a, b);
+
+// 참여자 → 클랜 배정. clans: [{tag,size}] 채우는 순서. 반환: [{tag,name,clan,position,order,reason}]
+export function recommend(candidates, votes, clans = store.config.roster?.clans || []) {
+  const pool = candidates.filter((c) => votes[c.tag]?.vote === 'in').sort(thCmp);
+  const slots = clans.map((c) => ({ ...c, left: c.size }));
   let si = 0;
   return pool.map((c, i) => {
     while (si < slots.length && slots[si].left <= 0) si++;

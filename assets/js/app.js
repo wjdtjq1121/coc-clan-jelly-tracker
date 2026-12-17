@@ -9,7 +9,7 @@ import me from './pages/me.js';
 import apply from './pages/apply.js';
 import roster from './pages/roster.js';
 import timer from './pages/timer.js';
-import { admin, adminInit, adminLogin, adminLogout, onAdminChange, triggerSync } from './db.js';
+import { admin, adminInit, adminLogin, adminLogout, onAdminChange, triggerSync, getRosterConfig, targetSeason } from './db.js';
 import { WEIGHTS } from './recommend.js';
 
 const ROUTES = [
@@ -61,12 +61,14 @@ adminBtn.addEventListener('click', async () => {
 });
 
 // ---------- 자동 추천 방식 안내 ----------
-function openRules() {
-  const order = (store.config?.roster?.clans || []).map((r) => `${esc(store.clanByTag[r.tag]?.name || r.tag)} ${r.size}명`).join(' → ');
+async function openRules() {
+  const { clans } = await getRosterConfig(targetSeason());
+  const order = clans.map((r) => `${esc(store.clanByTag[r.tag]?.name || r.tag)} ${r.size}명`).join(' → ');
   rulesDlg.querySelector('#rules-body').innerHTML = `<ol>
-    <li>지난달 리그전에서 <b>7전 21★</b>을 기록한 사람이 맨 앞이에요. 그 안에서는 TH → 3성률 → 영웅 순으로 정렬해요.</li>
-    <li>나머지는 점수 순이에요. 리그전 별 ${WEIGHTS.cwl}점, 타운홀 ${WEIGHTS.th}점, 클랜전 3성률 ${WEIGHTS.rate}점이고, 동점이면 영웅 진행률을 봐요.</li>
-    <li>센 순서대로 ${order}을 채우고, 남는 참여자는 후보로 둬요.</li>
+    <li><b>타운홀이 높은 순서</b>대로 채워요.</li>
+    <li>타운홀이 같으면 지난달 리그전에서 <b>7전 21★</b>을 기록한 사람이 먼저예요.</li>
+    <li>그다음은 점수 순이에요. 리그전 별 ${WEIGHTS.cwl}점, 타운홀 ${WEIGHTS.th}점, 클랜전 3성률 ${WEIGHTS.rate}점이고, 동점이면 영웅 진행률을 봐요.</li>
+    <li>위에서부터 ${order}을 채우고, 남는 참여자는 후보로 둬요. 클랜과 인원수는 관리자가 리그전 구성에서 정해요.</li>
     <li>사람마다 추천 이유가 붙어요. 예: <code>21★ 퍼펙트 (지난달 리그전) · TH19 · 3성률 100% (7/7, 리그전)</code></li>
   </ol>
   <p class="muted">추천은 참고용이고, 최종 명단은 관리자가 확인하고 정해요.</p>`;

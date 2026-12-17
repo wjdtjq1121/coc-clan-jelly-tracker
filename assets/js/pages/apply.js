@@ -1,5 +1,5 @@
 import { store } from '../data.js';
-import { getVotes, castVote, targetSeason, manualTag, isManualTag } from '../db.js';
+import { getVotes, castVote, getRosterConfig, targetSeason, manualTag, isManualTag } from '../db.js';
 import { esc, clanChip, thBadge, normTag, debounce, timeAgo } from '../util.js';
 
 const MY_KEY = 'my-tag';
@@ -9,15 +9,15 @@ const monthLabel = (season) => `${season.slice(0, 4)}년 ${Number(season.slice(5
 export default async function apply(root) {
   const season = targetSeason();
   root.innerHTML = '<p class="empty">참여 현황을 불러오는 중이에요.</p>';
-  let votes;
+  let votes, cfg;
   try {
-    votes = await getVotes(season);
+    [votes, cfg] = await Promise.all([getVotes(season), getRosterConfig(season)]);
   } catch (e) {
     root.innerHTML = `<p class="empty">참여 현황을 불러오지 못했어요: ${esc(e.message)}</p>`;
     return;
   }
   const ui = { q: '', manualOpen: false };
-  const rosterClans = (store.config.roster?.clans || []).map((r) => store.clanByTag[r.tag]).filter(Boolean);
+  const rosterClans = cfg.clans.map((r) => store.clanByTag[r.tag]).filter(Boolean);
 
   const badge = (v) =>
     v?.vote === 'in' ? '<span class="badge badge-full">참여</span>' : v?.vote === 'out' ? '<span class="badge badge-out">불참</span>' : '<span class="badge">미응답</span>';
