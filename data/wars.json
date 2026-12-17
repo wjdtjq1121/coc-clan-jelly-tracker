@@ -3,6 +3,249 @@
   "state": "notInWar",
   "last": null
  },
+ "#2GRCVJQ2C": {
+  "state": "preparation",
+  "type": "regular",
+  "teamSize": 25,
+  "attacksPerMember": 2,
+  "startTime": "2026-12-18T10:05:14.000Z",
+  "endTime": "2026-12-19T10:05:14.000Z",
+  "stars": 0,
+  "destruction": 0,
+  "opponent": {
+   "tag": "#29CP02L82",
+   "name": "รักคุณเทาฟ้า",
+   "stars": 0,
+   "destruction": 0
+  },
+  "members": [
+   {
+    "tag": "#QP80YRR9",
+    "name": "파이리리자몽",
+    "th": 19,
+    "pos": 1,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#Q8922PC0J",
+    "name": "츤데레 아재",
+    "th": 19,
+    "pos": 2,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#G82YJC9UR",
+    "name": "남풍",
+    "th": 19,
+    "pos": 3,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#VRJ2G20V",
+    "name": "츠바오",
+    "th": 19,
+    "pos": 4,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#PJ2RYRVG",
+    "name": "고블린 일병",
+    "th": 19,
+    "pos": 5,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#QVPPVV090",
+    "name": "koc",
+    "th": 19,
+    "pos": 6,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#2QVRQU0GQ",
+    "name": "God bless you⚡️",
+    "th": 19,
+    "pos": 7,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#GYLPLCC9",
+    "name": "bins",
+    "th": 19,
+    "pos": 8,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#L290QYR2Q",
+    "name": "우라공",
+    "th": 19,
+    "pos": 9,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#LGLVG9GUR",
+    "name": "GangGang223",
+    "th": 19,
+    "pos": 10,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#GJY2YY9VJ",
+    "name": "찰쓰",
+    "th": 19,
+    "pos": 11,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#GPV9Q9PVP",
+    "name": "바람",
+    "th": 19,
+    "pos": 12,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#QUCYCCQ00",
+    "name": "권기백",
+    "th": 19,
+    "pos": 13,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#RL8CQRVU",
+    "name": "Good luck⭐️",
+    "th": 18,
+    "pos": 14,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#G8LGR2YCJ",
+    "name": "Hamza3",
+    "th": 19,
+    "pos": 15,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#Q9YCRCPQY",
+    "name": "Reyad10",
+    "th": 19,
+    "pos": 16,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#8LC0998UJ",
+    "name": "고블린 상병",
+    "th": 18,
+    "pos": 17,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#GRPCV0JVL",
+    "name": "공든탑",
+    "th": 19,
+    "pos": 18,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#2L28PLUYQ",
+    "name": "Pray for you ⭐️",
+    "th": 18,
+    "pos": 19,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#GJUQCQ2J8",
+    "name": "공든탑v2",
+    "th": 19,
+    "pos": 20,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#VRQ88VV2",
+    "name": "피순대",
+    "th": 17,
+    "pos": 21,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#R8GQ88UQ9",
+    "name": "혼남",
+    "th": 18,
+    "pos": 22,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#R990Y2LLQ",
+    "name": "흔남",
+    "th": 18,
+    "pos": 23,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#GUGQ2U908",
+    "name": "제피로스",
+    "th": 19,
+    "pos": 24,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#GVP29YP8L",
+    "name": "공든탑v3",
+    "th": 16,
+    "pos": 25,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   }
+  ]
+ },
  "#2JL02Y00L": {
   "state": "private"
  },
@@ -333,249 +576,6 @@
     "name": "또히낭군",
     "th": 15,
     "pos": 35,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   }
-  ]
- },
- "#2GRCVJQ2C": {
-  "state": "preparation",
-  "type": "regular",
-  "teamSize": 25,
-  "attacksPerMember": 2,
-  "startTime": "2026-12-18T10:05:14.000Z",
-  "endTime": "2026-12-19T10:05:14.000Z",
-  "stars": 0,
-  "destruction": 0,
-  "opponent": {
-   "tag": "#29CP02L82",
-   "name": "รักคุณเทาฟ้า",
-   "stars": 0,
-   "destruction": 0
-  },
-  "members": [
-   {
-    "tag": "#QP80YRR9",
-    "name": "파이리리자몽",
-    "th": 19,
-    "pos": 1,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#Q8922PC0J",
-    "name": "츤데레 아재",
-    "th": 19,
-    "pos": 2,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#G82YJC9UR",
-    "name": "남풍",
-    "th": 19,
-    "pos": 3,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#VRJ2G20V",
-    "name": "츠바오",
-    "th": 19,
-    "pos": 4,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#PJ2RYRVG",
-    "name": "고블린 일병",
-    "th": 19,
-    "pos": 5,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#QVPPVV090",
-    "name": "koc",
-    "th": 19,
-    "pos": 6,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#2QVRQU0GQ",
-    "name": "God bless you⚡️",
-    "th": 19,
-    "pos": 7,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#GYLPLCC9",
-    "name": "bins",
-    "th": 19,
-    "pos": 8,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#L290QYR2Q",
-    "name": "우라공",
-    "th": 19,
-    "pos": 9,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#LGLVG9GUR",
-    "name": "GangGang223",
-    "th": 19,
-    "pos": 10,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#GJY2YY9VJ",
-    "name": "찰쓰",
-    "th": 19,
-    "pos": 11,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#GPV9Q9PVP",
-    "name": "바람",
-    "th": 19,
-    "pos": 12,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#QUCYCCQ00",
-    "name": "권기백",
-    "th": 19,
-    "pos": 13,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#RL8CQRVU",
-    "name": "Good luck⭐️",
-    "th": 18,
-    "pos": 14,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#G8LGR2YCJ",
-    "name": "Hamza3",
-    "th": 19,
-    "pos": 15,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#Q9YCRCPQY",
-    "name": "Reyad10",
-    "th": 19,
-    "pos": 16,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#8LC0998UJ",
-    "name": "고블린 상병",
-    "th": 18,
-    "pos": 17,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#GRPCV0JVL",
-    "name": "공든탑",
-    "th": 19,
-    "pos": 18,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#2L28PLUYQ",
-    "name": "Pray for you ⭐️",
-    "th": 18,
-    "pos": 19,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#GJUQCQ2J8",
-    "name": "공든탑v2",
-    "th": 19,
-    "pos": 20,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#VRQ88VV2",
-    "name": "피순대",
-    "th": 17,
-    "pos": 21,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#R8GQ88UQ9",
-    "name": "혼남",
-    "th": 18,
-    "pos": 22,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#R990Y2LLQ",
-    "name": "흔남",
-    "th": 18,
-    "pos": 23,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#GUGQ2U908",
-    "name": "제피로스",
-    "th": 19,
-    "pos": 24,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#GVP29YP8L",
-    "name": "공든탑v3",
-    "th": 16,
-    "pos": 25,
     "attacks": 0,
     "stars": 0,
     "three": 0
@@ -934,8 +934,8 @@
   "attacksPerMember": 2,
   "startTime": "2026-12-17T00:41:15.000Z",
   "endTime": "2026-12-18T00:41:15.000Z",
-  "stars": 25,
-  "destruction": 61.733334,
+  "stars": 44,
+  "destruction": 99.666664,
   "opponent": {
    "tag": "#2PVRQUR2Q",
    "name": "ALFAS CHILLAN B",
@@ -966,18 +966,18 @@
     "name": "홍이1호",
     "th": 19,
     "pos": 3,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#2CQUVY00V",
     "name": "홍이2호",
     "th": 19,
     "pos": 4,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 5,
+    "three": 1
    },
    {
     "tag": "#8RRVY8UY0",
@@ -1011,27 +1011,27 @@
     "name": "홍이3호",
     "th": 18,
     "pos": 8,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 5,
+    "three": 1
    },
    {
     "tag": "#YYUCPLPLJ",
     "name": "불도넛",
     "th": 18,
     "pos": 9,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#PP809RCVV",
     "name": "홍이4호",
     "th": 18,
     "pos": 10,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 1,
+    "stars": 3,
+    "three": 1
    },
    {
     "tag": "#QJYLLR9QC",
@@ -1047,9 +1047,9 @@
     "name": "홍이5호",
     "th": 17,
     "pos": 12,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#YLG9U28RG",
