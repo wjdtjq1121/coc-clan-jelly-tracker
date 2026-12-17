@@ -85,8 +85,8 @@
   "th": 19,
   "exp": 254,
   "trophies": 52,
-  "donations": 688,
-  "received": 1742,
+  "donations": 777,
+  "received": 1802,
   "warPreference": "in",
   "heroes": [
    {
@@ -357,7 +357,7 @@
   "role": "admin",
   "th": 19,
   "exp": 243,
-  "trophies": 124,
+  "trophies": 144,
   "donations": 680,
   "received": 678,
   "warPreference": "in",
@@ -436,7 +436,7 @@
   "th": 19,
   "exp": 251,
   "trophies": 329,
-  "donations": 5151,
+  "donations": 5255,
   "received": 1619,
   "warPreference": "in",
   "heroes": [
@@ -707,7 +707,7 @@
   "clanTag": "#2JQUQ2CPL",
   "role": "admin",
   "th": 19,
-  "exp": 223,
+  "exp": 224,
   "trophies": 104,
   "donations": 1482,
   "received": 1919,
@@ -982,7 +982,7 @@
   "th": 19,
   "exp": 220,
   "trophies": 313,
-  "donations": 1032,
+  "donations": 1092,
   "received": 1185,
   "warPreference": "in",
   "heroes": [
@@ -1022,7 +1022,7 @@
   "exp": 243,
   "trophies": 977,
   "donations": 2718,
-  "received": 4178,
+  "received": 4222,
   "warPreference": "out",
   "heroes": [
    {
@@ -1217,7 +1217,7 @@
   "exp": 136,
   "trophies": 183,
   "donations": 1396,
-  "received": 4242,
+  "received": 4302,
   "warPreference": "in",
   "heroes": [
    {
@@ -1644,7 +1644,7 @@
   "role": "admin",
   "th": 19,
   "exp": 204,
-  "trophies": 123,
+  "trophies": 132,
   "donations": 325,
   "received": 620,
   "warPreference": "in",
@@ -1761,7 +1761,7 @@
   "role": "coLeader",
   "th": 19,
   "exp": 163,
-  "trophies": 79,
+  "trophies": 92,
   "donations": 2222,
   "received": 2284,
   "warPreference": "in",
@@ -2192,7 +2192,7 @@
   "exp": 175,
   "trophies": 512,
   "donations": 783,
-  "received": 3887,
+  "received": 3976,
   "warPreference": "in",
   "heroes": [
    {
@@ -3594,7 +3594,7 @@
   "role": "admin",
   "th": 16,
   "exp": 147,
-  "trophies": 227,
+  "trophies": 257,
   "donations": 64,
   "received": 0,
   "warPreference": "in",
@@ -3609,7 +3609,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 66
+    "level": 67
    },
    {
     "name": "Royal Champion",
