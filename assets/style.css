@@ -277,7 +277,18 @@ tr.row-zero td { background: rgba(248, 113, 113, 0.07); }
 .roster-tbl select { background: var(--bg2); border: 1px solid var(--line); border-radius: 8px; padding: 4px 6px; font-size: 12px; }
 .nowrap { white-space: nowrap; }
 tr.row-perfect td:first-child { box-shadow: inset 3px 0 0 var(--warn); }
-@media (max-width: 640px) { .sync { display: none; } }
+.sync-status { display: inline-flex; align-items: center; gap: 8px; }
+.topbar .btn { white-space: nowrap; }
+/* 모바일: 동기화 상태 글자는 숨기고, 관리자용 수동 동기화 버튼만 남겨요 */
+@media (max-width: 640px) {
+  .sync-status, .sync-eta { display: none; }
+  .topbar-right { gap: 8px; }
+  .sync .btn { margin-right: 0; }
+  .sync-note {
+    position: absolute; top: 100%; right: 10px; max-width: calc(100% - 20px); margin-top: 6px;
+    padding: 6px 10px; border-radius: 8px; background: var(--panel); border: 1px solid var(--line); font-size: 12px;
+  }
+}
 
 /* ---------- 참여 신청 보드 / 추천 방식 ---------- */
 .nav-btn { display: flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 10px; white-space: nowrap; color: var(--accent2); font-weight: 600; background: transparent; border: 1px dashed var(--line); cursor: pointer; }

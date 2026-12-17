@@ -140,20 +140,20 @@ function renderNav(active) {
 
 function renderSync() {
   if (store.status === 'loading') {
-    syncEl.innerHTML = '<span class="pulse"></span>불러오는 중';
+    syncEl.innerHTML = '<span class="sync-status"><span class="pulse"></span>불러오는 중</span>';
     return;
   }
   if (store.status === 'empty') {
-    syncEl.innerHTML = '<span class="pulse warn"></span>첫 동기화 대기 중';
+    syncEl.innerHTML = '<span class="sync-status"><span class="pulse warn"></span>첫 동기화 대기 중</span>';
     return;
   }
   const m = store.meta;
   const err = m.errors?.length ? ` · <span class="stat-warn" title="${esc(m.errors.join('\n'))}">오류 ${m.errors.length}건</span>` : '';
   const btn = admin.ok
-    ? `<button type="button" class="btn btn-sm" id="sync-now" ${syncState.busy ? 'disabled' : ''}>${syncState.busy ? '동기화 중… (1~3분)' : '수동 동기화'}</button>`
+    ? `<button type="button" class="btn btn-sm" id="sync-now" ${syncState.busy ? 'disabled' : ''}>${syncState.busy ? '동기화 중…<span class="sync-eta"> (1~3분)</span>' : '수동 동기화'}</button>`
     : '';
-  const note = syncState.note ? `<span class="stat-warn">${esc(syncState.note)}</span>` : '';
-  syncEl.innerHTML = `${btn}${note}<span class="pulse ok"></span><span title="${esc(dateTime(m.updatedAt))}">${timeAgo(m.updatedAt)} 동기화</span> · 매시간${err}`;
+  const note = syncState.note ? `<span class="stat-warn sync-note">${esc(syncState.note)}</span>` : '';
+  syncEl.innerHTML = `${btn}${note}<span class="sync-status"><span class="pulse ok"></span><span title="${esc(dateTime(m.updatedAt))}">${timeAgo(m.updatedAt)} 동기화</span> · 매시간${err}</span>`;
 }
 
 let cleanup = null;
