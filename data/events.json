@@ -959,5 +959,45 @@
   "name": "혜연",
   "clanTag": "#2JL02Y00L",
   "th": 19
+ },
+ {
+  "type": "join",
+  "at": "2026-12-17T04:13:44.474Z",
+  "tag": "#R0YL9LRGP",
+  "name": "실버",
+  "clanTag": "#2G0Q00Y8Y",
+  "th": 3
+ },
+ {
+  "type": "join",
+  "at": "2026-12-17T04:13:44.474Z",
+  "tag": "#GU8G898UU",
+  "name": "베이",
+  "clanTag": "#2RVVU0PQR",
+  "th": 3
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-17T04:13:44.474Z",
+  "tag": "#2RU2JC09L",
+  "name": "뵈년",
+  "clanTag": "#2JL02Y00L",
+  "th": 19
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-17T04:13:44.474Z",
+  "tag": "#Y2L09LRUQ",
+  "name": "HORIZON",
+  "clanTag": "#2JL02Y00L",
+  "th": 17
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-17T04:13:44.474Z",
+  "tag": "#YLG9U28RG",
+  "name": "불꽃염력사",
+  "clanTag": "#2R8G098CP",
+  "th": 16
  }
 ]
