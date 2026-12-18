@@ -37,12 +37,24 @@
    {
     "tag": "#GUGQ2U908",
     "name": "제피로스",
-    "attacks": 2,
+    "attacks": 6,
     "limit": 6
    },
    {
     "tag": "#8PQ2C020C",
     "name": "ＴＲＵＳＴ",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#G82YJC9UR",
+    "name": "남풍",
+    "attacks": 2,
+    "limit": 6
+   },
+   {
+    "tag": "#GJUQCQ2J8",
+    "name": "공든탑v2",
     "attacks": 6,
     "limit": 6
    },
@@ -65,8 +77,26 @@
     "limit": 6
    },
    {
+    "tag": "#GRPCV0JVL",
+    "name": "공든탑",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
     "tag": "#LGLVG9GUR",
     "name": "GangGang223",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GVP29YP8L",
+    "name": "공든탑v3",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GJQY0CJU9",
+    "name": "승진",
     "attacks": 6,
     "limit": 6
    }
@@ -140,6 +170,18 @@
   ]
  },
  "#2RVVU0PQR": {
+  "state": "ended",
+  "startTime": "2026-12-04T07:00:00.000Z",
+  "endTime": "2026-12-07T07:00:00.000Z",
+  "members": []
+ },
+ "#9JP888QL": {
+  "state": "ended",
+  "startTime": "2026-12-11T07:00:00.000Z",
+  "endTime": "2026-12-14T07:00:00.000Z",
+  "members": []
+ },
+ "#2G9LQG029": {
   "state": "ended",
   "startTime": "2026-12-04T07:00:00.000Z",
   "endTime": "2026-12-07T07:00:00.000Z",
@@ -235,17 +277,5 @@
     "limit": 6
    }
   ]
- },
- "#9JP888QL": {
-  "state": "ended",
-  "startTime": "2026-12-11T07:00:00.000Z",
-  "endTime": "2026-12-14T07:00:00.000Z",
-  "members": []
- },
- "#2G9LQG029": {
-  "state": "ended",
-  "startTime": "2026-12-04T07:00:00.000Z",
-  "endTime": "2026-12-07T07:00:00.000Z",
-  "members": []
  }
 }

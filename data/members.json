@@ -33,7 +33,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 25
+    "level": 26
    }
   ],
   "firstSeen": null
@@ -357,7 +357,7 @@
   "role": "admin",
   "th": 19,
   "exp": 243,
-  "trophies": 529,
+  "trophies": 549,
   "donations": 838,
   "received": 678,
   "warPreference": "in",
@@ -552,7 +552,7 @@
   "role": "admin",
   "th": 19,
   "exp": 198,
-  "trophies": 667,
+  "trophies": 688,
   "donations": 321,
   "received": 252,
   "warPreference": "in",
@@ -709,7 +709,7 @@
   "th": 19,
   "exp": 224,
   "trophies": 154,
-  "donations": 1596,
+  "donations": 1670,
   "received": 1919,
   "warPreference": "in",
   "heroes": [
@@ -825,7 +825,7 @@
   "role": "admin",
   "th": 19,
   "exp": 277,
-  "trophies": 168,
+  "trophies": 185,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -864,9 +864,9 @@
   "role": "coLeader",
   "th": 19,
   "exp": 159,
-  "trophies": 320,
-  "donations": 1405,
-  "received": 1616,
+  "trophies": 360,
+  "donations": 1473,
+  "received": 1678,
   "warPreference": "in",
   "heroes": [
    {
@@ -903,9 +903,9 @@
   "role": "coLeader",
   "th": 19,
   "exp": 152,
-  "trophies": 418,
-  "donations": 1156,
-  "received": 1598,
+  "trophies": 458,
+  "donations": 1218,
+  "received": 1657,
   "warPreference": "in",
   "heroes": [
    {
@@ -1021,7 +1021,7 @@
   "th": 19,
   "exp": 229,
   "trophies": 265,
-  "donations": 2685,
+  "donations": 2763,
   "received": 404,
   "warPreference": "in",
   "heroes": [
@@ -1137,7 +1137,7 @@
   "role": "coLeader",
   "th": 19,
   "exp": 155,
-  "trophies": 426,
+  "trophies": 451,
   "donations": 1306,
   "received": 6663,
   "warPreference": "in",
@@ -1332,7 +1332,7 @@
   "role": "admin",
   "th": 19,
   "exp": 222,
-  "trophies": 604,
+  "trophies": 612,
   "donations": 690,
   "received": 640,
   "warPreference": "in",
@@ -1412,7 +1412,7 @@
   "exp": 251,
   "trophies": 766,
   "donations": 6042,
-  "received": 2874,
+  "received": 2940,
   "warPreference": "in",
   "heroes": [
    {
@@ -1495,7 +1495,7 @@
   "heroes": [
    {
     "name": "Barbarian King",
-    "level": 97
+    "level": 98
    },
    {
     "name": "Archer Queen",
@@ -1527,7 +1527,7 @@
   "role": "coLeader",
   "th": 19,
   "exp": 252,
-  "trophies": 1079,
+  "trophies": 1091,
   "donations": 11103,
   "received": 5881,
   "warPreference": "in",
@@ -1722,7 +1722,7 @@
   "role": "coLeader",
   "th": 19,
   "exp": 163,
-  "trophies": 712,
+  "trophies": 724,
   "donations": 2355,
   "received": 4242,
   "warPreference": "in",
@@ -1880,7 +1880,7 @@
   "exp": 233,
   "trophies": 290,
   "donations": 1308,
-  "received": 796,
+  "received": 885,
   "warPreference": "in",
   "heroes": [
    {
@@ -2385,7 +2385,7 @@
   "role": "leader",
   "th": 18,
   "exp": 228,
-  "trophies": 167,
+  "trophies": 194,
   "donations": 266,
   "received": 174,
   "warPreference": "in",
@@ -2502,9 +2502,9 @@
   "role": "coLeader",
   "th": 18,
   "exp": 134,
-  "trophies": 201,
+  "trophies": 241,
   "donations": 458,
-  "received": 1051,
+  "received": 1138,
   "warPreference": "out",
   "heroes": [
    {
@@ -2776,7 +2776,7 @@
   "th": 18,
   "exp": 237,
   "trophies": 144,
-  "donations": 362,
+  "donations": 443,
   "received": 873,
   "warPreference": "in",
   "heroes": [
@@ -3438,7 +3438,7 @@
   "role": "admin",
   "th": 16,
   "exp": 205,
-  "trophies": 208,
+  "trophies": 356,
   "donations": 5,
   "received": 0,
   "warPreference": "in",
@@ -3578,7 +3578,7 @@
    },
    {
     "name": "Minion Prince",
-    "level": 76
+    "level": 77
    },
    {
     "name": "Dragon Duke",
