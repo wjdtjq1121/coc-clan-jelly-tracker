@@ -1,4 +1,7 @@
 {
+ "#2JL02Y00L": {
+  "state": "private"
+ },
  "#2GRCVJQ2C": {
   "state": "inWar",
   "type": "regular",
@@ -6,13 +9,13 @@
   "attacksPerMember": 2,
   "startTime": "2026-12-18T10:05:14.000Z",
   "endTime": "2026-12-19T10:05:14.000Z",
-  "stars": 47,
-  "destruction": 64.8,
+  "stars": 62,
+  "destruction": 83.68,
   "opponent": {
    "tag": "#29CP02L82",
    "name": "รักคุณเทาฟ้า",
-   "stars": 12,
-   "destruction": 17.12
+   "stars": 17,
+   "destruction": 27.4
   },
   "members": [
    {
@@ -20,9 +23,9 @@
     "name": "파이리리자몽",
     "th": 19,
     "pos": 1,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#Q8922PC0J",
@@ -74,9 +77,9 @@
     "name": "God bless you⚡️",
     "th": 19,
     "pos": 7,
-    "attacks": 1,
-    "stars": 3,
-    "three": 1
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#GYLPLCC9",
@@ -137,9 +140,9 @@
     "name": "Good luck⭐️",
     "th": 18,
     "pos": 14,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#G8LGR2YCJ",
@@ -182,8 +185,8 @@
     "name": "Pray for you ⭐️",
     "th": 18,
     "pos": 19,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 4,
     "three": 0
    },
    {
@@ -242,13 +245,6 @@
    }
   ]
  },
- "#2JL02Y00L": {
-  "state": "private"
- },
- "#2G0Q00Y8Y": {
-  "state": "notInWar",
-  "last": null
- },
  "#2JQUQ2CPL": {
   "state": "inWar",
   "type": "regular",
@@ -256,13 +252,13 @@
   "attacksPerMember": 2,
   "startTime": "2026-12-18T09:41:01.000Z",
   "endTime": "2026-12-19T09:41:01.000Z",
-  "stars": 60,
-  "destruction": 61.285713,
+  "stars": 70,
+  "destruction": 73.11429,
   "opponent": {
    "tag": "#Q09VYQQG",
    "name": "AE hải phòng",
-   "stars": 102,
-   "destruction": 97.14286
+   "stars": 105,
+   "destruction": 100
   },
   "members": [
    {
@@ -414,17 +410,17 @@
     "name": "런던",
     "th": 19,
     "pos": 17,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 4,
+    "three": 1
    },
    {
     "tag": "#LLUYVQ08P",
     "name": "CubanaDouble",
     "th": 18,
     "pos": 18,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 1,
+    "stars": 2,
     "three": 0
    },
    {
@@ -468,8 +464,8 @@
     "name": "출발천씨팀",
     "th": 18,
     "pos": 23,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 1,
+    "stars": 1,
     "three": 0
    },
    {
@@ -513,8 +509,8 @@
     "name": "런던지원계정",
     "th": 19,
     "pos": 28,
-    "attacks": 1,
-    "stars": 2,
+    "attacks": 2,
+    "stars": 3,
     "three": 0
    },
    {
@@ -540,8 +536,8 @@
     "name": "대두송해",
     "th": 16,
     "pos": 31,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 4,
     "three": 0
    },
    {
@@ -558,8 +554,8 @@
     "name": "안뇽",
     "th": 15,
     "pos": 33,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 3,
     "three": 0
    },
    {
@@ -581,6 +577,10 @@
     "three": 0
    }
   ]
+ },
+ "#2G0Q00Y8Y": {
+  "state": "notInWar",
+  "last": null
  },
  "#2RVVU0PQR": {
   "state": "notInWar",
@@ -927,6 +927,10 @@
    ]
   }
  },
+ "#2G9LQG029": {
+  "state": "notInWar",
+  "last": null
+ },
  "#2R8G098CP": {
   "state": "preparation",
   "type": "regular",
@@ -1079,9 +1083,5 @@
     "three": 0
    }
   ]
- },
- "#2G9LQG029": {
-  "state": "notInWar",
-  "last": null
  }
 }

@@ -1,4 +1,10 @@
 {
+ "#2G0Q00Y8Y": {
+  "state": "ended",
+  "startTime": "2026-11-27T07:00:00.000Z",
+  "endTime": "2026-11-30T07:00:00.000Z",
+  "members": []
+ },
  "#2JL02Y00L": {
   "state": "ongoing",
   "startTime": "2026-12-18T07:00:00.000Z",
@@ -35,6 +41,12 @@
     "limit": 6
    },
    {
+    "tag": "#8PQ2C020C",
+    "name": "ＴＲＵＳＴ",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
     "tag": "#R990Y2LLQ",
     "name": "흔남",
     "attacks": 1,
@@ -60,17 +72,17 @@
    }
   ]
  },
- "#2G0Q00Y8Y": {
-  "state": "ended",
-  "startTime": "2026-11-27T07:00:00.000Z",
-  "endTime": "2026-11-30T07:00:00.000Z",
-  "members": []
- },
  "#2JQUQ2CPL": {
   "state": "ongoing",
   "startTime": "2026-12-18T07:00:00.000Z",
   "endTime": "2026-12-21T07:00:00.000Z",
   "members": [
+   {
+    "tag": "#22JLYJ2GV",
+    "name": "크하하하라",
+    "attacks": 6,
+    "limit": 6
+   },
    {
     "tag": "#2PPUPVQJ9",
     "name": "김형수",
@@ -112,20 +124,20 @@
     "name": "또히낭군",
     "attacks": 6,
     "limit": 6
+   },
+   {
+    "tag": "#GLJRL2J8C",
+    "name": "안뇽",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#99Q289QJ8",
+    "name": "한국의반란",
+    "attacks": 4,
+    "limit": 6
    }
   ]
- },
- "#9JP888QL": {
-  "state": "ended",
-  "startTime": "2026-12-11T07:00:00.000Z",
-  "endTime": "2026-12-14T07:00:00.000Z",
-  "members": []
- },
- "#2G9LQG029": {
-  "state": "ended",
-  "startTime": "2026-12-04T07:00:00.000Z",
-  "endTime": "2026-12-07T07:00:00.000Z",
-  "members": []
  },
  "#2RVVU0PQR": {
   "state": "ended",
@@ -223,5 +235,17 @@
     "limit": 6
    }
   ]
+ },
+ "#9JP888QL": {
+  "state": "ended",
+  "startTime": "2026-12-11T07:00:00.000Z",
+  "endTime": "2026-12-14T07:00:00.000Z",
+  "members": []
+ },
+ "#2G9LQG029": {
+  "state": "ended",
+  "startTime": "2026-12-04T07:00:00.000Z",
+  "endTime": "2026-12-07T07:00:00.000Z",
+  "members": []
  }
 }
