@@ -1,4 +1,7 @@
 {
+ "#2JL02Y00L": {
+  "state": "private"
+ },
  "#2JQUQ2CPL": {
   "state": "inWar",
   "type": "regular",
@@ -6,8 +9,8 @@
   "attacksPerMember": 2,
   "startTime": "2026-12-18T09:41:01.000Z",
   "endTime": "2026-12-19T09:41:01.000Z",
-  "stars": 91,
-  "destruction": 92.6,
+  "stars": 93,
+  "destruction": 92.88571,
   "opponent": {
    "tag": "#Q09VYQQG",
    "name": "AE hải phòng",
@@ -200,9 +203,9 @@
     "name": "범두",
     "th": 18,
     "pos": 21,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 1,
+    "stars": 3,
+    "three": 1
    },
    {
     "tag": "#22JLYJ2GV",
@@ -332,10 +335,6 @@
    }
   ]
  },
- "#2G0Q00Y8Y": {
-  "state": "notInWar",
-  "last": null
- },
  "#2GRCVJQ2C": {
   "state": "inWar",
   "type": "regular",
@@ -343,13 +342,13 @@
   "attacksPerMember": 2,
   "startTime": "2026-12-18T10:05:14.000Z",
   "endTime": "2026-12-19T10:05:14.000Z",
-  "stars": 66,
-  "destruction": 89.12,
+  "stars": 74,
+  "destruction": 99.12,
   "opponent": {
    "tag": "#29CP02L82",
    "name": "รักคุณเทาฟ้า",
-   "stars": 42,
-   "destruction": 59.56
+   "stars": 45,
+   "destruction": 63.56
   },
   "members": [
    {
@@ -366,9 +365,9 @@
     "name": "츤데레 아재",
     "th": 19,
     "pos": 2,
-    "attacks": 1,
-    "stars": 3,
-    "three": 1
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#G82YJC9UR",
@@ -402,9 +401,9 @@
     "name": "koc",
     "th": 19,
     "pos": 6,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 5,
+    "three": 1
    },
    {
     "tag": "#2QVRQU0GQ",
@@ -420,9 +419,9 @@
     "name": "bins",
     "th": 19,
     "pos": 8,
-    "attacks": 1,
-    "stars": 3,
-    "three": 1
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#L290QYR2Q",
@@ -579,8 +578,13 @@
    }
   ]
  },
- "#2JL02Y00L": {
-  "state": "private"
+ "#2G0Q00Y8Y": {
+  "state": "notInWar",
+  "last": null
+ },
+ "#2RVVU0PQR": {
+  "state": "notInWar",
+  "last": null
  },
  "#9JP888QL": {
   "state": "notInWar",
@@ -1077,10 +1081,6 @@
   ]
  },
  "#2G9LQG029": {
-  "state": "notInWar",
-  "last": null
- },
- "#2RVVU0PQR": {
   "state": "notInWar",
   "last": null
  }
