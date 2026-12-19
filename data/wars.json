@@ -1,7 +1,4 @@
 {
- "#2JL02Y00L": {
-  "state": "private"
- },
  "#2JQUQ2CPL": {
   "state": "inWar",
   "type": "regular",
@@ -9,8 +6,8 @@
   "attacksPerMember": 2,
   "startTime": "2026-12-18T09:41:01.000Z",
   "endTime": "2026-12-19T09:41:01.000Z",
-  "stars": 93,
-  "destruction": 92.88571,
+  "stars": 95,
+  "destruction": 96.2,
   "opponent": {
    "tag": "#Q09VYQQG",
    "name": "AE hải phòng",
@@ -32,8 +29,8 @@
     "name": "kfc",
     "th": 19,
     "pos": 2,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 3,
     "three": 0
    },
    {
@@ -41,8 +38,8 @@
     "name": "에드가",
     "th": 19,
     "pos": 3,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 1,
+    "stars": 1,
     "three": 0
    },
    {
@@ -68,8 +65,8 @@
     "name": "용봉구리",
     "th": 19,
     "pos": 6,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 3,
     "three": 0
    },
    {
@@ -131,9 +128,9 @@
     "name": "ORLFA LEE",
     "th": 19,
     "pos": 13,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 4,
+    "three": 1
    },
    {
     "tag": "#GUR2GUJ8C",
@@ -335,6 +332,9 @@
    }
   ]
  },
+ "#2JL02Y00L": {
+  "state": "private"
+ },
  "#2GRCVJQ2C": {
   "state": "inWar",
   "type": "regular",
@@ -342,13 +342,13 @@
   "attacksPerMember": 2,
   "startTime": "2026-12-18T10:05:14.000Z",
   "endTime": "2026-12-19T10:05:14.000Z",
-  "stars": 74,
-  "destruction": 99.12,
+  "stars": 75,
+  "destruction": 100,
   "opponent": {
    "tag": "#29CP02L82",
    "name": "รักคุณเทาฟ้า",
-   "stars": 45,
-   "destruction": 63.56
+   "stars": 58,
+   "destruction": 82.36
   },
   "members": [
    {
@@ -482,8 +482,8 @@
     "name": "Hamza3",
     "th": 19,
     "pos": 15,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 2,
     "three": 0
    },
    {
@@ -491,9 +491,9 @@
     "name": "Reyad10",
     "th": 19,
     "pos": 16,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 4,
+    "three": 1
    },
    {
     "tag": "#8LC0998UJ",
@@ -509,8 +509,8 @@
     "name": "공든탑",
     "th": 19,
     "pos": 18,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 2,
     "three": 0
    },
    {
@@ -527,8 +527,8 @@
     "name": "공든탑v2",
     "th": 19,
     "pos": 20,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 2,
     "three": 0
    },
    {
@@ -572,17 +572,13 @@
     "name": "공든탑v3",
     "th": 16,
     "pos": 25,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 2,
     "three": 0
    }
   ]
  },
  "#2G0Q00Y8Y": {
-  "state": "notInWar",
-  "last": null
- },
- "#2RVVU0PQR": {
   "state": "notInWar",
   "last": null
  },
@@ -926,6 +922,10 @@
     }
    ]
   }
+ },
+ "#2RVVU0PQR": {
+  "state": "notInWar",
+  "last": null
  },
  "#2R8G098CP": {
   "state": "preparation",
