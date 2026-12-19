@@ -84,7 +84,7 @@
   "role": "admin",
   "th": 19,
   "exp": 254,
-  "trophies": 273,
+  "trophies": 284,
   "donations": 1237,
   "received": 2727,
   "warPreference": "in",
@@ -124,7 +124,7 @@
   "th": 19,
   "exp": 251,
   "trophies": 0,
-  "donations": 2833,
+  "donations": 2885,
   "received": 5379,
   "warPreference": "in",
   "heroes": [
@@ -302,7 +302,7 @@
    },
    {
     "name": "Minion Prince",
-    "level": 97
+    "level": 98
    },
    {
     "name": "Dragon Duke",
@@ -318,9 +318,9 @@
   "role": "admin",
   "th": 19,
   "exp": 174,
-  "trophies": 305,
+  "trophies": 345,
   "donations": 1703,
-  "received": 1194,
+  "received": 1288,
   "warPreference": "in",
   "heroes": [
    {
@@ -475,7 +475,7 @@
   "th": 19,
   "exp": 231,
   "trophies": 0,
-  "donations": 3239,
+  "donations": 3281,
   "received": 2370,
   "warPreference": "in",
   "heroes": [
@@ -567,7 +567,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 85
+    "level": 86
    },
    {
     "name": "Royal Champion",
@@ -944,7 +944,7 @@
   "exp": 220,
   "trophies": 744,
   "donations": 1492,
-  "received": 1757,
+  "received": 1818,
   "warPreference": "in",
   "heroes": [
    {
@@ -1059,9 +1059,9 @@
   "role": "admin",
   "th": 19,
   "exp": 229,
-  "trophies": 526,
-  "donations": 2157,
-  "received": 2001,
+  "trophies": 539,
+  "donations": 2217,
+  "received": 2095,
   "warPreference": "in",
   "heroes": [
    {
@@ -1178,7 +1178,7 @@
   "exp": 136,
   "trophies": 547,
   "donations": 1429,
-  "received": 5922,
+  "received": 5982,
   "warPreference": "in",
   "heroes": [
    {
@@ -1382,7 +1382,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 105
+    "level": 106
    },
    {
     "name": "Grand Warden",
@@ -1645,7 +1645,7 @@
   "th": 19,
   "exp": 237,
   "trophies": 0,
-  "donations": 1054,
+  "donations": 1115,
   "received": 1028,
   "warPreference": "in",
   "heroes": [
@@ -1723,7 +1723,7 @@
   "th": 19,
   "exp": 250,
   "trophies": 1028,
-  "donations": 2098,
+  "donations": 2192,
   "received": 3243,
   "warPreference": "in",
   "heroes": [
@@ -2346,7 +2346,7 @@
   "role": "member",
   "th": 18,
   "exp": 201,
-  "trophies": 107,
+  "trophies": 119,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -3398,7 +3398,7 @@
   "clanTag": "#2GRCVJQ2C",
   "role": "admin",
   "th": 16,
-  "exp": 85,
+  "exp": 86,
   "trophies": 0,
   "donations": 57,
   "received": 0,
@@ -4068,7 +4068,7 @@
   "heroes": [
    {
     "name": "Barbarian King",
-    "level": 22
+    "level": 23
    },
    {
     "name": "Archer Queen",
