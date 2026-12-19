@@ -1,10 +1,4 @@
 {
- "#2G0Q00Y8Y": {
-  "state": "ongoing",
-  "startTime": "2026-12-18T07:00:00.000Z",
-  "endTime": "2026-12-21T07:00:00.000Z",
-  "members": []
- },
  "#2JL02Y00L": {
   "state": "ongoing",
   "startTime": "2026-12-18T07:00:00.000Z",
@@ -85,7 +79,7 @@
    {
     "tag": "#R990Y2LLQ",
     "name": "흔남",
-    "attacks": 1,
+    "attacks": 2,
     "limit": 6
    },
    {
@@ -192,6 +186,12 @@
     "limit": 6
    },
    {
+    "tag": "#8YR99RVU",
+    "name": "MeltingACE",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
     "tag": "#9QQ9VUPVG",
     "name": "대두송해",
     "attacks": 4,
@@ -265,6 +265,12 @@
    }
   ]
  },
+ "#2G0Q00Y8Y": {
+  "state": "ongoing",
+  "startTime": "2026-12-18T07:00:00.000Z",
+  "endTime": "2026-12-21T07:00:00.000Z",
+  "members": []
+ },
  "#2RVVU0PQR": {
   "state": "ended",
   "startTime": "2026-12-04T07:00:00.000Z",
@@ -297,7 +303,7 @@
    {
     "tag": "#QV9U9Q08V",
     "name": "장밀크",
-    "attacks": 4,
+    "attacks": 6,
     "limit": 6
    }
   ]
