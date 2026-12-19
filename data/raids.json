@@ -1,112 +1,15 @@
 {
- "#2JL02Y00L": {
+ "#2G0Q00Y8Y": {
   "state": "ongoing",
   "startTime": "2026-12-18T07:00:00.000Z",
   "endTime": "2026-12-21T07:00:00.000Z",
   "members": []
  },
- "#2JQUQ2CPL": {
+ "#2JL02Y00L": {
   "state": "ongoing",
   "startTime": "2026-12-18T07:00:00.000Z",
   "endTime": "2026-12-21T07:00:00.000Z",
-  "members": [
-   {
-    "tag": "#22JLYJ2GV",
-    "name": "크하하하라",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#2PPUPVQJ9",
-    "name": "김형수",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#L99YG0CQ",
-    "name": "wooksama",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#20U9800YC",
-    "name": "온타임피트니스",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#YVRQQQGJV",
-    "name": "강생구",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#UG9R2098",
-    "name": "은지최고",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#9QQ9VUPVG",
-    "name": "대두송해",
-    "attacks": 4,
-    "limit": 6
-   },
-   {
-    "tag": "#CGV0YL22",
-    "name": "Bisu",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#GUGJJJQP0",
-    "name": "생산관리",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#L0JVJLJUG",
-    "name": "클래시 오브 클랜 플레이어님",
-    "attacks": 1,
-    "limit": 6
-   },
-   {
-    "tag": "#QYUV29Y",
-    "name": "leejieun",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#9J2JQUGP",
-    "name": "졸렬BoY",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#R282YVGRJ",
-    "name": "또히낭군",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#290GQU0V2",
-    "name": "니니니",
-    "attacks": 4,
-    "limit": 6
-   },
-   {
-    "tag": "#GLJRL2J8C",
-    "name": "안뇽",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#99Q289QJ8",
-    "name": "한국의반란",
-    "attacks": 4,
-    "limit": 6
-   }
-  ]
+  "members": []
  },
  "#2GRCVJQ2C": {
   "state": "ongoing",
@@ -129,6 +32,12 @@
     "tag": "#QUCYCCQ00",
     "name": "권기백",
     "attacks": 5,
+    "limit": 6
+   },
+   {
+    "tag": "#GJY2YY9VJ",
+    "name": "찰쓰",
+    "attacks": 6,
     "limit": 6
    },
    {
@@ -229,17 +138,132 @@
    }
   ]
  },
- "#2G0Q00Y8Y": {
+ "#2JQUQ2CPL": {
   "state": "ongoing",
   "startTime": "2026-12-18T07:00:00.000Z",
   "endTime": "2026-12-21T07:00:00.000Z",
-  "members": []
- },
- "#9JP888QL": {
-  "state": "ended",
-  "startTime": "2026-12-11T07:00:00.000Z",
-  "endTime": "2026-12-14T07:00:00.000Z",
-  "members": []
+  "members": [
+   {
+    "tag": "#22JLYJ2GV",
+    "name": "크하하하라",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#2PPUPVQJ9",
+    "name": "김형수",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#L99YG0CQ",
+    "name": "wooksama",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#20U9800YC",
+    "name": "온타임피트니스",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#YVRQQQGJV",
+    "name": "강생구",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#UG9R2098",
+    "name": "은지최고",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#QJ8GYCU9P",
+    "name": "범두",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#R0U29JUUY",
+    "name": "런던지원계정",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#9QQ9VUPVG",
+    "name": "대두송해",
+    "attacks": 4,
+    "limit": 6
+   },
+   {
+    "tag": "#CGV0YL22",
+    "name": "Bisu",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GV8CGG2GU",
+    "name": "shdow",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GUGJJJQP0",
+    "name": "생산관리",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#L0JVJLJUG",
+    "name": "클래시 오브 클랜 플레이어님",
+    "attacks": 1,
+    "limit": 6
+   },
+   {
+    "tag": "#QYUV29Y",
+    "name": "leejieun",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#9J2JQUGP",
+    "name": "졸렬BoY",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#R282YVGRJ",
+    "name": "또히낭군",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#290GQU0V2",
+    "name": "니니니",
+    "attacks": 4,
+    "limit": 6
+   },
+   {
+    "tag": "#GLJRL2J8C",
+    "name": "안뇽",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#99Q289QJ8",
+    "name": "한국의반란",
+    "attacks": 4,
+    "limit": 6
+   },
+   {
+    "tag": "#GYGG2L0GR",
+    "name": "런던",
+    "attacks": 6,
+    "limit": 6
+   }
+  ]
  },
  "#2RVVU0PQR": {
   "state": "ended",
@@ -247,10 +271,10 @@
   "endTime": "2026-12-07T07:00:00.000Z",
   "members": []
  },
- "#2G9LQG029": {
+ "#9JP888QL": {
   "state": "ended",
-  "startTime": "2026-12-04T07:00:00.000Z",
-  "endTime": "2026-12-07T07:00:00.000Z",
+  "startTime": "2026-12-11T07:00:00.000Z",
+  "endTime": "2026-12-14T07:00:00.000Z",
   "members": []
  },
  "#2R8G098CP": {
@@ -269,7 +293,19 @@
     "name": "bins_2",
     "attacks": 5,
     "limit": 6
+   },
+   {
+    "tag": "#QV9U9Q08V",
+    "name": "장밀크",
+    "attacks": 4,
+    "limit": 6
    }
   ]
+ },
+ "#2G9LQG029": {
+  "state": "ended",
+  "startTime": "2026-12-04T07:00:00.000Z",
+  "endTime": "2026-12-07T07:00:00.000Z",
+  "members": []
  }
 }
