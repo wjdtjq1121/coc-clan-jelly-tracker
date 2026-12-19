@@ -1,16 +1,4 @@
 {
- "#2G0Q00Y8Y": {
-  "state": "ended",
-  "startTime": "2026-11-27T07:00:00.000Z",
-  "endTime": "2026-11-30T07:00:00.000Z",
-  "members": []
- },
- "#2JL02Y00L": {
-  "state": "ongoing",
-  "startTime": "2026-12-18T07:00:00.000Z",
-  "endTime": "2026-12-21T07:00:00.000Z",
-  "members": []
- },
  "#2GRCVJQ2C": {
   "state": "ongoing",
   "startTime": "2026-12-18T07:00:00.000Z",
@@ -168,6 +156,12 @@
     "limit": 6
    },
    {
+    "tag": "#9QQ9VUPVG",
+    "name": "대두송해",
+    "attacks": 4,
+    "limit": 6
+   },
+   {
     "tag": "#CGV0YL22",
     "name": "Bisu",
     "attacks": 6,
@@ -204,6 +198,12 @@
     "limit": 6
    },
    {
+    "tag": "#290GQU0V2",
+    "name": "니니니",
+    "attacks": 0,
+    "limit": 5
+   },
+   {
     "tag": "#GLJRL2J8C",
     "name": "안뇽",
     "attacks": 6,
@@ -217,7 +217,25 @@
    }
   ]
  },
+ "#2G0Q00Y8Y": {
+  "state": "ended",
+  "startTime": "2026-11-27T07:00:00.000Z",
+  "endTime": "2026-11-30T07:00:00.000Z",
+  "members": []
+ },
+ "#2JL02Y00L": {
+  "state": "ongoing",
+  "startTime": "2026-12-18T07:00:00.000Z",
+  "endTime": "2026-12-21T07:00:00.000Z",
+  "members": []
+ },
  "#2RVVU0PQR": {
+  "state": "ended",
+  "startTime": "2026-12-04T07:00:00.000Z",
+  "endTime": "2026-12-07T07:00:00.000Z",
+  "members": []
+ },
+ "#2G9LQG029": {
   "state": "ended",
   "startTime": "2026-12-04T07:00:00.000Z",
   "endTime": "2026-12-07T07:00:00.000Z",
@@ -246,12 +264,6 @@
   "state": "ended",
   "startTime": "2026-12-11T07:00:00.000Z",
   "endTime": "2026-12-14T07:00:00.000Z",
-  "members": []
- },
- "#2G9LQG029": {
-  "state": "ended",
-  "startTime": "2026-12-04T07:00:00.000Z",
-  "endTime": "2026-12-07T07:00:00.000Z",
   "members": []
  }
 }
