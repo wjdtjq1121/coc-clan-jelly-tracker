@@ -124,7 +124,7 @@
   "th": 19,
   "exp": 251,
   "trophies": 0,
-  "donations": 2940,
+  "donations": 2942,
   "received": 5472,
   "warPreference": "in",
   "heroes": [
@@ -435,7 +435,7 @@
   "role": "admin",
   "th": 19,
   "exp": 251,
-  "trophies": 1169,
+  "trophies": 1182,
   "donations": 6949,
   "received": 2986,
   "warPreference": "in",
@@ -552,7 +552,7 @@
   "role": "admin",
   "th": 19,
   "exp": 198,
-  "trophies": 753,
+  "trophies": 833,
   "donations": 321,
   "received": 252,
   "warPreference": "in",
@@ -1061,7 +1061,7 @@
   "exp": 229,
   "trophies": 539,
   "donations": 2217,
-  "received": 2095,
+  "received": 2189,
   "warPreference": "in",
   "heroes": [
    {
@@ -1137,7 +1137,7 @@
   "role": "coLeader",
   "th": 19,
   "exp": 156,
-  "trophies": 518,
+  "trophies": 610,
   "donations": 1306,
   "received": 7225,
   "warPreference": "in",
@@ -1152,7 +1152,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 72
+    "level": 73
    },
    {
     "name": "Royal Champion",
@@ -1488,8 +1488,8 @@
   "role": "coLeader",
   "th": 19,
   "exp": 252,
-  "trophies": 1091,
-  "donations": 11389,
+  "trophies": 1119,
+  "donations": 11728,
   "received": 5975,
   "warPreference": "in",
   "heroes": [
@@ -2307,9 +2307,9 @@
   "role": "admin",
   "th": 18,
   "exp": 205,
-  "trophies": 464,
+  "trophies": 477,
   "donations": 1486,
-  "received": 2736,
+  "received": 2825,
   "warPreference": "in",
   "heroes": [
    {
@@ -2346,7 +2346,7 @@
   "role": "member",
   "th": 18,
   "exp": 201,
-  "trophies": 199,
+  "trophies": 228,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -2463,9 +2463,9 @@
   "role": "admin",
   "th": 18,
   "exp": 185,
-  "trophies": 443,
+  "trophies": 482,
   "donations": 1389,
-  "received": 2556,
+  "received": 2645,
   "warPreference": "in",
   "heroes": [
    {
@@ -2502,9 +2502,9 @@
   "role": "admin",
   "th": 18,
   "exp": 241,
-  "trophies": 679,
+  "trophies": 719,
   "donations": 1631,
-  "received": 2461,
+  "received": 2550,
   "warPreference": "in",
   "heroes": [
    {
@@ -3582,7 +3582,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 8
+    "level": 9
    }
   ],
   "firstSeen": null
@@ -3712,7 +3712,7 @@
   "th": 15,
   "exp": 113,
   "trophies": 411,
-  "donations": 740,
+  "donations": 760,
   "received": 1934,
   "warPreference": "in",
   "heroes": [
@@ -3730,7 +3730,7 @@
    },
    {
     "name": "Royal Champion",
-    "level": 33
+    "level": 34
    },
    {
     "name": "Minion Prince",
