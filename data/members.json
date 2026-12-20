@@ -84,9 +84,9 @@
   "role": "admin",
   "th": 19,
   "exp": 254,
-  "trophies": 284,
-  "donations": 1301,
-  "received": 2787,
+  "trophies": 409,
+  "donations": 1583,
+  "received": 2977,
   "warPreference": "in",
   "heroes": [
    {
@@ -201,7 +201,7 @@
   "role": "admin",
   "th": 19,
   "exp": 227,
-  "trophies": 366,
+  "trophies": 401,
   "donations": 264,
   "received": 238,
   "warPreference": "in",
@@ -241,7 +241,7 @@
   "th": 19,
   "exp": 217,
   "trophies": 184,
-  "donations": 596,
+  "donations": 699,
   "received": 1071,
   "warPreference": "in",
   "heroes": [
@@ -318,9 +318,9 @@
   "role": "admin",
   "th": 19,
   "exp": 174,
-  "trophies": 505,
-  "donations": 2085,
-  "received": 1660,
+  "trophies": 545,
+  "donations": 2147,
+  "received": 1754,
   "warPreference": "in",
   "heroes": [
    {
@@ -476,7 +476,7 @@
   "exp": 231,
   "trophies": 0,
   "donations": 3435,
-  "received": 2370,
+  "received": 2434,
   "warPreference": "in",
   "heroes": [
    {
@@ -497,7 +497,7 @@
    },
    {
     "name": "Minion Prince",
-    "level": 95
+    "level": 96
    },
    {
     "name": "Dragon Duke",
@@ -591,9 +591,9 @@
   "role": "admin",
   "th": 19,
   "exp": 188,
-  "trophies": 682,
-  "donations": 1803,
-  "received": 1208,
+  "trophies": 722,
+  "donations": 1897,
+  "received": 1302,
   "warPreference": "in",
   "heroes": [
    {
@@ -1020,9 +1020,9 @@
   "role": "admin",
   "th": 19,
   "exp": 229,
-  "trophies": 396,
-  "donations": 2885,
-  "received": 498,
+  "trophies": 651,
+  "donations": 3165,
+  "received": 872,
   "warPreference": "in",
   "heroes": [
    {
@@ -1138,7 +1138,7 @@
   "th": 19,
   "exp": 156,
   "trophies": 610,
-  "donations": 1306,
+  "donations": 1336,
   "received": 7225,
   "warPreference": "in",
   "heroes": [
@@ -1178,7 +1178,7 @@
   "exp": 136,
   "trophies": 547,
   "donations": 1556,
-  "received": 6289,
+  "received": 6319,
   "warPreference": "in",
   "heroes": [
    {
@@ -1187,7 +1187,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 75
+    "level": 76
    },
    {
     "name": "Grand Warden",
@@ -1214,10 +1214,10 @@
   "clanTag": "#2GRCVJQ2C",
   "role": "admin",
   "th": 19,
-  "exp": 224,
-  "trophies": 325,
-  "donations": 631,
-  "received": 894,
+  "exp": 225,
+  "trophies": 571,
+  "donations": 872,
+  "received": 1268,
   "warPreference": "in",
   "heroes": [
    {
@@ -1372,7 +1372,7 @@
   "th": 19,
   "exp": 251,
   "trophies": 800,
-  "donations": 6525,
+  "donations": 6589,
   "received": 2940,
   "warPreference": "in",
   "heroes": [
@@ -1411,7 +1411,7 @@
   "th": 19,
   "exp": 242,
   "trophies": 734,
-  "donations": 1844,
+  "donations": 1906,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1488,7 +1488,7 @@
   "role": "coLeader",
   "th": 19,
   "exp": 252,
-  "trophies": 1119,
+  "trophies": 1137,
   "donations": 11809,
   "received": 5977,
   "warPreference": "in",
@@ -1878,7 +1878,7 @@
   "role": "admin",
   "th": 18,
   "exp": 224,
-  "trophies": 761,
+  "trophies": 769,
   "donations": 3510,
   "received": 3505,
   "warPreference": "in",
@@ -2424,8 +2424,8 @@
   "role": "admin",
   "th": 18,
   "exp": 205,
-  "trophies": 293,
-  "donations": 800,
+  "trophies": 306,
+  "donations": 864,
   "received": 178,
   "warPreference": "out",
   "heroes": [
@@ -2502,7 +2502,7 @@
   "role": "admin",
   "th": 18,
   "exp": 241,
-  "trophies": 719,
+  "trophies": 748,
   "donations": 1631,
   "received": 2550,
   "warPreference": "in",
@@ -3387,7 +3387,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 11
+    "level": 12
    }
   ],
   "firstSeen": null
@@ -4005,7 +4005,7 @@
   "exp": 93,
   "trophies": 0,
   "donations": 0,
-  "received": 537,
+  "received": 599,
   "warPreference": "in",
   "heroes": [
    {
