@@ -1,4 +1,11 @@
 {
+ "#2G0Q00Y8Y": {
+  "state": "notInWar",
+  "last": null
+ },
+ "#2JL02Y00L": {
+  "state": "private"
+ },
  "#2GRCVJQ2C": {
   "state": "preparation",
   "type": "regular",
@@ -620,21 +627,6 @@
    }
   ]
  },
- "#2G0Q00Y8Y": {
-  "state": "notInWar",
-  "last": null
- },
- "#2JL02Y00L": {
-  "state": "private"
- },
- "#2RVVU0PQR": {
-  "state": "notInWar",
-  "last": null
- },
- "#2G9LQG029": {
-  "state": "notInWar",
-  "last": null
- },
  "#2R8G098CP": {
   "state": "inWar",
   "type": "regular",
@@ -782,11 +774,15 @@
     "name": "홍이6호",
     "th": 9,
     "pos": 15,
-    "attacks": 0,
+    "attacks": 2,
     "stars": 0,
     "three": 0
    }
   ]
+ },
+ "#2RVVU0PQR": {
+  "state": "notInWar",
+  "last": null
  },
  "#9JP888QL": {
   "state": "notInWar",
@@ -1128,5 +1124,9 @@
     }
    ]
   }
+ },
+ "#2G9LQG029": {
+  "state": "notInWar",
+  "last": null
  }
 }

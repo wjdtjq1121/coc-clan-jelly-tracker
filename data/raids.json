@@ -1,11 +1,11 @@
 {
- "#2G0Q00Y8Y": {
+ "#2JL02Y00L": {
   "state": "ongoing",
   "startTime": "2026-12-18T07:00:00.000Z",
   "endTime": "2026-12-21T07:00:00.000Z",
   "members": []
  },
- "#2JL02Y00L": {
+ "#2G0Q00Y8Y": {
   "state": "ongoing",
   "startTime": "2026-12-18T07:00:00.000Z",
   "endTime": "2026-12-21T07:00:00.000Z",
@@ -43,7 +43,7 @@
    {
     "tag": "#GYLPLCC9",
     "name": "bins",
-    "attacks": 4,
+    "attacks": 6,
     "limit": 6
    },
    {
@@ -113,6 +113,12 @@
     "limit": 6
    },
    {
+    "tag": "#QVPPVV090",
+    "name": "koc",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
     "tag": "#GRPCV0JVL",
     "name": "공든탑",
     "attacks": 6,
@@ -144,6 +150,12 @@
   "endTime": "2026-12-21T07:00:00.000Z",
   "members": [
    {
+    "tag": "#28CQJL8U0",
+    "name": "MOSFET",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
     "tag": "#22JLYJ2GV",
     "name": "크하하하라",
     "attacks": 6,
@@ -152,6 +164,12 @@
    {
     "tag": "#2PPUPVQJ9",
     "name": "김형수",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#QJCL88YCC",
+    "name": "kfc",
     "attacks": 6,
     "limit": 6
    },
@@ -174,8 +192,20 @@
     "limit": 6
    },
    {
+    "tag": "#R00RC802P",
+    "name": "뚱바오",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
     "tag": "#UG9R2098",
     "name": "은지최고",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GUUJCUV28",
+    "name": "또히공주",
     "attacks": 6,
     "limit": 6
    },
@@ -230,7 +260,7 @@
    {
     "tag": "#L0JVJLJUG",
     "name": "클래시 오브 클랜 플레이어님",
-    "attacks": 1,
+    "attacks": 2,
     "limit": 6
    },
    {
@@ -283,16 +313,16 @@
   "endTime": "2026-12-07T07:00:00.000Z",
   "members": []
  },
- "#9JP888QL": {
-  "state": "ended",
-  "startTime": "2026-12-11T07:00:00.000Z",
-  "endTime": "2026-12-14T07:00:00.000Z",
-  "members": []
- },
  "#2G9LQG029": {
   "state": "ended",
   "startTime": "2026-12-04T07:00:00.000Z",
   "endTime": "2026-12-07T07:00:00.000Z",
+  "members": []
+ },
+ "#9JP888QL": {
+  "state": "ended",
+  "startTime": "2026-12-11T07:00:00.000Z",
+  "endTime": "2026-12-14T07:00:00.000Z",
   "members": []
  },
  "#2R8G098CP": {
@@ -300,6 +330,18 @@
   "startTime": "2026-12-18T07:00:00.000Z",
   "endTime": "2026-12-21T07:00:00.000Z",
   "members": [
+   {
+    "tag": "#QUPUUGR8J",
+    "name": "홍이5호",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#8PGU29YR2",
+    "name": "홍이3호",
+    "attacks": 6,
+    "limit": 6
+   },
    {
     "tag": "#QJYLLR9QC",
     "name": "마파두부",
@@ -313,8 +355,38 @@
     "limit": 6
    },
    {
+    "tag": "#UJRJC0P2",
+    "name": "찐찐대장님",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
     "tag": "#QV9U9Q08V",
     "name": "장밀크",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#YYVU280R",
+    "name": "홍이1호",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#R2VPUJLLV",
+    "name": "홍이6호",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#2CQUVY00V",
+    "name": "홍이2호",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#PP809RCVV",
+    "name": "홍이4호",
     "attacks": 6,
     "limit": 6
    }
