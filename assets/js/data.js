@@ -54,6 +54,12 @@ export async function loadAll() {
   store.heroCaps = heroCaps;
   store.events = events;
   store.wars = wars;
+  // 동기화는 매시간이라, 그사이에 시간이 지난 전쟁은 저장된 상태 대신 시각 기준으로 보여요
+  for (const w of Object.values(store.wars || {})) {
+    if (!w?.endTime) continue;
+    if (w.state === 'inWar' && new Date(w.endTime).getTime() <= Date.now()) Object.assign(w, { state: 'warEnded', stale: true });
+    else if (w.state === 'preparation' && new Date(w.startTime).getTime() <= Date.now()) Object.assign(w, { state: 'inWar', stale: true });
+  }
   store.raids = raids;
   store.cwlSeasons = cwlSeasons;
   store.warHistory = warHistory;

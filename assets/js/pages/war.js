@@ -1,5 +1,5 @@
 import { store } from '../data.js';
-import { esc, clanChip, thBadge, dots, tagPath, WAR_STATE, remaining, dateTime, pct, copyText, nagMessage } from '../util.js';
+import { esc, clanChip, thBadge, dots, tagPath, WAR_STATE, remaining, dateTime, dateFull, timeAgo, pct, copyText, nagMessage } from '../util.js';
 
 // 진행 중인 클랜전에서 공격권이 남은 사람 재촉 문구
 function warNag(c) {
@@ -40,19 +40,21 @@ function lastBlock(c, w) {
   if (w?.state === 'warEnded') return ''; // 지금 카드가 이미 끝난 전쟁이에요
   const l = lastWar(c, w);
   if (!l) return '';
-  const head = `<b>직전 전쟁</b><span class="ellipsis muted">vs ${esc(l.opponent?.name)} · 종료 ${dateTime(l.endTime)}</span>${l.stars != null ? `<span class="mono">★${l.stars}:${l.opponent?.stars ?? 0}</span>` : ''}`;
+  // 언제 끝난 전쟁인지 접혀 있어도 보이게 둘째 줄에 날짜를 적어요
+  const head = `<b>직전 전쟁</b><span class="ellipsis muted">vs ${esc(l.opponent?.name)}</span>${l.stars != null ? `<span class="mono">★${l.stars}:${l.opponent?.stars ?? 0}</span>` : ''}`;
+  const when = `<small class="last-when"><b>${dateFull(l.endTime)}</b> 종료 · ${timeAgo(l.endTime)}</small>`;
   // 개인별 기록을 못 받은 전쟁: 예전 전쟁을 대신 보여 주지 않고 결과만 알려요
   // 아주 오래전 전쟁의 '기록 없음' 은 굳이 띄우지 않아요
   if (l.missing && Date.now() - new Date(l.endTime).getTime() > 14 * 864e5) return '';
   if (l.missing)
-    return `<details class="round last-war" ${w?.state === 'inWar' ? '' : 'open'}><summary>${head}<span class="muted">기록 없음</span></summary>
+    return `<details class="round last-war" ${w?.state === 'inWar' ? '' : 'open'}><summary>${head}<span class="muted">기록 없음</span>${when}</summary>
       <p class="panel-note">이 전쟁은 끝나는 순간의 개인별 공격 기록을 받지 못해서 미공격자를 알 수 없어요.${l.attacksUsed != null && l.teamSize ? ` 전체 공격은 ${l.attacksUsed}/${l.teamSize * (l.attacksPerMember ?? 2)}회였어요.` : ''}</p></details>`;
   const per = l.attacksPerMember ?? 2;
   const notDone = l.members.filter((m) => m.attacks < per);
   const used = l.members.reduce((s, m) => s + m.attacks, 0);
   return `<details class="round last-war" ${w?.state === 'inWar' ? '' : 'open'}>
     <summary>${head}
-      <span class="mono ${notDone.length ? 'stat-bad' : 'stat-good'}">미공격 ${notDone.length}명</span></summary>
+      <span class="mono ${notDone.length ? 'stat-bad' : 'stat-good'}">미공격 ${notDone.length}명</span>${when}</summary>
     <p class="war-sum"><span>공격 <b class="mono">${used}/${l.members.length * per}</b></span>
       <span>0회 <b class="mono stat-bad">${l.members.filter((m) => m.attacks === 0).length}명</b></span></p>
     <ul class="rows war-list">${notDone.map(memberRow(l, per)).join('') || '<li class="muted">모두 공격을 마쳤어요.</li>'}</ul>
@@ -78,16 +80,21 @@ function warCard(c) {
   const notDone = w.members.filter((m) => m.attacks < per);
   const zero = w.members.filter((m) => m.attacks === 0).length;
   const rows = (ui.onlyLeft ? notDone : w.members).map(memberRow(w, per)).join('');
-  const time = w.state === 'preparation' ? `시작 ${dateTime(w.startTime)}` : w.state === 'inWar' ? remaining(w.endTime) : `종료 ${dateTime(w.endTime)}`;
+  const time = w.state === 'preparation' ? `시작 ${dateFull(w.startTime)}` : w.state === 'inWar' ? remaining(w.endTime) : `${dateFull(w.endTime)} 종료 · ${timeAgo(w.endTime)}`;
+  // 저장된 기록은 아직 예전 상태인데 시각으로는 이미 넘어간 전쟁
+  const stale = !w.stale ? '' : `<p class="panel-note stale-note">${w.state === 'warEnded'
+    ? `전쟁 시간이 끝났어요. 아래는 마지막 동기화(${timeAgo(store.meta?.updatedAt)}) 때 기록이라, 그 뒤의 막판 공격과 새로 시작한 전쟁은 다음 동기화 때 반영돼요.`
+    : `전쟁이 시작됐어요. 공격 기록은 다음 동기화 때부터 보여요 (마지막 동기화 ${timeAgo(store.meta?.updatedAt)}).`}</p>`;
   return `<section class="panel war-card" style="--c:${esc(c.color)}">
     <header class="panel-head"><div>${clanChip(c)} <span class="muted">vs</span> <b>${esc(w.opponent?.name)}</b></div>
-      <span class="state state-${esc(w.state)}">${WAR_STATE[w.state] || esc(w.state)}</span></header>
+      <span class="state state-${esc(w.state)}">${WAR_STATE[w.state] || esc(w.state)}${w.stale && w.state === 'warEnded' ? ' · 갱신 대기' : ''}</span></header>
+    ${stale}
     <div class="war-score">
       <div><b class="mono">★ ${w.stars}</b><small class="mono muted">${pct(w.destruction, 1)}</small></div>
       <span class="muted">${w.teamSize}:${w.teamSize}</span>
       <div><b class="mono">★ ${w.opponent?.stars ?? 0}</b><small class="mono muted">${pct(w.opponent?.destruction, 1)}</small></div>
     </div>
-    <div class="nag-line">${nagButton(c, warNag(c), w.state === 'inWar')}</div>
+    <div class="nag-line">${nagButton(c, warNag(c), w.state === 'inWar' && !w.stale)}</div>
     <p class="war-sum"><span>공격 <b class="mono">${used}/${max}</b></span>
       ${w.state !== 'preparation' ? `<span>미완료 <b class="mono stat-warn">${notDone.length}명</b></span><span>0회 <b class="mono stat-bad">${zero}명</b></span>` : ''}
       <span class="muted">${time}</span></p>

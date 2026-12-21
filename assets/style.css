@@ -470,3 +470,7 @@ dialog.drawer[open] { animation: drawer-in 0.18s ease-out; }
   .lg-rounds button { padding: 7px 2px; }
   .lg-score-num { font-size: 20px; }
 }
+.last-war summary { flex-wrap: wrap; row-gap: 2px; }
+.last-when { flex-basis: 100%; padding-left: 21px; color: var(--muted); font-size: 12px; }
+.last-when b { color: var(--text); font-weight: 600; }
+.stale-note { margin: 0 0 12px; padding: 8px 10px; border-radius: 8px; background: rgba(250, 204, 21, 0.08); border: 1px solid rgba(250, 204, 21, 0.25); color: var(--warn); }

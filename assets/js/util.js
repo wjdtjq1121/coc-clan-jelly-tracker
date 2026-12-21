@@ -20,6 +20,13 @@ export function dateTime(iso) {
   return `${d.getMonth() + 1}/${d.getDate()} ${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
 }
 
+// "12월 21일(월) 17:54" 처럼 날짜와 요일까지
+export function dateFull(iso) {
+  if (!iso) return '-';
+  const d = new Date(iso);
+  return `${d.getMonth() + 1}월 ${d.getDate()}일(${'일월화수목금토'[d.getDay()]}) ${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
+}
+
 export function remaining(iso) {
   if (!iso) return '';
   const s = (new Date(iso).getTime() - Date.now()) / 1000;
