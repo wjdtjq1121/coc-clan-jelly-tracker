@@ -74,31 +74,36 @@ function clanPanel(c, entry, current) {
       <span class="muted">그룹: ${entry.group.filter((g) => g.tag !== c.tag).map((g) => esc(g.name)).join(', ')}</span></p>
     ${missLine(entry)}
     ${rounds || '<p class="muted">아직 라운드가 없어요.</p>'}
+    ${starBlock(c, entry)}
   </section>`;
 }
 
-// 리그전이 끝난 시즌: 획득한 별이 많은 순서대로 같은 별끼리 묶어서 보여요 (7라운드 모두 3성이면 21별)
+// 리그전이 끝난 클랜: 획득한 별이 많은 순서대로 같은 별끼리 묶어서 클랜 카드 아래에 보여요 (7라운드 모두 3성이면 21별)
 const MAX_STARS = 21;
-function starBoard(players, clans) {
+const isFinished = (e) => e.wars.length > 0 && e.wars.every((w) => w.state === 'warEnded') && (e.state === 'ended' || e.wars.length >= 7);
+function starBlock(c, entry) {
+  if (!isFinished(entry)) return '';
+  const players = seasonPlayers({ clans: { [c.tag]: entry } });
   const tiers = new Map();
-  for (const p of players) if (p.stars > 0) tiers.set(p.stars, [...(tiers.get(p.stars) || []), p]);
+  for (const p of players) tiers.set(p.stars, [...(tiers.get(p.stars) || []), p]);
   if (!tiers.size) return '';
-  const multi = clans.length > 1;
-  return `<section class="panel star-board">
-    <header class="panel-head"><div><h2>별 획득 순위</h2><p class="muted">리그전 최종 결과 기준이에요. ${MAX_STARS}별이 만점이고, 같은 별 안에서는 3성 → 파괴율 순이에요.</p></div></header>
-    ${[...tiers.entries()]
+  const top = players[0].stars;
+  return `<details class="round last-war star-board" open>
+    <summary><b>별 획득 순위</b><span class="ellipsis muted">리그전 최종 결과 · ${MAX_STARS}별 만점</span>
+      <span class="mono stat-warn">최고 ★${top} ${tiers.get(top).length}명</span></summary>
+    <div class="star-tiers">${[...tiers.entries()]
       .sort((a, b) => b[0] - a[0])
       .map(([n, list]) => `<div class="star-tier ${n >= MAX_STARS ? 'star-tier-max' : ''}">
-        <div class="star-tier-head"><b class="mono">★${n}</b><small class="muted">${n >= MAX_STARS ? '만점 · ' : ''}${list.length}명</small></div>
+        <div class="star-tier-head"><b class="mono">★${n}</b><small class="muted">${list.length}명</small></div>
         <div class="star-tier-list">${list
           .map((p) => {
-            const c = store.clanByTag[p.clanTags[0]];
             const name = store.memberByTag[p.tag] ? `<a href="#/me/${esc(tagPath(p.tag))}">${esc(p.name)}</a>` : esc(p.name);
-            return `<span class="star-chip" ${multi && c ? `style="--c:${esc(c.color)}" title="${esc(c.name)}"` : ''}>${thBadge(p.th)} ${name}${p.missed ? ` <small class="stat-bad">미공격 ${p.missed}</small>` : ''}</span>`;
+            return `<span class="star-chip">${thBadge(p.th)} ${name}${p.missed ? ` <small class="stat-bad">미공격 ${p.missed}</small>` : ''}</span>`;
           })
           .join('')}</div></div>`)
-      .join('')}
-  </section>`;
+      .join('')}</div>
+    <p class="panel-note">이 클랜에서 얻은 별만 센 거예요. 같은 별 안에서는 3성 → 파괴율 순이에요.</p>
+  </details>`;
 }
 
 export default async function league(root) {
@@ -126,9 +131,6 @@ export default async function league(root) {
   const panels = (list) => pick(list).map((c) => (season.clans[c.tag] ? clanPanel(c, season.clans[c.tag], isCurrent) : emptyPanel(c, isCurrent))).join('');
   const isCurrent = ui.season === seasons[0];
   const shownPlayers = ui.clan === 'all' ? players : players.filter((p) => p.clanTags.includes(ui.clan));
-  // 보고 있는 클랜들의 모든 라운드가 끝났을 때만 최종 순위를 보여요
-  const shownEntries = pick(clans).map((c) => season.clans[c.tag]).filter(Boolean);
-  const finished = shownEntries.length > 0 && shownEntries.every((e) => e.wars.length > 0 && e.wars.every((w) => w.state === 'warEnded') && (e.state === 'ended' || e.wars.length >= 7));
 
   root.innerHTML = `
     <div class="page-head"><p class="eyebrow">// CLAN WAR LEAGUE</p><h1>리그전</h1>
@@ -138,7 +140,6 @@ export default async function league(root) {
       <select id="clan" aria-label="클랜"><option value="all">전체 클랜</option>${clans.map((c) => `<option value="${esc(c.tag)}" ${c.tag === ui.clan ? 'selected' : ''}>${esc(c.name)}</option>`).join('')}</select>
       ${isCurrent ? '<span class="spacer"></span><button type="button" class="btn nag-btn" data-nag="all">전체 클랜 미공격 재촉 복사</button>' : ''}
     </div>
-    ${finished ? starBoard(shownPlayers, pick(clans)) : ''}
     ${pick(rosterClans).length ? `<div class="dash-grid">${panels(rosterClans)}</div>` : ''}
     ${pick(extraClans).length ? `<h2 class="section-title">명단 밖 클랜 기록</h2><p class="section-sub muted">리그전 명단에는 없지만 이 시즌 기록이 저장된 클랜이에요.</p><div class="dash-grid">${panels(extraClans)}</div>` : ''}
     ${clans.length ? '' : '<p class="empty">이 시즌에 저장된 클랜 기록이 없어요.</p>'}
