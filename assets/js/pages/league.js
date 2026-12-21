@@ -14,23 +14,6 @@ function leagueNag(c, entry) {
   );
 }
 
-const ui = { season: null, clan: 'all' };
-
-const stars = (n) => `<span class="stars mono">${'★'.repeat(n)}<span class="off">${'★'.repeat(3 - n)}</span></span>`;
-
-function roundDetail(w) {
-  return `<table class="tbl tbl-sm"><thead><tr><th>#</th><th>닉네임</th><th>공격 대상</th><th>별</th><th class="r">파괴율</th><th class="r">방어</th></tr></thead><tbody>
-    ${w.members
-      .map((m) => `<tr class="${!m.attack && w.state === 'warEnded' ? 'row-zero' : ''}">
-        <td class="mono muted">${m.pos}</td>
-        <td>${thBadge(m.th)} ${store.memberByTag[m.tag] ? `<a href="#/me/${esc(tagPath(m.tag))}">${esc(m.name)}</a>` : esc(m.name)}</td>
-        <td class="mono">${m.attack ? `${m.attack.targetPos ?? '?'}번 (TH${m.attack.targetTh ?? '?'})` : `<span class="muted">${w.state === 'warEnded' ? '미공격' : '아직 공격 안 함'}</span>`}</td>
-        <td>${m.attack ? stars(m.attack.stars) : '-'}</td>
-        <td class="r mono">${m.attack ? pct(m.attack.destruction) : '-'}</td>
-        <td class="r mono">★${m.defenseStars}</td></tr>`)
-      .join('')}</tbody></table>`;
-}
-
 // 끝난 라운드에서 공격을 안 한 사람과 그 라운드
 function missLine(entry) {
   const ended = entry.wars.filter((w) => w.state === 'warEnded');
@@ -46,71 +29,99 @@ function missLine(entry) {
     .join('')}</p>`;
 }
 
-const emptyPanel = (c, current) => `<section class="panel" style="--c:${esc(c.color)}">
-  <header class="panel-head"><div>${clanChip(c)} <span class="muted">${esc(LEAGUE_KO(c.warLeague))}</span></div></header>
-  <p class="muted">이 시즌에 저장된 리그전 기록이 없어요. 기록을 모으기 전에 끝났거나 아직 시작하지 않은 경우예요.${current ? ' 리그전이 진행되면 매시간 자동으로 쌓여요.' : ''}</p>
-</section>`;
+const ui = { season: null, clan: null, round: null };
 
-function clanPanel(c, entry, current) {
-  const s = clanSeasonSummary(entry);
-  const live = current && entry.wars.some((w) => w.state === 'inWar');
-  const nag = live ? leagueNag(c, entry) : null;
-  const rounds = entry.wars
-    .map((w) => {
-      const atk = w.members.filter((m) => m.attack).length;
-      return `<details class="round">
-        <summary><span class="mono muted">${w.round}R</span><span class="ellipsis">vs ${esc(w.opponent?.name)}</span>
-          <span class="mono">★${w.stars ?? 0}:${w.opponent?.stars ?? 0}</span>
-          <span class="mono muted">공격 ${atk}/${w.members.length}</span>
-          <span class="state state-${w.result ? `res-${w.result}` : w.state}">${w.result ? RESULT[w.result] : WAR_STATE[w.state] || w.state}</span></summary>
-        ${roundDetail(w)}</details>`;
-    })
-    .join('');
-  return `<section class="panel" style="--c:${esc(c.color)}">
-    <header class="panel-head"><div>${clanChip(c)} <span class="muted">${esc(LEAGUE_KO(entry.league))}</span></div>
-      <span class="mono">${s.win}승 ${s.lose}패${s.tie ? ` ${s.tie}무` : ''}</span></header>
-    ${live ? `<div class="nag-line">${nag ? `<button type="button" class="btn btn-sm nag-btn" data-nag="${esc(c.tag)}">미공격 클랜원 재촉 복사</button>` : '<span class="badge badge-full">이번 라운드 모두 공격 완료</span>'}</div>` : ''}
-    <p class="war-sum"><span>획득한 별 <b class="mono">${s.stars}</b></span><span>평균 파괴율 <b class="mono">${pct(s.avgDestr, 1)}</b></span>
-      <span class="muted">그룹: ${entry.group.filter((g) => g.tag !== c.tag).map((g) => esc(g.name)).join(', ')}</span></p>
-    ${missLine(entry)}
-    ${rounds || '<p class="muted">아직 라운드가 없어요.</p>'}
-    ${starBlock(c, entry)}
+const stars = (n) => `<span class="stars mono">${'★'.repeat(n)}<span class="off">${'★'.repeat(Math.max(0, 3 - n))}</span></span>`;
+const who = (m) => (store.memberByTag[m.tag] ? `<a href="#/me/${esc(tagPath(m.tag))}">${esc(m.name)}</a>` : esc(m.name));
+const roundLabel = (w) => (w.result ? RESULT[w.result] : WAR_STATE[w.state] || w.state);
+const roundCls = (w) => (w.result ? `res-${w.result}` : w.state);
+// 7라운드가 모두 끝난 클랜인지
+const isFinished = (e) => e.wars.length > 0 && e.wars.every((w) => w.state === 'warEnded') && (e.state === 'ended' || e.wars.length >= 7);
+
+// 라운드 하나: 양쪽 점수와 출전자별 공격 기록
+function roundCard(c, w) {
+  const ended = w.state === 'warEnded';
+  return `<section class="panel lg-round">
+    <header class="lg-score">
+      <div><b>${esc(c.name)}</b><span class="lg-score-num mono"><i class="stars">★</i>${w.stars ?? 0}</span><small class="mono muted">${pct(w.destruction, 1)}</small></div>
+      <div class="lg-score-mid"><span class="state state-${roundCls(w)}">${roundLabel(w)}</span>
+        <small class="mono muted">${w.teamSize} vs ${w.teamSize}</small>${ended ? '' : `<small class="muted">${esc(remaining(w.endTime))}</small>`}</div>
+      <div class="lg-score-opp"><b>${esc(w.opponent?.name)}</b><span class="lg-score-num mono"><i class="stars">★</i>${w.opponent?.stars ?? 0}</span><small class="mono muted">${pct(w.opponent?.destruction, 1)}</small></div>
+    </header>
+    <div class="table-wrap"><table class="tbl">
+      <thead><tr><th class="r">#</th><th>닉네임</th><th>TH</th><th>공격 대상</th><th>별</th><th class="r">파괴율</th><th>방어</th></tr></thead>
+      <tbody>${w.members
+        .map((m) => `<tr class="${!m.attack && ended ? 'row-zero' : ''}">
+          <td class="r mono muted">${m.pos}</td>
+          <td>${who(m)}</td>
+          <td>${thBadge(m.th)}</td>
+          <td class="mono">${m.attack ? `#${m.attack.targetPos ?? '?'} <span class="muted">TH${m.attack.targetTh ?? '?'}</span>` : `<span class="${ended ? 'stat-bad' : 'muted'}">${ended ? '미공격' : '아직 공격 안 함'}</span>`}</td>
+          <td>${m.attack ? stars(m.attack.stars) : '-'}</td>
+          <td class="r mono">${m.attack ? pct(m.attack.destruction) : '-'}</td>
+          <td>${stars(m.defenseStars || 0)}</td></tr>`)
+        .join('')}</tbody></table></div>
   </section>`;
 }
 
-// 리그전이 끝난 클랜: 획득한 별이 많은 순서대로 같은 별끼리 묶어서 클랜 카드 아래에 보여요 (7라운드 모두 3성이면 21별)
-const MAX_STARS = 21;
-const isFinished = (e) => e.wars.length > 0 && e.wars.every((w) => w.state === 'warEnded') && (e.state === 'ended' || e.wars.length >= 7);
-function starBlock(c, entry) {
-  if (!isFinished(entry)) return '';
+// 시즌 개인 기록 표. 클랜 하나만 볼 때는 그 클랜에서 얻은 별만 세요
+function playerTable(players, withClan) {
+  return `<div class="table-wrap lg-table"><table class="tbl">
+    <thead><tr><th class="r">순위</th><th>닉네임</th><th>TH</th>${withClan ? '<th>클랜</th>' : ''}<th class="r">출전</th><th class="r">공격</th><th class="r">별</th><th class="r">3성</th><th class="r">평균 파괴율</th><th class="r">방어로 내준 별</th><th class="r">미공격</th></tr></thead>
+    <tbody>${players
+      .map((p) => `<tr>
+        <td class="r mono muted">${p.rank}</td>
+        <td><b>${who(p)}</b></td>
+        <td>${thBadge(p.th)}</td>
+        ${withClan ? `<td>${p.clanTags.map((t) => clanChip(store.clanByTag[t])).join(' ')}</td>` : ''}
+        <td class="r mono">${p.rounds}</td><td class="r mono">${p.attacks}</td>
+        <td class="r mono"><b class="stat-warn">${p.stars}</b></td><td class="r mono">${p.three}</td>
+        <td class="r mono">${pct(p.avgDestr, 1)}</td><td class="r mono">${p.defStars}</td>
+        <td class="r mono ${p.missed ? 'stat-bad' : ''}">${p.missed}</td></tr>`)
+      .join('')}</tbody></table></div>`;
+}
+
+const tableHead = (title, sub) => `<div class="lg-head"><h2>${title}</h2><span class="muted">${sub}</span></div>`;
+const ORDER = '별 → 3성 → 파괴율 → 방어 순';
+
+function clanView(c, entry, current) {
+  if (!entry)
+    return `<section class="panel" style="--c:${esc(c.color)}">
+      <header class="panel-head"><div>${clanChip(c)} <span class="muted">${esc(LEAGUE_KO(c.warLeague))}</span></div></header>
+      <p class="muted">이 시즌에 저장된 리그전 기록이 없어요. 기록을 모으기 전에 끝났거나 아직 시작하지 않은 경우예요.${current ? ' 리그전이 진행되면 자동으로 쌓여요.' : ''}</p>
+    </section>`;
+  const s = clanSeasonSummary(entry);
   const players = seasonPlayers({ clans: { [c.tag]: entry } });
-  const tiers = new Map();
-  for (const p of players) tiers.set(p.stars, [...(tiers.get(p.stars) || []), p]);
-  if (!tiers.size) return '';
-  const top = players[0].stars;
-  return `<details class="round last-war star-board" open>
-    <summary><b>별 획득 순위</b><span class="ellipsis muted">리그전 최종 결과 · ${MAX_STARS}별 만점</span>
-      <span class="mono stat-warn">최고 ★${top} ${tiers.get(top).length}명</span></summary>
-    <div class="star-tiers">${[...tiers.entries()]
-      .sort((a, b) => b[0] - a[0])
-      .map(([n, list]) => `<div class="star-tier ${n >= MAX_STARS ? 'star-tier-max' : ''}">
-        <div class="star-tier-head"><b class="mono">★${n}</b><small class="muted">${list.length}명</small></div>
-        <div class="star-tier-list">${list
-          .map((p) => {
-            const name = store.memberByTag[p.tag] ? `<a href="#/me/${esc(tagPath(p.tag))}">${esc(p.name)}</a>` : esc(p.name);
-            return `<span class="star-chip">${thBadge(p.th)} ${name}${p.missed ? ` <small class="stat-bad">미공격 ${p.missed}</small>` : ''}</span>`;
-          })
-          .join('')}</div></div>`)
-      .join('')}</div>
-    <p class="panel-note">이 클랜에서 얻은 별만 센 거예요. 같은 별 안에서는 3성 → 파괴율 순이에요.</p>
-  </details>`;
+  const missed = players.reduce((n, p) => n + p.missed, 0);
+  const live = current && entry.wars.find((w) => w.state === 'inWar');
+  const nag = live ? leagueNag(c, entry) : null;
+  // 고른 라운드가 없으면 진행 중인 라운드, 그것도 없으면 마지막으로 시작한 라운드
+  const started = entry.wars.filter((w) => w.state !== 'preparation');
+  const w = entry.wars.find((x) => x.round === ui.round) || live || started[started.length - 1] || entry.wars[entry.wars.length - 1];
+  return `
+    <div class="lg-stats" style="--c:${esc(c.color)}">
+      <div class="lg-stat lg-stat-main"><small>${esc(c.name)} · ${esc(LEAGUE_KO(entry.league))}</small>
+        <p><b class="mono">${s.win}</b><span>승</span><b class="mono">${s.lose}</b><span>패</span>${s.tie ? `<b class="mono">${s.tie}</b><span>무</span>` : ''}</p></div>
+      <div class="lg-stat"><small>획득한 별</small><p><b class="mono stat-warn">${s.stars}</b><span>개</span></p></div>
+      <div class="lg-stat"><small>평균 파괴율</small><p><b class="mono">${s.avgDestr.toFixed(1)}</b><span>%</span></p></div>
+      <div class="lg-stat"><small>미공격 (종료 라운드)</small><p><b class="mono ${missed ? 'stat-bad' : 'stat-good'}">${missed}</b><span>회</span></p></div>
+    </div>
+    ${live ? `<div class="nag-line">${nag ? `<button type="button" class="btn btn-sm nag-btn" data-nag="${esc(c.tag)}">미공격 클랜원 재촉 복사</button>` : '<span class="badge badge-full">이번 라운드 모두 공격 완료</span>'}</div>` : ''}
+    ${missLine(entry)}
+    ${w
+      ? `<div class="lg-rounds" role="tablist" aria-label="라운드 선택">${entry.wars
+          .map((x) => `<button type="button" role="tab" data-round="${x.round}" aria-selected="${x === w}" class="${x === w ? 'active' : ''}"><b class="mono">R${x.round}</b><small class="lg-${roundCls(x)}">${roundLabel(x)}</small></button>`)
+          .join('')}</div>
+        ${roundCard(c, w)}`
+      : '<p class="empty">아직 라운드가 없어요.</p>'}
+    ${tableHead(isFinished(entry) ? '시즌 최종 순위' : '시즌 개인 기록', `${esc(c.name)} · ${ORDER}${isFinished(entry) ? ' · 21별 만점' : ' · 지금까지 끝난 공격 기준'}`)}
+    ${playerTable(players, false)}`;
 }
 
 export default async function league(root) {
   const seasons = store.cwlSeasons;
   if (!seasons.length) {
     root.innerHTML = `<div class="page-head"><p class="eyebrow">// CLAN WAR LEAGUE</p><h1>리그전</h1></div>
-      <p class="empty">저장된 리그전 기록이 없어요. 리그전이 시작되면 매시간 자동으로 쌓여요.</p>`;
+      <p class="empty">저장된 리그전 기록이 없어요. 리그전이 시작되면 자동으로 쌓여요.</p>`;
     return;
   }
   if (!seasons.includes(ui.season)) ui.season = seasons[0];
@@ -120,53 +131,42 @@ export default async function league(root) {
     root.innerHTML = '<p class="empty">리그전 기록을 불러오지 못했어요.</p>';
     return;
   }
-  const players = seasonPlayers(season);
-  // 리그전 명단에 있는 클랜을 그 순서대로 먼저, 명단에 없지만 기록이 있는 클랜은 아래에 따로 보여요
+  const isCurrent = ui.season === seasons[0];
+  // 리그전 명단에 있는 클랜을 그 순서대로 먼저, 명단에 없지만 기록이 있는 클랜은 뒤에 붙여요
   const rosterTags = await rosterClanTags(ui.season.slice(0, 7));
-  const rosterClans = rosterTags.map((t) => store.clanByTag[t]);
+  const rosterClans = rosterTags.map((t) => store.clanByTag[t]).filter(Boolean);
   const extraClans = store.clans.filter((c) => season.clans[c.tag] && !rosterTags.includes(c.tag));
   const clans = [...rosterClans, ...extraClans];
-  if (!clans.some((c) => c.tag === ui.clan)) ui.clan = 'all';
-  const pick = (list) => list.filter((c) => ui.clan === 'all' || c.tag === ui.clan);
-  const panels = (list) => pick(list).map((c) => (season.clans[c.tag] ? clanPanel(c, season.clans[c.tag], isCurrent) : emptyPanel(c, isCurrent))).join('');
-  const isCurrent = ui.season === seasons[0];
-  const shownPlayers = ui.clan === 'all' ? players : players.filter((p) => p.clanTags.includes(ui.clan));
+  if (ui.clan !== 'all' && !clans.some((c) => c.tag === ui.clan)) ui.clan = (clans.find((c) => season.clans[c.tag]) || clans[0])?.tag ?? 'all';
+  const clan = clans.find((c) => c.tag === ui.clan);
+  const anyLive = isCurrent && clans.some((c) => season.clans[c.tag]?.wars.some((w) => w.state === 'inWar'));
 
   root.innerHTML = `
-    <div class="page-head"><p class="eyebrow">// CLAN WAR LEAGUE</p><h1>리그전</h1>
-      <p class="muted">리그전 명단에 있는 클랜 기준으로 보여요. 끝난 라운드의 미공격자는 클랜마다 맨 위에 모아 뒀어요.</p></div>
+    <div class="page-head"><p class="eyebrow">// CWL · ${esc(ui.season.slice(0, 7))} 시즌</p><h1>리그전</h1>
+      <p class="muted">클랜을 고르면 라운드별 기록과 그 클랜의 시즌 순위를 볼 수 있어요.</p></div>
     <div class="filters">
       <select id="season" aria-label="시즌">${seasons.map((s) => `<option ${s === ui.season ? 'selected' : ''}>${esc(s)}</option>`).join('')}</select>
-      <select id="clan" aria-label="클랜"><option value="all">전체 클랜</option>${clans.map((c) => `<option value="${esc(c.tag)}" ${c.tag === ui.clan ? 'selected' : ''}>${esc(c.name)}</option>`).join('')}</select>
-      ${isCurrent ? '<span class="spacer"></span><button type="button" class="btn nag-btn" data-nag="all">전체 클랜 미공격 재촉 복사</button>' : ''}
+      ${anyLive ? '<span class="spacer"></span><button type="button" class="btn nag-btn" data-nag="all">전체 클랜 미공격 재촉 복사</button>' : ''}
     </div>
-    ${pick(rosterClans).length ? `<div class="dash-grid">${panels(rosterClans)}</div>` : ''}
-    ${pick(extraClans).length ? `<h2 class="section-title">명단 밖 클랜 기록</h2><p class="section-sub muted">리그전 명단에는 없지만 이 시즌 기록이 저장된 클랜이에요.</p><div class="dash-grid">${panels(extraClans)}</div>` : ''}
-    ${clans.length ? '' : '<p class="empty">이 시즌에 저장된 클랜 기록이 없어요.</p>'}
-    <section class="panel">
-      <header class="panel-head"><div><h2>시즌 개인 기록</h2><p class="muted">별 → 3성 → 파괴율 → 방어(내준 별 적은 순)</p></div></header>
-      <div class="table-wrap"><table class="tbl">
-        <thead><tr><th>순위</th><th>닉네임</th><th>클랜</th><th class="r">출전</th><th class="r">공격</th><th class="r">미공격</th><th class="r">별</th><th class="r">3성</th><th class="r">평균 파괴율</th><th class="r">방어로 내준 별</th></tr></thead>
-        <tbody>${shownPlayers
-          .map((p) => `<tr>
-            <td class="mono">${p.rank}</td>
-            <td>${thBadge(p.th)} ${store.memberByTag[p.tag] ? `<a href="#/me/${esc(tagPath(p.tag))}">${esc(p.name)}</a>` : esc(p.name)}</td>
-            <td>${p.clanTags.map((t) => clanChip(store.clanByTag[t])).join(' ')}</td>
-            <td class="r mono">${p.rounds}</td><td class="r mono">${p.attacks}</td>
-            <td class="r mono ${p.missed ? 'stat-bad' : ''}">${p.missed}</td>
-            <td class="r mono"><b>${p.stars}</b></td><td class="r mono">${p.three}</td>
-            <td class="r mono">${pct(p.avgDestr)}</td><td class="r mono">${p.defStars}</td></tr>`)
-          .join('')}</tbody></table></div>
-    </section>`;
+    <div class="clan-tabs" role="tablist" aria-label="클랜 선택">
+      ${clans
+        .map((c) => `<button type="button" role="tab" data-clan="${esc(c.tag)}" aria-selected="${c.tag === ui.clan}" class="${c.tag === ui.clan ? 'active' : ''} ${season.clans[c.tag] ? '' : 'lg-nodata'}" style="--c:${esc(c.color)}"><i></i>${esc(c.name)}<span>${esc(LEAGUE_KO(season.clans[c.tag]?.league || c.warLeague))}</span></button>`)
+        .join('')}
+      <button type="button" role="tab" data-clan="all" aria-selected="${ui.clan === 'all'}" class="${ui.clan === 'all' ? 'active' : ''}">전체 순위</button>
+    </div>
+    ${clan
+      ? clanView(clan, season.clans[clan.tag], isCurrent)
+      : `${tableHead('전체 클랜 시즌 개인 기록', `모든 클랜 합산 · ${ORDER}`)}${playerTable(seasonPlayers(season), true)}`}`;
 
   root.onclick = (e) => {
-    const b = e.target.closest('[data-nag]');
-    if (!b) return;
-    const list = b.dataset.nag === 'all' ? clans : clans.filter((c) => c.tag === b.dataset.nag);
+    const t = e.target.closest('[data-clan],[data-round],[data-nag]');
+    if (!t) return;
+    if (t.dataset.clan) return (ui.clan = t.dataset.clan), (ui.round = null), league(root);
+    if (t.dataset.round) return (ui.round = Number(t.dataset.round)), league(root);
+    const list = t.dataset.nag === 'all' ? clans : clans.filter((c) => c.tag === t.dataset.nag);
     const text = list.map((c) => leagueNag(c, season.clans[c.tag])).filter(Boolean).join('\n\n────────\n\n');
     if (!text) return alert('지금 공격이 남은 진행 중인 리그전 라운드가 없어요.');
-    copyText(text, b);
+    copyText(text, t);
   };
-  root.querySelector('#season').addEventListener('change', (e) => ((ui.season = e.target.value), league(root)));
-  root.querySelector('#clan').addEventListener('change', (e) => ((ui.clan = e.target.value), league(root)));
+  root.querySelector('#season').addEventListener('change', (e) => ((ui.season = e.target.value), (ui.round = null), league(root)));
 }
