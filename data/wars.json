@@ -3,26 +3,6 @@
   "state": "private",
   "last": null
  },
- "#2G0Q00Y8Y": {
-  "state": "notInWar",
-  "last": {
-   "state": "warEnded",
-   "missing": true,
-   "type": "regular",
-   "teamSize": 5,
-   "attacksPerMember": 2,
-   "endTime": "2026-10-31T10:06:11.000Z",
-   "stars": 15,
-   "destruction": 100,
-   "attacksUsed": 8,
-   "opponent": {
-    "tag": "#J0UV0CQU",
-    "name": "GOD OF WARS",
-    "stars": 12,
-    "destruction": 88.4
-   }
-  }
- },
  "#2GRCVJQ2C": {
   "state": "preparation",
   "type": "regular",
@@ -1266,10 +1246,6 @@
    "partial": true
   }
  },
- "#2RVVU0PQR": {
-  "state": "notInWar",
-  "last": null
- },
  "#9JP888QL": {
   "state": "notInWar",
   "last": {
@@ -1611,6 +1587,26 @@
    ]
   }
  },
+ "#2G0Q00Y8Y": {
+  "state": "notInWar",
+  "last": {
+   "state": "warEnded",
+   "missing": true,
+   "type": "regular",
+   "teamSize": 5,
+   "attacksPerMember": 2,
+   "endTime": "2026-10-31T10:06:11.000Z",
+   "stars": 15,
+   "destruction": 100,
+   "attacksUsed": 8,
+   "opponent": {
+    "tag": "#J0UV0CQU",
+    "name": "GOD OF WARS",
+    "stars": 12,
+    "destruction": 88.4
+   }
+  }
+ },
  "#2R8G098CP": {
   "state": "inWar",
   "type": "regular",
@@ -1618,13 +1614,13 @@
   "attacksPerMember": 2,
   "startTime": "2026-12-21T13:20:05.000Z",
   "endTime": "2026-12-22T13:20:05.000Z",
-  "stars": 9,
-  "destruction": 20,
+  "stars": 32,
+  "destruction": 70.4,
   "opponent": {
    "tag": "#2P2RC0LU2",
    "name": "البصره",
-   "stars": 12,
-   "destruction": 26.666666
+   "stars": 32,
+   "destruction": 72.53333
   },
   "members": [
    {
@@ -1659,9 +1655,9 @@
     "name": "홍이2호",
     "th": 19,
     "pos": 4,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 5,
+    "three": 1
    },
    {
     "tag": "#8RRVY8UY0",
@@ -1695,9 +1691,9 @@
     "name": "홍이3호",
     "th": 18,
     "pos": 8,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#YYUCPLPLJ",
@@ -1713,9 +1709,9 @@
     "name": "홍이4호",
     "th": 18,
     "pos": 10,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#QJYLLR9QC",
@@ -1731,9 +1727,9 @@
     "name": "홍이5호",
     "th": 17,
     "pos": 12,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#GJGUV9PJG",
@@ -1936,5 +1932,9 @@
     "destruction": 100
    }
   }
+ },
+ "#2RVVU0PQR": {
+  "state": "notInWar",
+  "last": null
  }
 }
