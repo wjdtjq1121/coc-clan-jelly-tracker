@@ -115,3 +115,16 @@ export function nagMessage(title, sub, names, closing = '공격 가주세요 �
   if (!names.length) return null;
   return [title, sub, '', '아직 공격권이 남은 분들:', ...names.map((n) => `- ${n}`), '', closing].filter((l) => l !== null && l !== undefined).join('\n');
 }
+
+// 영웅별 레벨 막대 (흰 눈금 = 이전 TH 최대 레벨)
+export const heroRows = (m) =>
+  m.heroDetail
+    .map((h) => {
+      const pctV = h.cap ? (h.level / h.cap) * 100 : null;
+      const tick = h.cap && h.prevCap ? `<i class="tick" style="left:${(h.prevCap / h.cap) * 100}%"></i>` : '';
+      const cls = h.cap && h.level >= h.cap ? 'is-max' : h.prevCap && h.level < h.prevCap ? 'is-behind' : '';
+      return `<li class="hero-row ${cls}"><span>${esc(HERO_KO[h.name] || h.name)}</span>
+        <span class="bar-track">${pctV != null ? `<i style="width:${Math.min(100, pctV)}%"></i>` : ''}${tick}</span>
+        <span class="mono">${h.level}${h.cap ? `<small class="muted">/${h.cap}</small>` : ''}</span></li>`;
+    })
+    .join('');

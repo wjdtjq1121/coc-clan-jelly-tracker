@@ -1,5 +1,5 @@
 import { store, loadSeason, seasonPlayers } from '../data.js';
-import { esc, fmt, pct, clanChip, thBadge, dots, tagPath, normTag, ROLE, BUILD, HERO_KO, WAR_STATE, RESULT, remaining, debounce } from '../util.js';
+import { esc, fmt, pct, clanChip, thBadge, dots, tagPath, normTag, ROLE, BUILD, heroRows, WAR_STATE, RESULT, remaining, debounce } from '../util.js';
 
 const MY_KEY = 'my-tag';
 
@@ -50,16 +50,7 @@ export default async function me(root, params) {
   const c = store.clanByTag[m.clanTag];
   const isMine = saved === m.tag;
 
-  const heroes = m.heroDetail
-    .map((h) => {
-      const pctV = h.cap ? (h.level / h.cap) * 100 : null;
-      const tick = h.cap && h.prevCap ? `<i class="tick" style="left:${(h.prevCap / h.cap) * 100}%"></i>` : '';
-      const cls = h.cap && h.level >= h.cap ? 'is-max' : h.prevCap && h.level < h.prevCap ? 'is-behind' : '';
-      return `<li class="hero-row ${cls}"><span>${esc(HERO_KO[h.name] || h.name)}</span>
-        <span class="bar-track">${pctV != null ? `<i style="width:${Math.min(100, pctV)}%"></i>` : ''}${tick}</span>
-        <span class="mono">${h.level}${h.cap ? `<small class="muted">/${h.cap}</small>` : ''}</span></li>`;
-    })
-    .join('');
+  const heroes = heroRows(m);
 
   // 클랜전
   const w = store.wars[m.clanTag];

@@ -14,7 +14,7 @@ import { WEIGHTS } from './recommend.js';
 
 const ROUTES = [
   { path: 'dashboard', label: '대시보드', icon: '◆', page: dashboard },
-  { path: 'members', label: '전체 인원', icon: '☰', page: members },
+  { path: 'members', label: '전체 인원', icon: '☰', page: members, admin: true },
   { path: 'war', label: '클랜전', icon: '⚔', page: war },
   { path: 'raid', label: '습격전', icon: '⛏', page: raid },
   { path: 'league', label: '리그전', icon: '♛', page: league },
@@ -26,6 +26,8 @@ const ROUTES = [
 // 메뉴에 없고 링크로만 들어오는 독립 페이지 (사이트 상단·메뉴·데이터 없이 그려요)
 const HIDDEN = { 'london-private': timer };
 const BASE_TITLE = document.title;
+// 저장 안 한 편집이나 열어 둔 메모 창이 날아가지 않게, 이럴 때는 새 데이터가 와도 다시 그리지 않아요
+const keepView = () => parseHash().path === 'roster' || !!document.querySelector('dialog.drawer[open]');
 
 const view = document.getElementById('view');
 const nav = document.getElementById('nav');
@@ -98,7 +100,7 @@ syncEl.addEventListener('click', async (e) => {
       if (meta?.updatedAt && meta.updatedAt !== before) {
         await loadAll();
         syncState.note = '';
-        if (parseHash().path !== 'roster') route();
+        if (!keepView()) route();
         break;
       }
     }
@@ -222,5 +224,5 @@ setInterval(async () => {
   await loadAll();
   renderSync();
   // 명단 화면은 저장 안 한 편집이 날아가지 않게 다시 그리지 않아요
-  if (store.meta?.updatedAt !== before && parseHash().path !== 'roster') route();
+  if (store.meta?.updatedAt !== before && !keepView()) route();
 }, 30 * 60 * 1000);

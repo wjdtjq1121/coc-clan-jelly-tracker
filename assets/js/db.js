@@ -160,3 +160,11 @@ export function manualTag() {
 
 // 관리자: 여러 명을 참여 목록에서 빼기 (투표·명단 모두 삭제)
 export const adminClearVotes = (season, tags) => rpc('admin_clear_votes', { p_token: admin.token, p_season: season, p_tags: tags });
+
+// ---------- 클랜원 운영 메모 (관리자만 읽고 써요) ----------
+export async function getMemberNotes() {
+  const rows = await rpc('admin_get_member_notes', { p_token: admin.token });
+  return Object.fromEntries(rows.map((r) => [r.player_tag, r]));
+}
+export const saveMemberNote = (tag, name, combo, memo) =>
+  rpc('admin_save_member_note', { p_token: admin.token, p_tag: tag, p_name: name, p_combo: combo, p_memo: memo });
