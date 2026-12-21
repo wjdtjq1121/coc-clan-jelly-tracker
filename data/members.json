@@ -475,7 +475,7 @@
   "th": 19,
   "exp": 231,
   "trophies": 0,
-  "donations": 3475,
+  "donations": 3619,
   "received": 2434,
   "warPreference": "in",
   "heroes": [
@@ -552,7 +552,7 @@
   "role": "admin",
   "th": 19,
   "exp": 198,
-  "trophies": 1064,
+  "trophies": 1082,
   "donations": 472,
   "received": 528,
   "warPreference": "in",
@@ -645,7 +645,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 65
+    "level": 66
    },
    {
     "name": "Royal Champion",
@@ -708,9 +708,9 @@
   "role": "admin",
   "th": 19,
   "exp": 224,
-  "trophies": 451,
-  "donations": 1888,
-  "received": 2181,
+  "trophies": 491,
+  "donations": 1958,
+  "received": 2231,
   "warPreference": "in",
   "heroes": [
    {
@@ -1061,7 +1061,7 @@
   "exp": 229,
   "trophies": 731,
   "donations": 2319,
-  "received": 2283,
+  "received": 2353,
   "warPreference": "in",
   "heroes": [
    {
@@ -1137,9 +1137,9 @@
   "role": "coLeader",
   "th": 19,
   "exp": 156,
-  "trophies": 610,
+  "trophies": 619,
   "donations": 1612,
-  "received": 7225,
+  "received": 7443,
   "warPreference": "in",
   "heroes": [
    {
@@ -1178,7 +1178,7 @@
   "exp": 136,
   "trophies": 547,
   "donations": 1586,
-  "received": 6596,
+  "received": 6656,
   "warPreference": "in",
   "heroes": [
    {
@@ -1332,7 +1332,7 @@
   "role": "admin",
   "th": 19,
   "exp": 222,
-  "trophies": 825,
+  "trophies": 852,
   "donations": 1019,
   "received": 899,
   "warPreference": "in",
@@ -1489,7 +1489,7 @@
   "th": 19,
   "exp": 252,
   "trophies": 1156,
-  "donations": 12031,
+  "donations": 12215,
   "received": 6163,
   "warPreference": "in",
   "heroes": [
@@ -1839,7 +1839,7 @@
   "role": "admin",
   "th": 18,
   "exp": 233,
-  "trophies": 290,
+  "trophies": 321,
   "donations": 1679,
   "received": 1212,
   "warPreference": "in",
@@ -3204,7 +3204,7 @@
   "role": "admin",
   "th": 17,
   "exp": 199,
-  "trophies": 660,
+  "trophies": 673,
   "donations": 1431,
   "received": 518,
   "warPreference": "in",
@@ -3956,7 +3956,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 67
+    "level": 68
    },
    {
     "name": "Grand Warden",
