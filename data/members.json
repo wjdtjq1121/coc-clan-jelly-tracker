@@ -982,7 +982,7 @@
   "th": 19,
   "exp": 243,
   "trophies": 0,
-  "donations": 3311,
+  "donations": 3400,
   "received": 4222,
   "warPreference": "out",
   "heroes": [
@@ -1682,7 +1682,7 @@
   "clanTag": "#2JQUQ2CPL",
   "role": "coLeader",
   "th": 19,
-  "exp": 163,
+  "exp": 164,
   "trophies": 0,
   "donations": 2774,
   "received": 4486,
@@ -1841,7 +1841,7 @@
   "exp": 233,
   "trophies": 0,
   "donations": 1679,
-  "received": 1212,
+  "received": 1301,
   "warPreference": "in",
   "heroes": [
    {
@@ -2543,7 +2543,7 @@
   "exp": 160,
   "trophies": 0,
   "donations": 5928,
-  "received": 3211,
+  "received": 3330,
   "warPreference": "in",
   "heroes": [
    {
@@ -2698,7 +2698,7 @@
   "th": 18,
   "exp": 161,
   "trophies": 0,
-  "donations": 3354,
+  "donations": 3473,
   "received": 5325,
   "warPreference": "in",
   "heroes": [
@@ -2841,7 +2841,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 13
+    "level": 14
    }
   ],
   "firstSeen": null
