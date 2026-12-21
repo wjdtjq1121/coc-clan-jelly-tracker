@@ -242,7 +242,7 @@
   "exp": 217,
   "trophies": 0,
   "donations": 703,
-  "received": 1347,
+  "received": 1349,
   "warPreference": "in",
   "heroes": [
    {
@@ -1333,7 +1333,7 @@
   "th": 19,
   "exp": 222,
   "trophies": 0,
-  "donations": 1307,
+  "donations": 1309,
   "received": 963,
   "warPreference": "in",
   "heroes": [
@@ -3102,7 +3102,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 41
+    "level": 42
    },
    {
     "name": "Royal Champion",
@@ -3114,7 +3114,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 16
+    "level": 17
    }
   ],
   "firstSeen": null
