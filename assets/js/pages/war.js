@@ -23,12 +23,9 @@ const nagButton = (c, text, live) =>
 
 const ui = { onlyLeft: false };
 
-// 직전(끝난) 전쟁: 동기화가 남겨 둔 기록, 없으면 전쟁 기록 보관함에서 가장 최근 것
-function lastWar(c, w) {
-  if (w?.last?.members) return w.last;
-  const h = store.warHistory.find((r) => r.clanTag === c.tag && r.startTime !== w?.startTime);
-  return h ? { ...h, state: 'warEnded', opponent: { name: h.opponent } } : null;
-}
+// 직전(끝난) 전쟁: 동기화가 남겨 둔 기록만 써요.
+// (전쟁 기록 보관함은 종료 화면이 잡힌 전쟁만 있어서, 더 예전 전쟁이 직전 전쟁처럼 보일 수 있어요)
+const lastWar = (c, w) => (w?.last?.members ? w.last : null);
 
 const memberRow = (w, per) => (m) => {
   const mem = store.memberByTag[m.tag];
