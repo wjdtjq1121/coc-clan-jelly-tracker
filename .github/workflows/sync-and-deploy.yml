@@ -2,7 +2,8 @@ name: Sync & Deploy
 
 on:
   schedule:
-    - cron: '7 * * * *'   # 매시간 7분 (UTC). GitHub 사정으로 몇 분 늦어질 수 있어요.
+    # GitHub 예약 실행은 몇 시간씩 밀려서, 실제 매시간 실행은 Supabase 크론(cron-tick 함수)이 맡아요. 이건 예비용이에요.
+    - cron: '7 * * * *'
   workflow_dispatch:      # Actions 탭에서 "Run workflow"로 바로 실행
   push:
     branches: [main]
