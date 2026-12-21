@@ -1,7 +1,4 @@
 {
- "#2JL02Y00L": {
-  "state": "private"
- },
  "#2JQUQ2CPL": {
   "state": "inWar",
   "type": "regular",
@@ -9,13 +6,13 @@
   "attacksPerMember": 2,
   "startTime": "2026-12-20T08:54:20.000Z",
   "endTime": "2026-12-21T08:54:20.000Z",
-  "stars": 91,
-  "destruction": 90.14286,
+  "stars": 102,
+  "destruction": 98.88571,
   "opponent": {
    "tag": "#V0YV0QV",
    "name": "OFW",
-   "stars": 79,
-   "destruction": 81.542854
+   "stars": 92,
+   "destruction": 93.51428
   },
   "members": [
    {
@@ -23,9 +20,9 @@
     "name": "leejieun",
     "th": 19,
     "pos": 1,
-    "attacks": 1,
-    "stars": 2,
-    "three": 0
+    "attacks": 2,
+    "stars": 5,
+    "three": 1
    },
    {
     "tag": "#QJCL88YCC",
@@ -41,18 +38,18 @@
     "name": "에드가",
     "th": 19,
     "pos": 3,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 5,
+    "three": 1
    },
    {
     "tag": "#28CQJL8U0",
     "name": "MOSFET",
     "th": 19,
     "pos": 4,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#9J2JQUGP",
@@ -68,9 +65,9 @@
     "name": "용봉구리",
     "th": 19,
     "pos": 6,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#9UVR9U2GJ",
@@ -104,17 +101,17 @@
     "name": "은지최고",
     "th": 19,
     "pos": 10,
-    "attacks": 1,
-    "stars": 3,
-    "three": 1
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#UVL2GJ89",
     "name": "Dok2 Gonzo",
     "th": 19,
     "pos": 11,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 3,
     "three": 0
    },
    {
@@ -293,8 +290,8 @@
     "name": "대두송해",
     "th": 16,
     "pos": 31,
-    "attacks": 1,
-    "stars": 2,
+    "attacks": 2,
+    "stars": 4,
     "three": 0
    },
    {
@@ -335,10 +332,6 @@
    }
   ]
  },
- "#2G0Q00Y8Y": {
-  "state": "notInWar",
-  "last": null
- },
  "#2GRCVJQ2C": {
   "state": "inWar",
   "type": "regular",
@@ -346,13 +339,13 @@
   "attacksPerMember": 2,
   "startTime": "2026-12-20T09:13:28.000Z",
   "endTime": "2026-12-21T09:13:28.000Z",
-  "stars": 77,
-  "destruction": 86.166664,
+  "stars": 90,
+  "destruction": 100,
   "opponent": {
    "tag": "#2GUVVLGV9",
    "name": "我的心愿是世界和平",
-   "stars": 82,
-   "destruction": 92.53333
+   "stars": 88,
+   "destruction": 99.2
   },
   "members": [
    {
@@ -369,8 +362,8 @@
     "name": "츤데레 아재",
     "th": 19,
     "pos": 2,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 4,
     "three": 0
    },
    {
@@ -405,9 +398,9 @@
     "name": "koc",
     "th": 19,
     "pos": 6,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#2QVRQU0GQ",
@@ -450,8 +443,8 @@
     "name": "GangGang223",
     "th": 19,
     "pos": 11,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 1,
+    "stars": 1,
     "three": 0
    },
    {
@@ -486,18 +479,18 @@
     "name": "Hamza3",
     "th": 19,
     "pos": 15,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 4,
+    "three": 1
    },
    {
     "tag": "#Q9YCRCPQY",
     "name": "Reyad10",
     "th": 19,
     "pos": 16,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#8LC0998UJ",
@@ -612,8 +605,8 @@
     "name": "공든탑v3",
     "th": 16,
     "pos": 29,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 2,
     "three": 0
    },
    {
@@ -626,6 +619,13 @@
     "three": 0
    }
   ]
+ },
+ "#2G0Q00Y8Y": {
+  "state": "notInWar",
+  "last": null
+ },
+ "#2JL02Y00L": {
+  "state": "private"
  },
  "#2RVVU0PQR": {
   "state": "notInWar",
