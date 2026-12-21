@@ -429,3 +429,13 @@ dialog.drawer[open] { animation: drawer-in 0.18s ease-out; }
 .miss-line { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 10px; font-size: 13px; }
 .miss { padding: 2px 8px; border-radius: 99px; background: rgba(248, 113, 113, 0.1); border: 1px solid rgba(248, 113, 113, 0.3); white-space: nowrap; }
 .section-sub + .dash-grid { margin-top: 0; }
+.star-board { margin-bottom: 16px; }
+.star-tier { display: grid; grid-template-columns: 64px 1fr; gap: 10px; padding: 8px 0; border-top: 1px solid var(--line); align-items: start; }
+.star-tier:first-of-type { border-top: 0; }
+.star-tier-head { display: flex; flex-direction: column; gap: 2px; }
+.star-tier-head b { font-size: 16px; color: var(--warn); }
+.star-tier-head small { font-size: 11px; white-space: nowrap; }
+.star-tier-max .star-tier-head b { font-size: 20px; text-shadow: 0 0 12px rgba(250, 204, 21, 0.5); }
+.star-tier-list { display: flex; flex-wrap: wrap; gap: 6px; }
+.star-chip { display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px; border-radius: 99px; background: var(--panel2); border: 1px solid var(--line); border-left: 3px solid var(--c, var(--line)); font-size: 13px; white-space: nowrap; }
+.star-tier-max .star-chip { background: rgba(250, 204, 21, 0.08); border-color: rgba(250, 204, 21, 0.35); border-left-color: var(--c, rgba(250, 204, 21, 0.35)); }
