@@ -10,54 +10,20 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { requireToken, api, enc, sleep, cocTime, mapWar, lastWarOf, checkLast } from './lib.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = path.join(ROOT, 'data');
-const TOKEN = process.env.COC_API_TOKEN;
-const BASE = (process.env.COC_API_BASE || 'https://cocproxy.royaleapi.dev/v1').replace(/\/$/, '');
 const CONCURRENCY = 6;
 const EVENT_KEEP_DAYS = 30;
 
-if (!TOKEN) {
-  console.error('COC_API_TOKEN 이 없어요. 저장소 Settings → Secrets 에 등록해 주세요.');
-  process.exit(1);
-}
+requireToken();
 
 const now = new Date();
 const nowIso = now.toISOString();
 const errors = [];
 
 // ---------- helpers ----------
-const enc = (tag) => encodeURIComponent(tag.startsWith('#') ? tag : `#${tag}`);
-
-async function api(p, { allow404 = false } = {}) {
-  for (let attempt = 1; attempt <= 3; attempt++) {
-    let res;
-    try {
-      res = await fetch(`${BASE}${p}`, {
-        headers: { Authorization: `Bearer ${TOKEN}`, Accept: 'application/json' },
-        signal: AbortSignal.timeout(20000),
-      });
-    } catch (e) {
-      if (attempt === 3) throw new Error(`${p}: ${e.message}`);
-      await sleep(1000 * attempt);
-      continue;
-    }
-    if (res.ok) return res.json();
-    if (res.status === 404 && allow404) return null;
-    if (res.status === 403 && allow404) return { __forbidden: true };
-    if ((res.status === 429 || res.status >= 500) && attempt < 3) {
-      await sleep(1500 * attempt);
-      continue;
-    }
-    let reason = '';
-    try { reason = (await res.json()).reason || ''; } catch {}
-    throw new Error(`${p}: HTTP ${res.status} ${reason}`);
-  }
-}
-
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-
 async function pool(items, fn, n = CONCURRENCY) {
   const out = new Array(items.length);
   let i = 0;
@@ -85,10 +51,6 @@ async function writeJson(file, value) {
   await mkdir(path.dirname(full), { recursive: true });
   await writeFile(full, JSON.stringify(value, null, 1) + '\n');
 }
-
-// CoC 시간 형식 20261211T083000.000Z -> ISO
-const cocTime = (s) =>
-  s ? s.replace(/^(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})(\d{2})/, '$1-$2-$3T$4:$5:$6') : null;
 
 // ---------- load previous state ----------
 const config = await readJson('config.json', null);
@@ -198,15 +160,16 @@ events = events.filter((e) => new Date(e.at).getTime() >= keepAfter);
 
 // ---------- 클랜전 (current war) ----------
 const wars = {};
-// 직전 전쟁: 방금까지 보이던 전쟁이 끝나서 바뀌었으면 그 기록을, 아니면 이미 보관하던 기록을 이어 가요.
-// 끝난 뒤에도 미공격자를 볼 수 있게 다음 전쟁이 끝날 때까지 남겨 둬요.
-function lastWarOf(prev, curStart = null) {
-  if (prev?.members && prev.state !== 'preparation' && prev.startTime !== curStart) {
-    const { last, ...rest } = prev;
-    // 종료 화면을 못 보고 넘어갔으면 마지막 동기화(최대 1시간 전) 기준이에요
-    return prev.state === 'warEnded' ? rest : { ...rest, state: 'warEnded', partial: true };
+// 직전 전쟁(last)은 끝난 뒤에도 미공격자를 볼 수 있게 다음 전쟁이 끝날 때까지 남겨 둬요.
+// 전쟁 로그와 맞춰 봐서 진짜 바로 직전 전쟁일 때만 남겨요.
+async function withCheckedLast(c, war) {
+  try {
+    const log = await api(`/clans/${enc(c.tag)}/warlog?limit=5`, { allow404: true });
+    if (log && !log.__forbidden) war.last = checkLast(war.last, war.members ? war : null, log);
+  } catch (e) {
+    errors.push(`전쟁 로그 ${c.name}: ${e.message}`);
   }
-  return prev?.last || null;
+  return war;
 }
 await pool(config.clans, async (c) => {
   if (!okClanTags.has(c.tag)) {
@@ -220,34 +183,10 @@ await pool(config.clans, async (c) => {
       return;
     }
     if (w.state === 'notInWar') {
-      wars[c.tag] = { state: 'notInWar', last: lastWarOf(prevWars[c.tag]) };
+      wars[c.tag] = await withCheckedLast(c, { state: 'notInWar', last: lastWarOf(prevWars[c.tag]) });
       return;
     }
-    const side = (w.clan?.tag === c.tag ? w.clan : w.opponent) || {};
-    const opp = (w.clan?.tag === c.tag ? w.opponent : w.clan) || {};
-    wars[c.tag] = {
-      state: w.state,
-      type: w.attacksPerMember === 1 ? 'cwl' : 'regular',
-      teamSize: w.teamSize,
-      attacksPerMember: w.attacksPerMember ?? 2,
-      startTime: cocTime(w.startTime),
-      endTime: cocTime(w.endTime),
-      stars: side.stars ?? 0,
-      destruction: side.destructionPercentage ?? 0,
-      opponent: { tag: opp.tag, name: opp.name, stars: opp.stars ?? 0, destruction: opp.destructionPercentage ?? 0 },
-      members: (side.members || [])
-        .map((m) => ({
-          tag: m.tag,
-          name: m.name,
-          th: m.townhallLevel,
-          pos: m.mapPosition,
-          attacks: m.attacks?.length || 0,
-          stars: (m.attacks || []).reduce((s, a) => s + a.stars, 0),
-          three: (m.attacks || []).filter((a) => a.stars === 3).length,
-        }))
-        .sort((a, b) => a.pos - b.pos),
-      last: lastWarOf(prevWars[c.tag], cocTime(w.startTime)),
-    };
+    wars[c.tag] = await withCheckedLast(c, { ...mapWar(w, c.tag), last: lastWarOf(prevWars[c.tag], cocTime(w.startTime)) });
   } catch (e) {
     errors.push(`클랜전 ${c.name}: ${e.message}`);
     if (prevWars[c.tag]) wars[c.tag] = prevWars[c.tag];
@@ -393,8 +332,9 @@ await writeJson('events.json', events);
 await writeJson('wars.json', wars);
 await writeJson('raids.json', raids);
 
-// 끝난 일반 클랜전을 기록에 추가 (같은 전쟁은 덮어써요)
-for (const [clanTag, w] of Object.entries(wars)) {
+// 끝난 일반 클랜전을 기록에 추가 (같은 전쟁은 덮어써요). 종료 후 확정된 직전 전쟁도 넣어요
+const endedWars = Object.entries(wars).flatMap(([clanTag, w]) => [[clanTag, w], [clanTag, w?.last?.partial ? null : w?.last]]);
+for (const [clanTag, w] of endedWars) {
   if (w?.state !== 'warEnded' || w.type !== 'regular' || !w.members) continue;
   const id = `${clanTag}|${w.startTime}`;
   const rec = {

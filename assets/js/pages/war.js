@@ -25,7 +25,7 @@ const ui = { onlyLeft: false };
 
 // 직전(끝난) 전쟁: 동기화가 남겨 둔 기록만 써요.
 // (전쟁 기록 보관함은 종료 화면이 잡힌 전쟁만 있어서, 더 예전 전쟁이 직전 전쟁처럼 보일 수 있어요)
-const lastWar = (c, w) => (w?.last?.members ? w.last : null);
+const lastWar = (c, w) => (w?.last?.members || w?.last?.missing ? w.last : null);
 
 const memberRow = (w, per) => (m) => {
   const mem = store.memberByTag[m.tag];
@@ -40,17 +40,21 @@ function lastBlock(c, w) {
   if (w?.state === 'warEnded') return ''; // 지금 카드가 이미 끝난 전쟁이에요
   const l = lastWar(c, w);
   if (!l) return '';
+  const head = `<b>직전 전쟁</b><span class="ellipsis muted">vs ${esc(l.opponent?.name)} · 종료 ${dateTime(l.endTime)}</span>${l.stars != null ? `<span class="mono">★${l.stars}:${l.opponent?.stars ?? 0}</span>` : ''}`;
+  // 개인별 기록을 못 받은 전쟁: 예전 전쟁을 대신 보여 주지 않고 결과만 알려요
+  if (l.missing)
+    return `<details class="round last-war" ${w?.state === 'inWar' ? '' : 'open'}><summary>${head}<span class="muted">기록 없음</span></summary>
+      <p class="panel-note">이 전쟁은 끝나는 순간의 개인별 공격 기록을 받지 못해서 미공격자를 알 수 없어요.${l.attacksUsed != null && l.teamSize ? ` 전체 공격은 ${l.attacksUsed}/${l.teamSize * (l.attacksPerMember ?? 2)}회였어요.` : ''}</p></details>`;
   const per = l.attacksPerMember ?? 2;
   const notDone = l.members.filter((m) => m.attacks < per);
   const used = l.members.reduce((s, m) => s + m.attacks, 0);
-  const score = l.stars != null ? `<span class="mono">★${l.stars}:${l.opponent?.stars ?? 0}</span>` : '';
   return `<details class="round last-war" ${w?.state === 'inWar' ? '' : 'open'}>
-    <summary><b>직전 전쟁</b><span class="ellipsis muted">vs ${esc(l.opponent?.name)} · 종료 ${dateTime(l.endTime)}</span>${score}
+    <summary>${head}
       <span class="mono ${notDone.length ? 'stat-bad' : 'stat-good'}">미공격 ${notDone.length}명</span></summary>
     <p class="war-sum"><span>공격 <b class="mono">${used}/${l.members.length * per}</b></span>
       <span>0회 <b class="mono stat-bad">${l.members.filter((m) => m.attacks === 0).length}명</b></span></p>
     <ul class="rows war-list">${notDone.map(memberRow(l, per)).join('') || '<li class="muted">모두 공격을 마쳤어요.</li>'}</ul>
-    ${l.partial ? '<p class="panel-note">종료 직전 마지막 동기화 기준이라, 그 뒤에 한 막판 공격은 빠졌을 수 있어요.</p>' : ''}
+    <p class="panel-note">${l.partial ? `종료 전 마지막으로 받은 기록${l.snapshotAt ? `(${dateTime(l.snapshotAt)})` : ''} 기준이라, 그 뒤에 한 막판 공격은 빠졌을 수 있어요.` : '전쟁이 끝난 뒤의 확정 기록이에요.'}</p>
   </details>`;
 }
 
@@ -93,7 +97,7 @@ function warCard(c) {
 export default function war(root) {
   root.innerHTML = `
     <div class="page-head"><p class="eyebrow">// CLAN WAR · 공격 횟수</p><h1>클랜전</h1>
-      <p class="muted">진행 중인 일반 클랜전에서 클랜원별로 공격을 몇 번 했는지 보여요. 전쟁이 끝나면 다음 전쟁이 끝날 때까지 직전 전쟁의 미공격자를 남겨 둬요. 리그전은 리그전 메뉴에서 볼 수 있어요.</p></div>
+      <p class="muted">진행 중인 일반 클랜전에서 클랜원별로 공격을 몇 번 했는지 보여요. 전쟁이 끝나는 시각에 맞춰 확정 기록을 받아 두고, 다음 전쟁이 끝날 때까지 직전 전쟁의 미공격자를 보여요. 리그전은 리그전 메뉴에서 볼 수 있어요.</p></div>
     <div class="toolbar"><label class="toggle"><input type="checkbox" id="only" ${ui.onlyLeft ? 'checked' : ''}> 공격 남은 사람만 보기</label>
       <span class="spacer"></span><button type="button" class="btn nag-btn" data-nag="all">전체 클랜 미공격 재촉 복사</button></div>
     <div class="war-grid" id="wars"></div>`;

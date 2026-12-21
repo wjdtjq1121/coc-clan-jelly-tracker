@@ -1,0 +1,66 @@
+name: War End Watch
+
+# 클랜전이 끝나는 시각까지 기다렸다가 종료 직후의 확정 기록을 저장해요.
+# 매시간 돌면서 앞으로 90분 안에 끝나는 전쟁만 지켜보고, 없으면 바로 끝나요.
+on:
+  schedule:
+    - cron: '37 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: war-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 130
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: 종료 시각까지 기다렸다가 기록 받기
+        id: watch
+        env:
+          COC_API_TOKEN: ${{ secrets.COC_API_TOKEN }}
+          COC_API_BASE: ${{ vars.COC_API_BASE }}
+        run: |
+          node scripts/war-watch.mjs watch "$RUNNER_TEMP/captured.json" | tee "$RUNNER_TEMP/watch.log"
+          echo "captured=$(grep -o 'captured=[0-9]*' "$RUNNER_TEMP/watch.log" | cut -d= -f2)" >> "$GITHUB_OUTPUT"
+
+      - name: 기록 저장
+        id: save
+        if: steps.watch.outputs.captured != '0' && steps.watch.outputs.captured != ''
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # 그사이 매시간 동기화가 먼저 올렸을 수 있어서, 최신 상태 위에 다시 얹어요
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            node scripts/war-watch.mjs apply "$RUNNER_TEMP/captured.json"
+            if git diff --quiet -- data/wars.json; then
+              echo "반영할 변경 없음"
+              exit 0
+            fi
+            git commit -q -am "data: war end snapshot $(date -u +'%Y-%m-%d %H:%M')"
+            if git push -q origin HEAD:main; then
+              echo "pushed=1" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "::warning::전쟁 종료 기록을 올리지 못했어요"
+
+      - name: 사이트에 반영 (동기화 · 배포 실행)
+        if: steps.save.outputs.pushed == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run sync-and-deploy.yml --ref main
