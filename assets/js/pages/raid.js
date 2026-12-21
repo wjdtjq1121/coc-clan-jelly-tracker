@@ -31,7 +31,8 @@ const rowHtml = (m) => `<li class="${m.used === 0 ? 'row-zero' : m.used < m.max 
 // 새 습격전이 시작된 뒤에도 지난 회차 미공격자를 볼 수 있어요
 function lastBlock(c, r) {
   const l = r.last;
-  if (!l) return '';
+  // 아무도 참여하지 않은 회차(그 주에 이 클랜에서 습격전을 안 돈 경우)는 전원 미공격으로 보이지 않게 빼요
+  if (!l?.members?.length) return '';
   const left = raidRows(c, l).filter((m) => m.inClan && m.used < m.max);
   return `<details class="round last-war">
     <summary><b>지난 습격전</b><span class="ellipsis muted">${dateTime(l.startTime)} ~ ${dateTime(l.endTime)}</span>
