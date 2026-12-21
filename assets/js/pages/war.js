@@ -42,6 +42,8 @@ function lastBlock(c, w) {
   if (!l) return '';
   const head = `<b>직전 전쟁</b><span class="ellipsis muted">vs ${esc(l.opponent?.name)} · 종료 ${dateTime(l.endTime)}</span>${l.stars != null ? `<span class="mono">★${l.stars}:${l.opponent?.stars ?? 0}</span>` : ''}`;
   // 개인별 기록을 못 받은 전쟁: 예전 전쟁을 대신 보여 주지 않고 결과만 알려요
+  // 아주 오래전 전쟁의 '기록 없음' 은 굳이 띄우지 않아요
+  if (l.missing && Date.now() - new Date(l.endTime).getTime() > 14 * 864e5) return '';
   if (l.missing)
     return `<details class="round last-war" ${w?.state === 'inWar' ? '' : 'open'}><summary>${head}<span class="muted">기록 없음</span></summary>
       <p class="panel-note">이 전쟁은 끝나는 순간의 개인별 공격 기록을 받지 못해서 미공격자를 알 수 없어요.${l.attacksUsed != null && l.teamSize ? ` 전체 공격은 ${l.attacksUsed}/${l.teamSize * (l.attacksPerMember ?? 2)}회였어요.` : ''}</p></details>`;
