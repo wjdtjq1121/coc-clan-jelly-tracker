@@ -1206,6 +1206,14 @@
   "state": "notInWar",
   "last": null
  },
+ "#2G9LQG029": {
+  "state": "notInWar",
+  "last": null
+ },
+ "#2RVVU0PQR": {
+  "state": "notInWar",
+  "last": null
+ },
  "#9JP888QL": {
   "state": "notInWar",
   "last": {
@@ -1547,10 +1555,6 @@
    ]
   }
  },
- "#2G9LQG029": {
-  "state": "notInWar",
-  "last": null
- },
  "#2R8G098CP": {
   "state": "preparation",
   "type": "regular",
@@ -1856,9 +1860,5 @@
     }
    ]
   }
- },
- "#2RVVU0PQR": {
-  "state": "notInWar",
-  "last": null
  }
 }
