@@ -150,7 +150,7 @@ export default async function league(root) {
     </div>
     <div class="clan-tabs" role="tablist" aria-label="클랜 선택">
       ${clans
-        .map((c) => `<button type="button" role="tab" data-clan="${esc(c.tag)}" aria-selected="${c.tag === ui.clan}" class="${c.tag === ui.clan ? 'active' : ''} ${season.clans[c.tag] ? '' : 'lg-nodata'}" style="--c:${esc(c.color)}"><i></i>${esc(c.name)}<span>${esc(LEAGUE_KO(season.clans[c.tag]?.league || c.warLeague))}</span></button>`)
+        .map((c) => `<button type="button" role="tab" data-clan="${esc(c.tag)}" aria-selected="${c.tag === ui.clan}" class="${c.tag === ui.clan ? 'active' : ''} ${season.clans[c.tag] ? '' : 'lg-nodata'}" ${season.clans[c.tag] ? '' : 'title="이 시즌에 저장된 리그전 기록이 없어요"'} style="--c:${esc(c.color)}"><i></i>${esc(c.name)}<span>${season.clans[c.tag] ? esc(LEAGUE_KO(season.clans[c.tag].league)) : '기록 없음'}</span></button>`)
         .join('')}
       <button type="button" role="tab" data-clan="all" aria-selected="${ui.clan === 'all'}" class="${ui.clan === 'all' ? 'active' : ''}">전체 순위</button>
     </div>
