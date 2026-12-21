@@ -6,7 +6,7 @@
   "level": 21,
   "members": 10,
   "warLeague": "Champion League II",
-  "capitalLeague": "Champion League I",
+  "capitalLeague": "Master League I",
   "warLogPublic": false,
   "warWins": 95,
   "badge": "https://api-assets.clashofclans.com/badges/70/9VWeGlDarwg69s2Sm8KDiu-RCLQeP3_CAeiKxjDtNO8.png"
@@ -30,7 +30,7 @@
   "level": 19,
   "members": 35,
   "warLeague": "Champion League III",
-  "capitalLeague": "Master League I",
+  "capitalLeague": "Champion League III",
   "warLogPublic": true,
   "warWins": 80,
   "badge": "https://api-assets.clashofclans.com/badges/70/aLO7GMF0he-qQJy4RkYn0AXj0YsS9ud788MfzFZlf08.png"
