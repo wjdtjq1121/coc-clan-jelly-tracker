@@ -1160,7 +1160,7 @@
    },
    {
     "name": "Minion Prince",
-    "level": 79
+    "level": 80
    },
    {
     "name": "Dragon Duke",
@@ -1178,7 +1178,7 @@
   "exp": 136,
   "trophies": 0,
   "donations": 1586,
-  "received": 6872,
+  "received": 6932,
   "warPreference": "in",
   "heroes": [
    {
@@ -1489,7 +1489,7 @@
   "th": 19,
   "exp": 252,
   "trophies": 112,
-  "donations": 12866,
+  "donations": 12926,
   "received": 6198,
   "warPreference": "in",
   "heroes": [
@@ -3648,7 +3648,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 68
+    "level": 70
    },
    {
     "name": "Royal Champion",
