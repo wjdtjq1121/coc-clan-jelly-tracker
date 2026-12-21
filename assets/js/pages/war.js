@@ -23,17 +23,50 @@ const nagButton = (c, text, live) =>
 
 const ui = { onlyLeft: false };
 
+// 직전(끝난) 전쟁: 동기화가 남겨 둔 기록, 없으면 전쟁 기록 보관함에서 가장 최근 것
+function lastWar(c, w) {
+  if (w?.last?.members) return w.last;
+  const h = store.warHistory.find((r) => r.clanTag === c.tag && r.startTime !== w?.startTime);
+  return h ? { ...h, state: 'warEnded', opponent: { name: h.opponent } } : null;
+}
+
+const memberRow = (w, per) => (m) => {
+  const mem = store.memberByTag[m.tag];
+  const cls = w.state !== 'preparation' && m.attacks < per ? (m.attacks === 0 ? 'row-zero' : 'row-part') : '';
+  return `<li class="${cls}"><span class="mono muted pos">${m.pos ?? ''}</span>${thBadge(m.th)}
+    ${mem ? `<a href="#/me/${esc(tagPath(m.tag))}">${esc(m.name)}</a>` : esc(m.name)}
+    <span class="spacer"></span>${w.state === 'preparation' ? '<span class="muted">준비 중</span>' : dots(m.attacks, per)}</li>`;
+};
+
+// 끝난 직전 전쟁의 미공격자. 진행 중인 전쟁이 없으면 펼쳐서 보여요
+function lastBlock(c, w) {
+  if (w?.state === 'warEnded') return ''; // 지금 카드가 이미 끝난 전쟁이에요
+  const l = lastWar(c, w);
+  if (!l) return '';
+  const per = l.attacksPerMember ?? 2;
+  const notDone = l.members.filter((m) => m.attacks < per);
+  const used = l.members.reduce((s, m) => s + m.attacks, 0);
+  const score = l.stars != null ? `<span class="mono">★${l.stars}:${l.opponent?.stars ?? 0}</span>` : '';
+  return `<details class="round last-war" ${w?.state === 'inWar' ? '' : 'open'}>
+    <summary><b>직전 전쟁</b><span class="ellipsis muted">vs ${esc(l.opponent?.name)} · 종료 ${dateTime(l.endTime)}</span>${score}
+      <span class="mono ${notDone.length ? 'stat-bad' : 'stat-good'}">미공격 ${notDone.length}명</span></summary>
+    <p class="war-sum"><span>공격 <b class="mono">${used}/${l.members.length * per}</b></span>
+      <span>0회 <b class="mono stat-bad">${l.members.filter((m) => m.attacks === 0).length}명</b></span></p>
+    <ul class="rows war-list">${notDone.map(memberRow(l, per)).join('') || '<li class="muted">모두 공격을 마쳤어요.</li>'}</ul>
+    ${l.partial ? '<p class="panel-note">종료 직전 마지막 동기화 기준이라, 그 뒤에 한 막판 공격은 빠졌을 수 있어요.</p>' : ''}
+  </details>`;
+}
+
 function warCard(c) {
   const w = store.wars[c.tag];
   if (!w || !w.members) {
-    const last = w?.last;
     const msg = w?.state === 'private'
       ? '클랜 전쟁 기록이 비공개라 볼 수 없어요. 게임에서 클랜 설정 → 전쟁 기록 공개를 켜 주세요.'
       : '지금은 진행 중인 클랜전이 없어요.';
     return `<section class="panel war-card" style="--c:${esc(c.color)}">
       <header class="panel-head"><div>${clanChip(c)}</div><span class="state">${WAR_STATE[w?.state] || '전쟁 없음'}</span></header>
       <p class="muted">${msg}</p>
-      ${last ? `<p class="muted">직전 전쟁: vs ${esc(last.opponent?.name)} · <span class="mono">★${last.stars}:${last.opponent?.stars}</span> · 공격 ${last.members.reduce((s, m) => s + m.attacks, 0)}/${last.members.length * (last.attacksPerMember ?? 2)}</p>` : ''}
+      ${lastBlock(c, w)}
     </section>`;
   }
   const per = w.attacksPerMember ?? 2;
@@ -41,15 +74,7 @@ function warCard(c) {
   const max = w.members.length * per;
   const notDone = w.members.filter((m) => m.attacks < per);
   const zero = w.members.filter((m) => m.attacks === 0).length;
-  const rows = (ui.onlyLeft ? notDone : w.members)
-    .map((m) => {
-      const mem = store.memberByTag[m.tag];
-      const cls = w.state !== 'preparation' && m.attacks < per ? (m.attacks === 0 ? 'row-zero' : 'row-part') : '';
-      return `<li class="${cls}"><span class="mono muted pos">${m.pos}</span>${thBadge(m.th)}
-        ${mem ? `<a href="#/me/${esc(tagPath(m.tag))}">${esc(m.name)}</a>` : esc(m.name)}
-        <span class="spacer"></span>${w.state === 'preparation' ? '<span class="muted">준비 중</span>' : dots(m.attacks, per)}</li>`;
-    })
-    .join('');
+  const rows = (ui.onlyLeft ? notDone : w.members).map(memberRow(w, per)).join('');
   const time = w.state === 'preparation' ? `시작 ${dateTime(w.startTime)}` : w.state === 'inWar' ? remaining(w.endTime) : `종료 ${dateTime(w.endTime)}`;
   return `<section class="panel war-card" style="--c:${esc(c.color)}">
     <header class="panel-head"><div>${clanChip(c)} <span class="muted">vs</span> <b>${esc(w.opponent?.name)}</b></div>
@@ -64,13 +89,14 @@ function warCard(c) {
       ${w.state !== 'preparation' ? `<span>미완료 <b class="mono stat-warn">${notDone.length}명</b></span><span>0회 <b class="mono stat-bad">${zero}명</b></span>` : ''}
       <span class="muted">${time}</span></p>
     <ul class="rows war-list">${rows || '<li class="muted">모두 공격을 마쳤어요.</li>'}</ul>
+    ${lastBlock(c, w)}
   </section>`;
 }
 
 export default function war(root) {
   root.innerHTML = `
     <div class="page-head"><p class="eyebrow">// CLAN WAR · 공격 횟수</p><h1>클랜전</h1>
-      <p class="muted">진행 중인 일반 클랜전에서 클랜원별로 공격을 몇 번 했는지 보여요. 리그전은 리그전 메뉴에서 볼 수 있어요.</p></div>
+      <p class="muted">진행 중인 일반 클랜전에서 클랜원별로 공격을 몇 번 했는지 보여요. 전쟁이 끝나면 다음 전쟁이 끝날 때까지 직전 전쟁의 미공격자를 남겨 둬요. 리그전은 리그전 메뉴에서 볼 수 있어요.</p></div>
     <div class="toolbar"><label class="toggle"><input type="checkbox" id="only" ${ui.onlyLeft ? 'checked' : ''}> 공격 남은 사람만 보기</label>
       <span class="spacer"></span><button type="button" class="btn nag-btn" data-nag="all">전체 클랜 미공격 재촉 복사</button></div>
     <div class="war-grid" id="wars"></div>`;

@@ -4,8 +4,10 @@ import { esc, clanChip, thBadge, dots, tagPath, remaining, dateTime, copyText, n
 // 현재 클랜원 + 참여했지만 지금은 클랜에 없는 사람
 function raidRows(c, r) {
   const byTag = new Map((r.members || []).map((m) => [m.tag, m]));
+  // 끝난 습격전은 끝난 뒤에 들어온 사람을 미공격자로 세지 않아요
+  const end = r.state === 'ongoing' ? Infinity : new Date(r.endTime).getTime();
   const rows = store.members
-    .filter((m) => m.clanTag === c.tag)
+    .filter((m) => m.clanTag === c.tag && !(m.firstSeen && new Date(m.firstSeen).getTime() > end))
     .map((m) => ({ tag: m.tag, name: m.name, th: m.th, used: byTag.get(m.tag)?.attacks ?? 0, max: byTag.get(m.tag)?.limit ?? 6, inClan: true }));
   for (const m of r.members || []) if (!rows.some((x) => x.tag === m.tag)) rows.push({ tag: m.tag, name: m.name, th: null, used: m.attacks, max: m.limit, inClan: false });
   return rows.sort((a, b) => a.used - b.used || (b.th || 0) - (a.th || 0));
@@ -21,6 +23,24 @@ function raidNag(c) {
 
 const ui = { onlyLeft: false };
 
+const rowHtml = (m) => `<li class="${m.used === 0 ? 'row-zero' : m.used < m.max ? 'row-part' : ''}">
+  ${m.th ? thBadge(m.th) : '<span class="th mono muted">-</span>'}
+  ${m.inClan ? `<a href="#/me/${esc(tagPath(m.tag))}">${esc(m.name)}</a>` : `${esc(m.name)} <small class="muted">(탈퇴)</small>`}
+  <span class="spacer"></span>${dots(m.used, m.max)}</li>`;
+
+// 새 습격전이 시작된 뒤에도 지난 회차 미공격자를 볼 수 있어요
+function lastBlock(c, r) {
+  const l = r.last;
+  if (!l) return '';
+  const left = raidRows(c, l).filter((m) => m.inClan && m.used < m.max);
+  return `<details class="round last-war">
+    <summary><b>지난 습격전</b><span class="ellipsis muted">${dateTime(l.startTime)} ~ ${dateTime(l.endTime)}</span>
+      <span class="mono ${left.length ? 'stat-bad' : 'stat-good'}">미공격 ${left.length}명</span></summary>
+    <p class="war-sum"><span>0회 <b class="mono stat-bad">${left.filter((m) => m.used === 0).length}명</b></span><span class="muted">지금 클랜에 있는 사람 기준</span></p>
+    <ul class="rows war-list">${left.map(rowHtml).join('') || '<li class="muted">모두 공격을 마쳤어요.</li>'}</ul>
+  </details>`;
+}
+
 function raidCard(c) {
   const r = store.raids[c.tag];
   const head = (state) => `<header class="panel-head"><div>${clanChip(c)}</div>${state}</header>`;
@@ -35,12 +55,7 @@ function raidCard(c) {
   const zero = rows.filter((m) => m.inClan && m.used === 0).length;
   const shown = ui.onlyLeft ? rows.filter((m) => m.used < m.max) : rows;
 
-  const list = shown
-    .map((m) => `<li class="${m.used === 0 ? 'row-zero' : m.used < m.max ? 'row-part' : ''}">
-      ${m.th ? thBadge(m.th) : '<span class="th mono muted">-</span>'}
-      ${m.inClan ? `<a href="#/me/${esc(tagPath(m.tag))}">${esc(m.name)}</a>` : `${esc(m.name)} <small class="muted">(탈퇴)</small>`}
-      <span class="spacer"></span>${dots(m.used, m.max)}</li>`)
-    .join('');
+  const list = shown.map(rowHtml).join('');
 
   return `<section class="panel war-card" style="--c:${esc(c.color)}">
     ${head(`<span class="state state-${ongoing ? 'inWar' : 'warEnded'}">${ongoing ? '진행 중' : '종료'}</span>`)}
@@ -49,6 +64,7 @@ function raidCard(c) {
       <span>0회 <b class="mono stat-bad">${zero}명</b></span>
       <span class="muted">${ongoing ? remaining(r.endTime) : `${dateTime(r.startTime)} ~ ${dateTime(r.endTime)}`}</span></p>
     <ul class="rows war-list">${list || '<li class="muted">모두 공격을 마쳤어요.</li>'}</ul>
+    ${lastBlock(c, r)}
   </section>`;
 }
 

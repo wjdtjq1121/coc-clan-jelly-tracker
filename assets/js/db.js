@@ -73,6 +73,18 @@ export async function getRosterConfig(season) {
   } catch {}
   return { clans: (store.config.roster?.clans || []).map((c) => ({ tag: c.tag, size: c.size })), from: null };
 }
+// 리그전 화면용: 그 시즌에 쓰던 구성(없으면 가장 가까운 구성)의 클랜 태그를 채우는 순서대로 돌려줘요
+export async function rosterClanTags(season) {
+  try {
+    const rows = await req('cwl_roster_config?select=season,clans&order=season.desc');
+    const valid = rows
+      .map((r) => ({ season: r.season, tags: (r.clans || []).map((c) => c.tag).filter((t) => store.clanByTag[t]) }))
+      .filter((r) => r.tags.length);
+    const pick = valid.find((r) => r.season <= season) || valid[valid.length - 1];
+    if (pick) return pick.tags;
+  } catch {}
+  return (store.config.roster?.clans || []).map((c) => c.tag).filter((t) => store.clanByTag[t]);
+}
 export const saveRosterConfig = (season, clans) => rpc('admin_save_roster_config', { p_token: admin.token, p_season: season, p_clans: clans });
 
 // ---------- 관리자 ----------

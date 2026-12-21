@@ -198,6 +198,16 @@ events = events.filter((e) => new Date(e.at).getTime() >= keepAfter);
 
 // ---------- 클랜전 (current war) ----------
 const wars = {};
+// 직전 전쟁: 방금까지 보이던 전쟁이 끝나서 바뀌었으면 그 기록을, 아니면 이미 보관하던 기록을 이어 가요.
+// 끝난 뒤에도 미공격자를 볼 수 있게 다음 전쟁이 끝날 때까지 남겨 둬요.
+function lastWarOf(prev, curStart = null) {
+  if (prev?.members && prev.state !== 'preparation' && prev.startTime !== curStart) {
+    const { last, ...rest } = prev;
+    // 종료 화면을 못 보고 넘어갔으면 마지막 동기화(최대 1시간 전) 기준이에요
+    return prev.state === 'warEnded' ? rest : { ...rest, state: 'warEnded', partial: true };
+  }
+  return prev?.last || null;
+}
 await pool(config.clans, async (c) => {
   if (!okClanTags.has(c.tag)) {
     if (prevWars[c.tag]) wars[c.tag] = prevWars[c.tag];
@@ -206,13 +216,11 @@ await pool(config.clans, async (c) => {
   try {
     const w = await api(`/clans/${enc(c.tag)}/currentwar`, { allow404: true });
     if (!w || w.__forbidden) {
-      wars[c.tag] = { state: 'private' };
+      wars[c.tag] = { state: 'private', last: lastWarOf(prevWars[c.tag]) };
       return;
     }
     if (w.state === 'notInWar') {
-      // 직전 전쟁 결과는 남겨 둬요
-      const last = prevWars[c.tag];
-      wars[c.tag] = { state: 'notInWar', last: last?.state === 'warEnded' ? last : last?.last || null };
+      wars[c.tag] = { state: 'notInWar', last: lastWarOf(prevWars[c.tag]) };
       return;
     }
     const side = (w.clan?.tag === c.tag ? w.clan : w.opponent) || {};
@@ -238,6 +246,7 @@ await pool(config.clans, async (c) => {
           three: (m.attacks || []).filter((a) => a.stars === 3).length,
         }))
         .sort((a, b) => a.pos - b.pos),
+      last: lastWarOf(prevWars[c.tag], cocTime(w.startTime)),
     };
   } catch (e) {
     errors.push(`클랜전 ${c.name}: ${e.message}`);
@@ -247,29 +256,32 @@ await pool(config.clans, async (c) => {
 
 // ---------- 습격전 (capital raid) ----------
 const raids = {};
+const raidOf = (s) => ({
+  state: s.state,
+  startTime: cocTime(s.startTime),
+  endTime: cocTime(s.endTime),
+  members: (s.members || []).map((m) => ({
+    tag: m.tag,
+    name: m.name,
+    attacks: m.attacks,
+    limit: (m.attackLimit || 0) + (m.bonusAttackLimit || 0),
+  })),
+});
 await pool(config.clans, async (c) => {
   if (!okClanTags.has(c.tag)) {
     if (prevRaids[c.tag]) raids[c.tag] = prevRaids[c.tag];
     return;
   }
   try {
-    const r = await api(`/clans/${enc(c.tag)}/capitalraidseasons?limit=1`, { allow404: true });
+    const r = await api(`/clans/${enc(c.tag)}/capitalraidseasons?limit=2`, { allow404: true });
     const s = r?.items?.[0];
     if (!s) {
       raids[c.tag] = null;
       return;
     }
-    raids[c.tag] = {
-      state: s.state,
-      startTime: cocTime(s.startTime),
-      endTime: cocTime(s.endTime),
-      members: (s.members || []).map((m) => ({
-        tag: m.tag,
-        name: m.name,
-        attacks: m.attacks,
-        limit: (m.attackLimit || 0) + (m.bonusAttackLimit || 0),
-      })),
-    };
+    // 새 습격전이 시작돼도 지난주 미공격자를 볼 수 있게 직전 회차도 같이 저장해요
+    const before = r.items[1];
+    raids[c.tag] = { ...raidOf(s), last: s.state === 'ongoing' && before ? raidOf(before) : null };
   } catch (e) {
     errors.push(`습격전 ${c.name}: ${e.message}`);
     if (prevRaids[c.tag]) raids[c.tag] = prevRaids[c.tag];

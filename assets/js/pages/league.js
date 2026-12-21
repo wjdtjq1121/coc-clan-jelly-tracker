@@ -1,4 +1,5 @@
 import { store, loadSeason, seasonPlayers, clanSeasonSummary } from '../data.js';
+import { rosterClanTags } from '../db.js';
 import { esc, clanChip, thBadge, tagPath, pct, WAR_STATE, RESULT, LEAGUE_KO, remaining, copyText, nagMessage } from '../util.js';
 
 // 진행 중인 라운드에서 아직 공격 안 한 출전자 재촉 문구
@@ -30,6 +31,26 @@ function roundDetail(w) {
       .join('')}</tbody></table>`;
 }
 
+// 끝난 라운드에서 공격을 안 한 사람과 그 라운드
+function missLine(entry) {
+  const ended = entry.wars.filter((w) => w.state === 'warEnded');
+  if (!ended.length) return '';
+  const miss = new Map();
+  for (const w of ended)
+    for (const m of w.members)
+      if (!m.attack) miss.set(m.tag, { name: m.name, rounds: [...(miss.get(m.tag)?.rounds || []), w.round] });
+  if (!miss.size) return '<p class="miss-line"><span class="badge badge-full">끝난 라운드 미공격 없음</span></p>';
+  const list = [...miss.values()].sort((a, b) => b.rounds.length - a.rounds.length || a.rounds[0] - b.rounds[0]);
+  return `<p class="miss-line"><b class="stat-bad">미공격 ${list.length}명</b> ${list
+    .map((p) => `<span class="miss">${esc(p.name)} <small class="mono muted">${p.rounds.map((r) => `${r}R`).join('·')}</small></span>`)
+    .join('')}</p>`;
+}
+
+const emptyPanel = (c, current) => `<section class="panel" style="--c:${esc(c.color)}">
+  <header class="panel-head"><div>${clanChip(c)} <span class="muted">${esc(LEAGUE_KO(c.warLeague))}</span></div></header>
+  <p class="muted">이 시즌에 저장된 리그전 기록이 없어요. 기록을 모으기 전에 끝났거나 아직 시작하지 않은 경우예요.${current ? ' 리그전이 진행되면 매시간 자동으로 쌓여요.' : ''}</p>
+</section>`;
+
 function clanPanel(c, entry, current) {
   const s = clanSeasonSummary(entry);
   const live = current && entry.wars.some((w) => w.state === 'inWar');
@@ -51,6 +72,7 @@ function clanPanel(c, entry, current) {
     ${live ? `<div class="nag-line">${nag ? `<button type="button" class="btn btn-sm nag-btn" data-nag="${esc(c.tag)}">미공격 클랜원 재촉 복사</button>` : '<span class="badge badge-full">이번 라운드 모두 공격 완료</span>'}</div>` : ''}
     <p class="war-sum"><span>획득한 별 <b class="mono">${s.stars}</b></span><span>평균 파괴율 <b class="mono">${pct(s.avgDestr, 1)}</b></span>
       <span class="muted">그룹: ${entry.group.filter((g) => g.tag !== c.tag).map((g) => esc(g.name)).join(', ')}</span></p>
+    ${missLine(entry)}
     ${rounds || '<p class="muted">아직 라운드가 없어요.</p>'}
   </section>`;
 }
@@ -70,18 +92,28 @@ export default async function league(root) {
     return;
   }
   const players = seasonPlayers(season);
-  const clans = store.clans.filter((c) => season.clans[c.tag]);
-  const shownPlayers = ui.clan === 'all' ? players : players.filter((p) => p.clanTags.includes(ui.clan));
+  // 리그전 명단에 있는 클랜을 그 순서대로 먼저, 명단에 없지만 기록이 있는 클랜은 아래에 따로 보여요
+  const rosterTags = await rosterClanTags(ui.season.slice(0, 7));
+  const rosterClans = rosterTags.map((t) => store.clanByTag[t]);
+  const extraClans = store.clans.filter((c) => season.clans[c.tag] && !rosterTags.includes(c.tag));
+  const clans = [...rosterClans, ...extraClans];
+  if (!clans.some((c) => c.tag === ui.clan)) ui.clan = 'all';
+  const pick = (list) => list.filter((c) => ui.clan === 'all' || c.tag === ui.clan);
+  const panels = (list) => pick(list).map((c) => (season.clans[c.tag] ? clanPanel(c, season.clans[c.tag], isCurrent) : emptyPanel(c, isCurrent))).join('');
   const isCurrent = ui.season === seasons[0];
+  const shownPlayers = ui.clan === 'all' ? players : players.filter((p) => p.clanTags.includes(ui.clan));
 
   root.innerHTML = `
-    <div class="page-head"><p class="eyebrow">// CLAN WAR LEAGUE</p><h1>리그전</h1></div>
+    <div class="page-head"><p class="eyebrow">// CLAN WAR LEAGUE</p><h1>리그전</h1>
+      <p class="muted">리그전 명단에 있는 클랜 기준으로 보여요. 끝난 라운드의 미공격자는 클랜마다 맨 위에 모아 뒀어요.</p></div>
     <div class="filters">
       <select id="season" aria-label="시즌">${seasons.map((s) => `<option ${s === ui.season ? 'selected' : ''}>${esc(s)}</option>`).join('')}</select>
       <select id="clan" aria-label="클랜"><option value="all">전체 클랜</option>${clans.map((c) => `<option value="${esc(c.tag)}" ${c.tag === ui.clan ? 'selected' : ''}>${esc(c.name)}</option>`).join('')}</select>
       ${isCurrent ? '<span class="spacer"></span><button type="button" class="btn nag-btn" data-nag="all">전체 클랜 미공격 재촉 복사</button>' : ''}
     </div>
-    <div class="dash-grid">${clans.filter((c) => ui.clan === 'all' || c.tag === ui.clan).map((c) => clanPanel(c, season.clans[c.tag], isCurrent)).join('') || '<p class="empty">이 시즌에 저장된 클랜 기록이 없어요.</p>'}</div>
+    ${pick(rosterClans).length ? `<div class="dash-grid">${panels(rosterClans)}</div>` : ''}
+    ${pick(extraClans).length ? `<h2 class="section-title">명단 밖 클랜 기록</h2><p class="section-sub muted">리그전 명단에는 없지만 이 시즌 기록이 저장된 클랜이에요.</p><div class="dash-grid">${panels(extraClans)}</div>` : ''}
+    ${clans.length ? '' : '<p class="empty">이 시즌에 저장된 클랜 기록이 없어요.</p>'}
     <section class="panel">
       <header class="panel-head"><div><h2>시즌 개인 기록</h2><p class="muted">별 → 3성 → 파괴율 → 방어(내준 별 적은 순)</p></div></header>
       <div class="table-wrap"><table class="tbl">

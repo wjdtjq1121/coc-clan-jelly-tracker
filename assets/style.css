@@ -420,3 +420,12 @@ dialog.drawer[open] { animation: drawer-in 0.18s ease-out; }
   /* 16px 미만이면 iOS가 입력할 때 화면을 확대해요 */
   .drawer input[type='text'], .drawer textarea { font-size: 16px; }
 }
+
+/* ---------- 끝난 전쟁 미공격자 ---------- */
+.last-war { margin-top: 12px; }
+.last-war summary b { white-space: nowrap; }
+.last-war .war-sum { margin: 2px 0 8px; }
+.last-war .war-list { max-height: 320px; }
+.miss-line { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 10px; font-size: 13px; }
+.miss { padding: 2px 8px; border-radius: 99px; background: rgba(248, 113, 113, 0.1); border: 1px solid rgba(248, 113, 113, 0.3); white-space: nowrap; }
+.section-sub + .dash-grid { margin-top: 0; }
