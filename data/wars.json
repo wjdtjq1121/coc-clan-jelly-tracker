@@ -3,6 +3,10 @@
   "state": "private",
   "last": null
  },
+ "#2RVVU0PQR": {
+  "state": "notInWar",
+  "last": null
+ },
  "#2GRCVJQ2C": {
   "state": "inWar",
   "type": "regular",
@@ -10,13 +14,13 @@
   "attacksPerMember": 2,
   "startTime": "2026-12-22T11:39:22.000Z",
   "endTime": "2026-12-23T11:39:22.000Z",
-  "stars": 45,
-  "destruction": 51.566666,
+  "stars": 57,
+  "destruction": 64.9,
   "opponent": {
    "tag": "#2JY2YCCQG",
    "name": "LoL",
-   "stars": 32,
-   "destruction": 38.1
+   "stars": 34,
+   "destruction": 39.5
   },
   "members": [
    {
@@ -24,9 +28,9 @@
     "name": "파이리리자몽",
     "th": 19,
     "pos": 1,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 1,
+    "stars": 3,
+    "three": 1
    },
    {
     "tag": "#Q8922PC0J",
@@ -51,9 +55,9 @@
     "name": "츠바오",
     "th": 19,
     "pos": 4,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 5,
+    "three": 1
    },
    {
     "tag": "#PJ2RYRVG",
@@ -114,9 +118,9 @@
     "name": "찰쓰",
     "th": 19,
     "pos": 11,
-    "attacks": 1,
-    "stars": 3,
-    "three": 1
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#LGLVG9GUR",
@@ -141,9 +145,9 @@
     "name": "Good luck⭐️",
     "th": 18,
     "pos": 14,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 5,
+    "three": 1
    },
    {
     "tag": "#G8LGR2YCJ",
@@ -606,13 +610,13 @@
   "attacksPerMember": 2,
   "startTime": "2026-12-22T08:14:22.000Z",
   "endTime": "2026-12-23T08:14:22.000Z",
-  "stars": 102,
-  "destruction": 97.14286,
+  "stars": 105,
+  "destruction": 100,
   "opponent": {
    "tag": "#2RUUYLPL0",
    "name": "曜日王庭",
-   "stars": 68,
-   "destruction": 66.685715
+   "stars": 82,
+   "destruction": 78.8
   },
   "members": [
    {
@@ -800,9 +804,9 @@
     "name": "jason",
     "th": 18,
     "pos": 21,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 1,
+    "stars": 3,
+    "three": 1
    },
    {
     "tag": "#QJ8GYCU9P",
@@ -1266,9 +1270,25 @@
    "partial": true
   }
  },
- "#2RVVU0PQR": {
+ "#2G9LQG029": {
   "state": "notInWar",
-  "last": null
+  "last": {
+   "state": "warEnded",
+   "missing": true,
+   "type": "regular",
+   "teamSize": 10,
+   "attacksPerMember": 2,
+   "endTime": "2024-12-09T11:24:56.000Z",
+   "stars": 30,
+   "destruction": 100,
+   "attacksUsed": 16,
+   "opponent": {
+    "tag": "#2LRJPCP2J",
+    "name": "淵澄×川流",
+    "stars": 30,
+    "destruction": 100
+   }
+  }
  },
  "#2R8G098CP": {
   "state": "preparation",
@@ -1915,26 +1935,6 @@
      "stars": 0
     }
    ]
-  }
- },
- "#2G9LQG029": {
-  "state": "notInWar",
-  "last": {
-   "state": "warEnded",
-   "missing": true,
-   "type": "regular",
-   "teamSize": 10,
-   "attacksPerMember": 2,
-   "endTime": "2024-12-09T11:24:56.000Z",
-   "stars": 30,
-   "destruction": 100,
-   "attacksUsed": 16,
-   "opponent": {
-    "tag": "#2LRJPCP2J",
-    "name": "淵澄×川流",
-    "stars": 30,
-    "destruction": 100
-   }
   }
  }
 }
