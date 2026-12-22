@@ -579,26 +579,6 @@
    ]
   }
  },
- "#2G0Q00Y8Y": {
-  "state": "notInWar",
-  "last": {
-   "state": "warEnded",
-   "missing": true,
-   "type": "regular",
-   "teamSize": 5,
-   "attacksPerMember": 2,
-   "endTime": "2026-10-31T10:06:11.000Z",
-   "stars": 15,
-   "destruction": 100,
-   "attacksUsed": 8,
-   "opponent": {
-    "tag": "#J0UV0CQU",
-    "name": "GOD OF WARS",
-    "stars": 12,
-    "destruction": 88.4
-   }
-  }
- },
  "#2JQUQ2CPL": {
   "state": "inWar",
   "type": "regular",
@@ -611,8 +591,8 @@
   "opponent": {
    "tag": "#2RUUYLPL0",
    "name": "曜日王庭",
-   "stars": 62,
-   "destruction": 60.971428
+   "stars": 68,
+   "destruction": 66.685715
   },
   "members": [
    {
@@ -1266,6 +1246,26 @@
    "partial": true
   }
  },
+ "#2G0Q00Y8Y": {
+  "state": "notInWar",
+  "last": {
+   "state": "warEnded",
+   "missing": true,
+   "type": "regular",
+   "teamSize": 5,
+   "attacksPerMember": 2,
+   "endTime": "2026-10-31T10:06:11.000Z",
+   "stars": 15,
+   "destruction": 100,
+   "attacksUsed": 8,
+   "opponent": {
+    "tag": "#J0UV0CQU",
+    "name": "GOD OF WARS",
+    "stars": 12,
+    "destruction": 88.4
+   }
+  }
+ },
  "#2RVVU0PQR": {
   "state": "notInWar",
   "last": null
@@ -1611,6 +1611,26 @@
    ]
   }
  },
+ "#2G9LQG029": {
+  "state": "notInWar",
+  "last": {
+   "state": "warEnded",
+   "missing": true,
+   "type": "regular",
+   "teamSize": 10,
+   "attacksPerMember": 2,
+   "endTime": "2024-12-09T11:24:56.000Z",
+   "stars": 30,
+   "destruction": 100,
+   "attacksUsed": 16,
+   "opponent": {
+    "tag": "#2LRJPCP2J",
+    "name": "淵澄×川流",
+    "stars": 30,
+    "destruction": 100
+   }
+  }
+ },
  "#2R8G098CP": {
   "state": "warEnded",
   "type": "regular",
@@ -1763,7 +1783,6 @@
     "three": 0
    }
   ],
-  "snapshotAt": "2026-12-22T13:21:23.099Z",
   "last": {
    "state": "warEnded",
    "type": "regular",
@@ -1916,26 +1935,6 @@
      "three": 0
     }
    ]
-  }
- },
- "#2G9LQG029": {
-  "state": "notInWar",
-  "last": {
-   "state": "warEnded",
-   "missing": true,
-   "type": "regular",
-   "teamSize": 10,
-   "attacksPerMember": 2,
-   "endTime": "2024-12-09T11:24:56.000Z",
-   "stars": 30,
-   "destruction": 100,
-   "attacksUsed": 16,
-   "opponent": {
-    "tag": "#2LRJPCP2J",
-    "name": "淵澄×川流",
-    "stars": 30,
-    "destruction": 100
-   }
   }
  }
 }
