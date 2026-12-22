@@ -84,7 +84,7 @@
   "role": "admin",
   "th": 19,
   "exp": 254,
-  "trophies": 0,
+  "trophies": 26,
   "donations": 1820,
   "received": 3287,
   "warPreference": "in",
@@ -708,7 +708,7 @@
   "role": "admin",
   "th": 19,
   "exp": 224,
-  "trophies": 0,
+  "trophies": 11,
   "donations": 2017,
   "received": 2664,
   "warPreference": "in",
@@ -1059,7 +1059,7 @@
   "role": "admin",
   "th": 19,
   "exp": 229,
-  "trophies": 56,
+  "trophies": 67,
   "donations": 2420,
   "received": 2469,
   "warPreference": "in",
@@ -1138,7 +1138,7 @@
   "th": 19,
   "exp": 156,
   "trophies": 53,
-  "donations": 1612,
+  "donations": 1691,
   "received": 7714,
   "warPreference": "in",
   "heroes": [
@@ -1176,9 +1176,9 @@
   "role": "coLeader",
   "th": 19,
   "exp": 136,
-  "trophies": 0,
+  "trophies": 70,
   "donations": 1586,
-  "received": 7023,
+  "received": 7117,
   "warPreference": "in",
   "heroes": [
    {
@@ -1410,7 +1410,7 @@
   "role": "admin",
   "th": 19,
   "exp": 242,
-  "trophies": 27,
+  "trophies": 54,
   "donations": 1932,
   "received": 0,
   "warPreference": "in",
@@ -1488,9 +1488,9 @@
   "role": "coLeader",
   "th": 19,
   "exp": 252,
-  "trophies": 170,
-  "donations": 12926,
-  "received": 6445,
+  "trophies": 202,
+  "donations": 13096,
+  "received": 6539,
   "warPreference": "in",
   "heroes": [
    {
@@ -2191,7 +2191,7 @@
   "th": 18,
   "exp": 230,
   "trophies": 0,
-  "donations": 278,
+  "donations": 317,
   "received": 439,
   "warPreference": "in",
   "heroes": [
@@ -2268,7 +2268,7 @@
   "role": "coLeader",
   "th": 18,
   "exp": 228,
-  "trophies": 0,
+  "trophies": 28,
   "donations": 354,
   "received": 174,
   "warPreference": "in",
@@ -2504,7 +2504,7 @@
   "exp": 186,
   "trophies": 52,
   "donations": 1612,
-  "received": 2967,
+  "received": 3056,
   "warPreference": "in",
   "heroes": [
    {
@@ -2716,7 +2716,7 @@
    },
    {
     "name": "Royal Champion",
-    "level": 28
+    "level": 29
    },
    {
     "name": "Minion Prince",
@@ -3633,9 +3633,9 @@
   "role": "admin",
   "th": 16,
   "exp": 182,
-  "trophies": 0,
-  "donations": 539,
-  "received": 2398,
+  "trophies": 24,
+  "donations": 596,
+  "received": 2466,
   "warPreference": "in",
   "heroes": [
    {
