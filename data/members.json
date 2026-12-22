@@ -124,8 +124,8 @@
   "th": 19,
   "exp": 251,
   "trophies": 0,
-  "donations": 3193,
-  "received": 6220,
+  "donations": 3194,
+  "received": 6314,
   "warPreference": "in",
   "heroes": [
    {
@@ -201,8 +201,8 @@
   "role": "admin",
   "th": 19,
   "exp": 227,
-  "trophies": 9,
-  "donations": 399,
+  "trophies": 49,
+  "donations": 493,
   "received": 238,
   "warPreference": "in",
   "heroes": [
@@ -435,8 +435,8 @@
   "role": "admin",
   "th": 19,
   "exp": 251,
-  "trophies": 27,
-  "donations": 7269,
+  "trophies": 121,
+  "donations": 7492,
   "received": 3233,
   "warPreference": "in",
   "heroes": [
@@ -1295,7 +1295,7 @@
   "exp": 214,
   "trophies": 0,
   "donations": 939,
-  "received": 1070,
+  "received": 1130,
   "warPreference": "in",
   "heroes": [
    {
@@ -1488,9 +1488,9 @@
   "role": "coLeader",
   "th": 19,
   "exp": 252,
-  "trophies": 112,
+  "trophies": 152,
   "donations": 12926,
-  "received": 6257,
+  "received": 6351,
   "warPreference": "in",
   "heroes": [
    {
@@ -1722,7 +1722,7 @@
   "role": "admin",
   "th": 19,
   "exp": 250,
-  "trophies": 0,
+  "trophies": 13,
   "donations": 2590,
   "received": 3304,
   "warPreference": "in",
@@ -2307,9 +2307,9 @@
   "role": "admin",
   "th": 18,
   "exp": 205,
-  "trophies": 80,
-  "donations": 1811,
-  "received": 3052,
+  "trophies": 200,
+  "donations": 1959,
+  "received": 3270,
   "warPreference": "in",
   "heroes": [
    {
@@ -2501,7 +2501,7 @@
   "clanTag": "#2JQUQ2CPL",
   "role": "admin",
   "th": 18,
-  "exp": 185,
+  "exp": 186,
   "trophies": 0,
   "donations": 1582,
   "received": 2878,
@@ -3320,7 +3320,7 @@
   "clanTag": "#2GRCVJQ2C",
   "role": "admin",
   "th": 17,
-  "exp": 213,
+  "exp": 214,
   "trophies": 0,
   "donations": 517,
   "received": 0,
@@ -3344,7 +3344,7 @@
    },
    {
     "name": "Minion Prince",
-    "level": 55
+    "level": 56
    },
    {
     "name": "Dragon Duke",
