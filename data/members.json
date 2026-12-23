@@ -162,7 +162,7 @@
   "role": "admin",
   "th": 19,
   "exp": 219,
-  "trophies": 15,
+  "trophies": 193,
   "donations": 65,
   "received": 0,
   "warPreference": "in",
@@ -826,7 +826,7 @@
   "th": 19,
   "exp": 160,
   "trophies": 153,
-  "donations": 2325,
+  "donations": 2568,
   "received": 2276,
   "warPreference": "in",
   "heroes": [
@@ -852,7 +852,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 27
+    "level": 29
    }
   ],
   "firstSeen": null
@@ -944,7 +944,7 @@
   "exp": 243,
   "trophies": 551,
   "donations": 3546,
-  "received": 4593,
+  "received": 4597,
   "warPreference": "out",
   "heroes": [
    {
@@ -1137,7 +1137,7 @@
   "role": "coLeader",
   "th": 19,
   "exp": 137,
-  "trophies": 267,
+  "trophies": 276,
   "donations": 1730,
   "received": 7876,
   "warPreference": "in",
@@ -1332,7 +1332,7 @@
   "role": "admin",
   "th": 19,
   "exp": 251,
-  "trophies": 353,
+  "trophies": 369,
   "donations": 7729,
   "received": 4144,
   "warPreference": "in",
@@ -1645,7 +1645,7 @@
   "th": 19,
   "exp": 165,
   "trophies": 0,
-  "donations": 3810,
+  "donations": 3893,
   "received": 5069,
   "warPreference": "in",
   "heroes": [
@@ -1683,9 +1683,9 @@
   "role": "admin",
   "th": 19,
   "exp": 250,
-  "trophies": 651,
+  "trophies": 703,
   "donations": 2781,
-  "received": 4060,
+  "received": 4188,
   "warPreference": "in",
   "heroes": [
    {
@@ -1800,7 +1800,7 @@
   "role": "admin",
   "th": 18,
   "exp": 234,
-  "trophies": 57,
+  "trophies": 79,
   "donations": 1679,
   "received": 1356,
   "warPreference": "in",
@@ -2424,9 +2424,9 @@
   "role": "admin",
   "th": 18,
   "exp": 241,
-  "trophies": 208,
-  "donations": 2192,
-  "received": 3267,
+  "trophies": 351,
+  "donations": 2196,
+  "received": 3350,
   "warPreference": "in",
   "heroes": [
    {
@@ -2620,8 +2620,8 @@
   "th": 18,
   "exp": 161,
   "trophies": 0,
-  "donations": 4391,
-  "received": 6039,
+  "donations": 4395,
+  "received": 6158,
   "warPreference": "in",
   "heroes": [
    {
@@ -3087,7 +3087,7 @@
   "role": "admin",
   "th": 16,
   "exp": 205,
-  "trophies": 103,
+  "trophies": 180,
   "donations": 5,
   "received": 0,
   "warPreference": "in",
@@ -3176,7 +3176,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 65
+    "level": 66
    },
    {
     "name": "Grand Warden",
