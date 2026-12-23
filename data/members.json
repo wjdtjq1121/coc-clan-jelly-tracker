@@ -514,7 +514,7 @@
   "th": 19,
   "exp": 224,
   "trophies": 28,
-  "donations": 323,
+  "donations": 327,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -944,7 +944,7 @@
   "exp": 243,
   "trophies": 470,
   "donations": 3544,
-  "received": 4315,
+  "received": 4409,
   "warPreference": "out",
   "heroes": [
    {
@@ -1372,7 +1372,7 @@
   "th": 19,
   "exp": 242,
   "trophies": 635,
-  "donations": 2152,
+  "donations": 2189,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1450,7 +1450,7 @@
   "th": 19,
   "exp": 253,
   "trophies": 793,
-  "donations": 15319,
+  "donations": 15409,
   "received": 8134,
   "warPreference": "in",
   "heroes": [
@@ -1566,7 +1566,7 @@
   "role": "coLeader",
   "th": 19,
   "exp": 232,
-  "trophies": 153,
+  "trophies": 179,
   "donations": 4678,
   "received": 2175,
   "warPreference": "in",
@@ -2464,7 +2464,7 @@
   "th": 18,
   "exp": 160,
   "trophies": 0,
-  "donations": 6560,
+  "donations": 6679,
   "received": 3925,
   "warPreference": "in",
   "heroes": [
@@ -2621,7 +2621,7 @@
   "exp": 161,
   "trophies": 0,
   "donations": 4391,
-  "received": 5920,
+  "received": 6039,
   "warPreference": "in",
   "heroes": [
    {
@@ -3126,7 +3126,7 @@
   "role": "admin",
   "th": 16,
   "exp": 148,
-  "trophies": 121,
+  "trophies": 148,
   "donations": 64,
   "received": 0,
   "warPreference": "in",
@@ -3245,7 +3245,7 @@
   "exp": 82,
   "trophies": 0,
   "donations": 48,
-  "received": 936,
+  "received": 973,
   "warPreference": "in",
   "heroes": [
    {

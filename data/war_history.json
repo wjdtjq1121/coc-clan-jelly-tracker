@@ -1,5 +1,255 @@
 [
  {
+  "id": "#2GRCVJQ2C|2026-12-22T11:39:22.000Z",
+  "clanTag": "#2GRCVJQ2C",
+  "startTime": "2026-12-22T11:39:22.000Z",
+  "endTime": "2026-12-23T11:39:22.000Z",
+  "opponent": "LoL",
+  "attacksPerMember": 2,
+  "members": [
+   {
+    "tag": "#QP80YRR9",
+    "name": "파이리리자몽",
+    "th": 19,
+    "attacks": 2,
+    "three": 2,
+    "stars": 6
+   },
+   {
+    "tag": "#Q8922PC0J",
+    "name": "츤데레 아재",
+    "th": 19,
+    "attacks": 2,
+    "three": 1,
+    "stars": 5
+   },
+   {
+    "tag": "#G82YJC9UR",
+    "name": "남풍",
+    "th": 19,
+    "attacks": 2,
+    "three": 2,
+    "stars": 6
+   },
+   {
+    "tag": "#VRJ2G20V",
+    "name": "츠바오",
+    "th": 19,
+    "attacks": 2,
+    "three": 1,
+    "stars": 5
+   },
+   {
+    "tag": "#PJ2RYRVG",
+    "name": "고블린 일병",
+    "th": 19,
+    "attacks": 0,
+    "three": 0,
+    "stars": 0
+   },
+   {
+    "tag": "#GPV9Q9PVP",
+    "name": "바람",
+    "th": 19,
+    "attacks": 2,
+    "three": 2,
+    "stars": 6
+   },
+   {
+    "tag": "#QVPPVV090",
+    "name": "koc",
+    "th": 19,
+    "attacks": 2,
+    "three": 1,
+    "stars": 5
+   },
+   {
+    "tag": "#2QVRQU0GQ",
+    "name": "God bless you⚡️",
+    "th": 19,
+    "attacks": 2,
+    "three": 1,
+    "stars": 5
+   },
+   {
+    "tag": "#GYLPLCC9",
+    "name": "bins",
+    "th": 19,
+    "attacks": 2,
+    "three": 2,
+    "stars": 6
+   },
+   {
+    "tag": "#L290QYR2Q",
+    "name": "우라공",
+    "th": 19,
+    "attacks": 2,
+    "three": 1,
+    "stars": 5
+   },
+   {
+    "tag": "#GJY2YY9VJ",
+    "name": "찰쓰",
+    "th": 19,
+    "attacks": 2,
+    "three": 2,
+    "stars": 6
+   },
+   {
+    "tag": "#LGLVG9GUR",
+    "name": "GangGang223",
+    "th": 19,
+    "attacks": 2,
+    "three": 2,
+    "stars": 6
+   },
+   {
+    "tag": "#QUCYCCQ00",
+    "name": "권기백",
+    "th": 19,
+    "attacks": 2,
+    "three": 1,
+    "stars": 5
+   },
+   {
+    "tag": "#RL8CQRVU",
+    "name": "Good luck⭐️",
+    "th": 18,
+    "attacks": 2,
+    "three": 1,
+    "stars": 5
+   },
+   {
+    "tag": "#G8LGR2YCJ",
+    "name": "Hamza3",
+    "th": 19,
+    "attacks": 2,
+    "three": 2,
+    "stars": 6
+   },
+   {
+    "tag": "#Q9YCRCPQY",
+    "name": "Reyad10",
+    "th": 19,
+    "attacks": 2,
+    "three": 2,
+    "stars": 6
+   },
+   {
+    "tag": "#8LC0998UJ",
+    "name": "고블린 상병",
+    "th": 18,
+    "attacks": 0,
+    "three": 0,
+    "stars": 0
+   },
+   {
+    "tag": "#GRPCV0JVL",
+    "name": "공든탑",
+    "th": 19,
+    "attacks": 2,
+    "three": 0,
+    "stars": 2
+   },
+   {
+    "tag": "#2L28PLUYQ",
+    "name": "Pray for you ⭐️",
+    "th": 18,
+    "attacks": 2,
+    "three": 1,
+    "stars": 4
+   },
+   {
+    "tag": "#GJUQCQ2J8",
+    "name": "공든탑v2",
+    "th": 19,
+    "attacks": 2,
+    "three": 0,
+    "stars": 2
+   },
+   {
+    "tag": "#VRQ88VV2",
+    "name": "피순대",
+    "th": 17,
+    "attacks": 2,
+    "three": 1,
+    "stars": 5
+   },
+   {
+    "tag": "#R8GQ88UQ9",
+    "name": "혼남",
+    "th": 18,
+    "attacks": 2,
+    "three": 2,
+    "stars": 6
+   },
+   {
+    "tag": "#R990Y2LLQ",
+    "name": "흔남",
+    "th": 18,
+    "attacks": 2,
+    "three": 2,
+    "stars": 6
+   },
+   {
+    "tag": "#GJQY0CJU9",
+    "name": "승진",
+    "th": 18,
+    "attacks": 2,
+    "three": 1,
+    "stars": 4
+   },
+   {
+    "tag": "#GUGQ2U908",
+    "name": "제피로스",
+    "th": 19,
+    "attacks": 2,
+    "three": 0,
+    "stars": 4
+   },
+   {
+    "tag": "#GU92V29UY",
+    "name": "고블린 병장",
+    "th": 17,
+    "attacks": 0,
+    "three": 0,
+    "stars": 0
+   },
+   {
+    "tag": "#R222UR2CJ",
+    "name": "고블린 이병",
+    "th": 17,
+    "attacks": 0,
+    "three": 0,
+    "stars": 0
+   },
+   {
+    "tag": "#R0J8GGUJC",
+    "name": "고블린 훈련병",
+    "th": 17,
+    "attacks": 0,
+    "three": 0,
+    "stars": 0
+   },
+   {
+    "tag": "#GVP29YP8L",
+    "name": "공든탑v3",
+    "th": 16,
+    "attacks": 2,
+    "three": 0,
+    "stars": 2
+   },
+   {
+    "tag": "#RL8PC09Y0",
+    "name": "쥬디",
+    "th": 4,
+    "attacks": 0,
+    "three": 0,
+    "stars": 0
+   }
+  ]
+ },
+ {
   "id": "#2JQUQ2CPL|2026-12-22T08:14:22.000Z",
   "clanTag": "#2JQUQ2CPL",
   "startTime": "2026-12-22T08:14:22.000Z",
