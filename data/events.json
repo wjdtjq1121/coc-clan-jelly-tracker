@@ -1127,5 +1127,45 @@
   "name": "선이가해줌!!!",
   "clanTag": "#2JL02Y00L",
   "th": 17
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-23T06:13:51.543Z",
+  "tag": "#PJ2RYRVG",
+  "name": "고블린 일병",
+  "clanTag": "#2GRCVJQ2C",
+  "th": 19
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-23T06:13:51.543Z",
+  "tag": "#8LC0998UJ",
+  "name": "고블린 상병",
+  "clanTag": "#2GRCVJQ2C",
+  "th": 18
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-23T06:13:51.543Z",
+  "tag": "#GU92V29UY",
+  "name": "고블린 병장",
+  "clanTag": "#2GRCVJQ2C",
+  "th": 17
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-23T06:13:51.543Z",
+  "tag": "#R222UR2CJ",
+  "name": "고블린 이병",
+  "clanTag": "#2GRCVJQ2C",
+  "th": 17
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-23T06:13:51.543Z",
+  "tag": "#R0J8GGUJC",
+  "name": "고블린 훈련병",
+  "clanTag": "#2GRCVJQ2C",
+  "th": 17
  }
 ]
