@@ -6,7 +6,7 @@
   "role": "admin",
   "th": 19,
   "exp": 241,
-  "trophies": 440,
+  "trophies": 548,
   "donations": 209,
   "received": 0,
   "warPreference": "in",
@@ -840,7 +840,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 88
+    "level": 89
    },
    {
     "name": "Royal Champion",
@@ -1450,7 +1450,7 @@
   "th": 19,
   "exp": 253,
   "trophies": 833,
-  "donations": 15664,
+  "donations": 15737,
   "received": 8228,
   "warPreference": "in",
   "heroes": [
@@ -2192,7 +2192,7 @@
   "exp": 205,
   "trophies": 472,
   "donations": 2655,
-  "received": 4071,
+  "received": 4160,
   "warPreference": "in",
   "heroes": [
    {
@@ -3517,7 +3517,7 @@
   "th": 15,
   "exp": 114,
   "trophies": 489,
-  "donations": 946,
+  "donations": 962,
   "received": 2509,
   "warPreference": "in",
   "heroes": [
