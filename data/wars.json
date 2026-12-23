@@ -4,7 +4,7 @@
   "last": null
  },
  "#2JQUQ2CPL": {
-  "state": "inWar",
+  "state": "warEnded",
   "type": "regular",
   "teamSize": 35,
   "attacksPerMember": 2,
@@ -335,6 +335,7 @@
     "three": 0
    }
   ],
+  "snapshotAt": "2026-12-23T08:16:10.309Z",
   "last": {
    "state": "warEnded",
    "type": "regular",
