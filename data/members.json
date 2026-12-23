@@ -6,7 +6,7 @@
   "role": "admin",
   "th": 19,
   "exp": 241,
-  "trophies": 548,
+  "trophies": 588,
   "donations": 209,
   "received": 0,
   "warPreference": "in",
@@ -21,7 +21,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 86
+    "level": 87
    },
    {
     "name": "Royal Champion",
@@ -357,7 +357,7 @@
   "role": "admin",
   "th": 19,
   "exp": 243,
-  "trophies": 335,
+  "trophies": 354,
   "donations": 936,
   "received": 964,
   "warPreference": "in",
@@ -435,7 +435,7 @@
   "role": "admin",
   "th": 19,
   "exp": 251,
-  "trophies": 302,
+  "trophies": 311,
   "donations": 8067,
   "received": 3327,
   "warPreference": "in",
@@ -826,7 +826,7 @@
   "th": 19,
   "exp": 160,
   "trophies": 153,
-  "donations": 2197,
+  "donations": 2325,
   "received": 2276,
   "warPreference": "in",
   "heroes": [
@@ -942,9 +942,9 @@
   "role": "admin",
   "th": 19,
   "exp": 243,
-  "trophies": 511,
-  "donations": 3544,
-  "received": 4503,
+  "trophies": 551,
+  "donations": 3546,
+  "received": 4593,
   "warPreference": "out",
   "heroes": [
    {
@@ -1058,7 +1058,7 @@
   "clanTag": "#2JQUQ2CPL",
   "role": "admin",
   "th": 19,
-  "exp": 138,
+  "exp": 139,
   "trophies": 0,
   "donations": 2267,
   "received": 960,
@@ -1332,9 +1332,9 @@
   "role": "admin",
   "th": 19,
   "exp": 251,
-  "trophies": 340,
+  "trophies": 353,
   "donations": 7729,
-  "received": 4051,
+  "received": 4144,
   "warPreference": "in",
   "heroes": [
    {
@@ -1450,7 +1450,7 @@
   "th": 19,
   "exp": 253,
   "trophies": 833,
-  "donations": 15737,
+  "donations": 16134,
   "received": 8228,
   "warPreference": "in",
   "heroes": [
@@ -1567,7 +1567,7 @@
   "th": 19,
   "exp": 232,
   "trophies": 179,
-  "donations": 4678,
+  "donations": 4742,
   "received": 2175,
   "warPreference": "in",
   "heroes": [
@@ -1643,10 +1643,10 @@
   "clanTag": "#2JQUQ2CPL",
   "role": "coLeader",
   "th": 19,
-  "exp": 164,
+  "exp": 165,
   "trophies": 0,
-  "donations": 3744,
-  "received": 4853,
+  "donations": 3810,
+  "received": 5069,
   "warPreference": "in",
   "heroes": [
    {
@@ -1683,9 +1683,9 @@
   "role": "admin",
   "th": 19,
   "exp": 250,
-  "trophies": 555,
+  "trophies": 651,
   "donations": 2781,
-  "received": 3868,
+  "received": 4060,
   "warPreference": "in",
   "heroes": [
    {
@@ -2425,7 +2425,7 @@
   "th": 18,
   "exp": 241,
   "trophies": 208,
-  "donations": 2109,
+  "donations": 2192,
   "received": 3267,
   "warPreference": "in",
   "heroes": [
@@ -3204,9 +3204,9 @@
   "role": "admin",
   "th": 16,
   "exp": 183,
-  "trophies": 280,
+  "trophies": 339,
   "donations": 656,
-  "received": 2972,
+  "received": 3121,
   "warPreference": "in",
   "heroes": [
    {
@@ -3357,7 +3357,7 @@
   "tag": "#298J0QYQY",
   "name": "토고",
   "clanTag": "#2JQUQ2CPL",
-  "role": "member",
+  "role": "admin",
   "th": 16,
   "exp": 174,
   "trophies": 92,
