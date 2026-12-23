@@ -1,4 +1,11 @@
 {
+ "#2JL02Y00L": {
+  "state": "ended",
+  "startTime": "2026-12-18T07:00:00.000Z",
+  "endTime": "2026-12-21T07:00:00.000Z",
+  "members": [],
+  "last": null
+ },
  "#2G0Q00Y8Y": {
   "state": "ended",
   "startTime": "2026-12-18T07:00:00.000Z",
@@ -6,11 +13,162 @@
   "members": [],
   "last": null
  },
- "#2JL02Y00L": {
+ "#2GRCVJQ2C": {
   "state": "ended",
   "startTime": "2026-12-18T07:00:00.000Z",
   "endTime": "2026-12-21T07:00:00.000Z",
-  "members": [],
+  "members": [
+   {
+    "tag": "#Q8922PC0J",
+    "name": "츤데레 아재",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#2PGRLGQUJ",
+    "name": "이승편",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#QUCYCCQ00",
+    "name": "권기백",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GJY2YY9VJ",
+    "name": "찰쓰",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GYLPLCC9",
+    "name": "bins",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#VRQ88VV2",
+    "name": "피순대",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GUGQ2U908",
+    "name": "제피로스",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#8PQ2C020C",
+    "name": "ＴＲＵＳＴ",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#VRJ2G20V",
+    "name": "츠바오",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#G82YJC9UR",
+    "name": "남풍",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GJUQCQ2J8",
+    "name": "공든탑v2",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#LQY0R2P88",
+    "name": "RUNVANCE",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#R990Y2LLQ",
+    "name": "흔남",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#QP80YRR9",
+    "name": "파이리리자몽",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#G8LGR2YCJ",
+    "name": "Hamza3",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#L290QYR2Q",
+    "name": "우라공",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GPV9Q9PVP",
+    "name": "바람",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#R8GQ88UQ9",
+    "name": "혼남",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#2PPU8UV2U",
+    "name": "재민",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#Q9YCRCPQY",
+    "name": "Reyad10",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#QVPPVV090",
+    "name": "koc",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GRPCV0JVL",
+    "name": "공든탑",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#LGLVG9GUR",
+    "name": "GangGang223",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GVP29YP8L",
+    "name": "공든탑v3",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GJQY0CJU9",
+    "name": "승진",
+    "attacks": 6,
+    "limit": 6
+   }
+  ],
   "last": null
  },
  "#2JQUQ2CPL": {
@@ -237,164 +395,6 @@
   ],
   "last": null
  },
- "#2GRCVJQ2C": {
-  "state": "ended",
-  "startTime": "2026-12-18T07:00:00.000Z",
-  "endTime": "2026-12-21T07:00:00.000Z",
-  "members": [
-   {
-    "tag": "#Q8922PC0J",
-    "name": "츤데레 아재",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#2PGRLGQUJ",
-    "name": "이승편",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#QUCYCCQ00",
-    "name": "권기백",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#GJY2YY9VJ",
-    "name": "찰쓰",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#GYLPLCC9",
-    "name": "bins",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#VRQ88VV2",
-    "name": "피순대",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#GUGQ2U908",
-    "name": "제피로스",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#8PQ2C020C",
-    "name": "ＴＲＵＳＴ",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#VRJ2G20V",
-    "name": "츠바오",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#G82YJC9UR",
-    "name": "남풍",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#GJUQCQ2J8",
-    "name": "공든탑v2",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#LQY0R2P88",
-    "name": "RUNVANCE",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#R990Y2LLQ",
-    "name": "흔남",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#QP80YRR9",
-    "name": "파이리리자몽",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#G8LGR2YCJ",
-    "name": "Hamza3",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#L290QYR2Q",
-    "name": "우라공",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#GPV9Q9PVP",
-    "name": "바람",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#R8GQ88UQ9",
-    "name": "혼남",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#2PPU8UV2U",
-    "name": "재민",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#Q9YCRCPQY",
-    "name": "Reyad10",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#QVPPVV090",
-    "name": "koc",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#GRPCV0JVL",
-    "name": "공든탑",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#LGLVG9GUR",
-    "name": "GangGang223",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#GVP29YP8L",
-    "name": "공든탑v3",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#GJQY0CJU9",
-    "name": "승진",
-    "attacks": 6,
-    "limit": 6
-   }
-  ],
-  "last": null
- },
  "#2RVVU0PQR": {
   "state": "ended",
   "startTime": "2026-12-04T07:00:00.000Z",
@@ -406,6 +406,13 @@
   "state": "ended",
   "startTime": "2026-12-11T07:00:00.000Z",
   "endTime": "2026-12-14T07:00:00.000Z",
+  "members": [],
+  "last": null
+ },
+ "#2G9LQG029": {
+  "state": "ended",
+  "startTime": "2026-12-04T07:00:00.000Z",
+  "endTime": "2026-12-07T07:00:00.000Z",
   "members": [],
   "last": null
  },
@@ -481,13 +488,6 @@
     "limit": 6
    }
   ],
-  "last": null
- },
- "#2G9LQG029": {
-  "state": "ended",
-  "startTime": "2026-12-04T07:00:00.000Z",
-  "endTime": "2026-12-07T07:00:00.000Z",
-  "members": [],
   "last": null
  }
 }

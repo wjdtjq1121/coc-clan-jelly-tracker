@@ -185,7 +185,7 @@
    },
    {
     "name": "Minion Prince",
-    "level": 85
+    "level": 86
    },
    {
     "name": "Dragon Duke",
@@ -942,7 +942,7 @@
   "role": "admin",
   "th": 19,
   "exp": 220,
-  "trophies": 307,
+  "trophies": 331,
   "donations": 2152,
   "received": 2575,
   "warPreference": "in",
@@ -3157,45 +3157,6 @@
    }
   ],
   "firstSeen": null
- },
- {
-  "tag": "#GYPV2PLU8",
-  "name": "선이가해줌!!!",
-  "clanTag": "#2JL02Y00L",
-  "role": "coLeader",
-  "th": 17,
-  "exp": 192,
-  "trophies": 0,
-  "donations": 0,
-  "received": 88,
-  "warPreference": "out",
-  "heroes": [
-   {
-    "name": "Barbarian King",
-    "level": 98
-   },
-   {
-    "name": "Archer Queen",
-    "level": 96
-   },
-   {
-    "name": "Grand Warden",
-    "level": 75
-   },
-   {
-    "name": "Royal Champion",
-    "level": 45
-   },
-   {
-    "name": "Minion Prince",
-    "level": 82
-   },
-   {
-    "name": "Dragon Duke",
-    "level": 20
-   }
-  ],
-  "firstSeen": "2026-12-20T19:14:14.507Z"
  },
  {
   "tag": "#2PPU8UV2U",
