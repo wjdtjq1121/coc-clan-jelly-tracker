@@ -84,7 +84,7 @@
   "role": "admin",
   "th": 19,
   "exp": 254,
-  "trophies": 242,
+  "trophies": 266,
   "donations": 2271,
   "received": 3787,
   "warPreference": "in",
@@ -942,7 +942,7 @@
   "role": "admin",
   "th": 19,
   "exp": 243,
-  "trophies": 577,
+  "trophies": 617,
   "donations": 3546,
   "received": 4597,
   "warPreference": "out",
@@ -1020,7 +1020,7 @@
   "role": "admin",
   "th": 19,
   "exp": 229,
-  "trophies": 136,
+  "trophies": 146,
   "donations": 2653,
   "received": 2683,
   "warPreference": "in",
@@ -1098,7 +1098,7 @@
   "role": "coLeader",
   "th": 19,
   "exp": 157,
-  "trophies": 249,
+  "trophies": 273,
   "donations": 2019,
   "received": 8253,
   "warPreference": "in",
@@ -1527,7 +1527,7 @@
   "role": "member",
   "th": 19,
   "exp": 205,
-  "trophies": 40,
+  "trophies": 50,
   "donations": 996,
   "received": 553,
   "warPreference": "in",
@@ -1683,7 +1683,7 @@
   "role": "admin",
   "th": 19,
   "exp": 250,
-  "trophies": 703,
+  "trophies": 729,
   "donations": 2781,
   "received": 4188,
   "warPreference": "in",
@@ -3356,8 +3356,8 @@
  {
   "tag": "#298J0QYQY",
   "name": "토고",
-  "clanTag": "#2JQUQ2CPL",
-  "role": "admin",
+  "clanTag": "#2R8G098CP",
+  "role": "member",
   "th": 16,
   "exp": 174,
   "trophies": 92,
@@ -3390,7 +3390,7 @@
     "level": 9
    }
   ],
-  "firstSeen": "2026-12-23T14:40:20.102Z"
+  "firstSeen": "2026-12-23T23:30:21.974Z"
  },
  {
   "tag": "#2QGLLJ202",
