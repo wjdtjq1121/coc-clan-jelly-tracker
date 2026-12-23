@@ -380,7 +380,7 @@
    },
    {
     "name": "Minion Prince",
-    "level": 96
+    "level": 97
    },
    {
     "name": "Dragon Duke",
@@ -630,7 +630,7 @@
   "role": "admin",
   "th": 19,
   "exp": 208,
-  "trophies": 42,
+  "trophies": 58,
   "donations": 0,
   "received": 0,
   "warPreference": "out",
@@ -981,7 +981,7 @@
   "role": "admin",
   "th": 19,
   "exp": 230,
-  "trophies": 161,
+  "trophies": 186,
   "donations": 4827,
   "received": 2376,
   "warPreference": "in",
@@ -1332,7 +1332,7 @@
   "role": "admin",
   "th": 19,
   "exp": 251,
-  "trophies": 369,
+  "trophies": 386,
   "donations": 7729,
   "received": 4144,
   "warPreference": "in",
@@ -1527,7 +1527,7 @@
   "role": "member",
   "th": 19,
   "exp": 205,
-  "trophies": 14,
+  "trophies": 23,
   "donations": 996,
   "received": 553,
   "warPreference": "in",
@@ -2229,7 +2229,7 @@
   "role": "member",
   "th": 18,
   "exp": 201,
-  "trophies": 72,
+  "trophies": 101,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -2465,7 +2465,7 @@
   "exp": 160,
   "trophies": 0,
   "donations": 6679,
-  "received": 3925,
+  "received": 4044,
   "warPreference": "in",
   "heroes": [
    {
@@ -2620,7 +2620,7 @@
   "th": 18,
   "exp": 161,
   "trophies": 0,
-  "donations": 4395,
+  "donations": 4514,
   "received": 6158,
   "warPreference": "in",
   "heroes": [
@@ -2853,7 +2853,7 @@
   "role": "admin",
   "th": 17,
   "exp": 216,
-  "trophies": 29,
+  "trophies": 48,
   "donations": 209,
   "received": 0,
   "warPreference": "out",
