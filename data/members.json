@@ -84,7 +84,7 @@
   "role": "admin",
   "th": 19,
   "exp": 254,
-  "trophies": 234,
+  "trophies": 242,
   "donations": 2271,
   "received": 3787,
   "warPreference": "in",
@@ -124,8 +124,8 @@
   "th": 19,
   "exp": 251,
   "trophies": 0,
-  "donations": 3669,
-  "received": 7441,
+  "donations": 3731,
+  "received": 7533,
   "warPreference": "in",
   "heroes": [
    {
@@ -240,7 +240,7 @@
   "role": "admin",
   "th": 19,
   "exp": 217,
-  "trophies": 121,
+  "trophies": 145,
   "donations": 889,
   "received": 1533,
   "warPreference": "in",
@@ -357,7 +357,7 @@
   "role": "admin",
   "th": 19,
   "exp": 243,
-  "trophies": 317,
+  "trophies": 335,
   "donations": 936,
   "received": 964,
   "warPreference": "in",
@@ -396,7 +396,7 @@
   "role": "admin",
   "th": 19,
   "exp": 235,
-  "trophies": 467,
+  "trophies": 479,
   "donations": 602,
   "received": 1000,
   "warPreference": "in",
@@ -942,7 +942,7 @@
   "role": "admin",
   "th": 19,
   "exp": 243,
-  "trophies": 485,
+  "trophies": 511,
   "donations": 3544,
   "received": 4503,
   "warPreference": "out",
@@ -981,7 +981,7 @@
   "role": "admin",
   "th": 19,
   "exp": 230,
-  "trophies": 135,
+  "trophies": 161,
   "donations": 4827,
   "received": 2376,
   "warPreference": "in",
@@ -1371,7 +1371,7 @@
   "role": "admin",
   "th": 19,
   "exp": 242,
-  "trophies": 635,
+  "trophies": 649,
   "donations": 2189,
   "received": 0,
   "warPreference": "in",
@@ -1449,9 +1449,9 @@
   "role": "coLeader",
   "th": 19,
   "exp": 253,
-  "trophies": 793,
+  "trophies": 833,
   "donations": 15409,
-  "received": 8134,
+  "received": 8196,
   "warPreference": "in",
   "heroes": [
    {
@@ -1683,7 +1683,7 @@
   "role": "admin",
   "th": 19,
   "exp": 250,
-  "trophies": 539,
+  "trophies": 555,
   "donations": 2781,
   "received": 3868,
   "warPreference": "in",
@@ -2191,7 +2191,7 @@
   "th": 18,
   "exp": 205,
   "trophies": 432,
-  "donations": 2563,
+  "donations": 2655,
   "received": 4071,
   "warPreference": "in",
   "heroes": [
@@ -3453,7 +3453,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 48
+    "level": 49
    },
    {
     "name": "Royal Champion",
@@ -3815,7 +3815,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 9
+    "level": 10
    },
    {
     "name": "Minion Prince",
