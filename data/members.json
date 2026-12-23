@@ -86,7 +86,7 @@
   "exp": 254,
   "trophies": 234,
   "donations": 2169,
-  "received": 3659,
+  "received": 3723,
   "warPreference": "in",
   "heroes": [
    {
@@ -124,7 +124,7 @@
   "th": 19,
   "exp": 251,
   "trophies": 0,
-  "donations": 3502,
+  "donations": 3512,
   "received": 7225,
   "warPreference": "in",
   "heroes": [
@@ -201,8 +201,8 @@
   "role": "admin",
   "th": 19,
   "exp": 227,
-  "trophies": 286,
-  "donations": 582,
+  "trophies": 326,
+  "donations": 583,
   "received": 238,
   "warPreference": "in",
   "heroes": [
@@ -216,7 +216,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 76
+    "level": 77
    },
    {
     "name": "Royal Champion",
@@ -279,9 +279,9 @@
   "role": "admin",
   "th": 19,
   "exp": 233,
-  "trophies": 620,
-  "donations": 7418,
-  "received": 5600,
+  "trophies": 650,
+  "donations": 7482,
+  "received": 5660,
   "warPreference": "in",
   "heroes": [
    {
@@ -553,7 +553,7 @@
   "th": 19,
   "exp": 198,
   "trophies": 0,
-  "donations": 586,
+  "donations": 623,
   "received": 528,
   "warPreference": "in",
   "heroes": [
@@ -1137,9 +1137,9 @@
   "role": "coLeader",
   "th": 19,
   "exp": 156,
-  "trophies": 81,
-  "donations": 1848,
-  "received": 7974,
+  "trophies": 237,
+  "donations": 1893,
+  "received": 8159,
   "warPreference": "in",
   "heroes": [
    {
@@ -1176,9 +1176,9 @@
   "role": "coLeader",
   "th": 19,
   "exp": 136,
-  "trophies": 81,
-  "donations": 1658,
-  "received": 7365,
+  "trophies": 191,
+  "donations": 1730,
+  "received": 7504,
   "warPreference": "in",
   "heroes": [
    {
@@ -1294,8 +1294,8 @@
   "th": 19,
   "exp": 214,
   "trophies": 24,
-  "donations": 1156,
-  "received": 1221,
+  "donations": 1166,
+  "received": 1239,
   "warPreference": "in",
   "heroes": [
    {
@@ -1489,8 +1489,8 @@
   "th": 19,
   "exp": 252,
   "trophies": 508,
-  "donations": 14814,
-  "received": 7348,
+  "donations": 15018,
+  "received": 7385,
   "warPreference": "in",
   "heroes": [
    {
@@ -1879,7 +1879,7 @@
   "th": 18,
   "exp": 224,
   "trophies": 150,
-  "donations": 5205,
+  "donations": 5265,
   "received": 4083,
   "warPreference": "in",
   "heroes": [
