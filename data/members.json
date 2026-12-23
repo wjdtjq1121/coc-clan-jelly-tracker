@@ -124,7 +124,7 @@
   "th": 19,
   "exp": 251,
   "trophies": 0,
-  "donations": 3613,
+  "donations": 3669,
   "received": 7441,
   "warPreference": "in",
   "heroes": [
@@ -279,7 +279,7 @@
   "role": "admin",
   "th": 19,
   "exp": 233,
-  "trophies": 859,
+  "trophies": 885,
   "donations": 8119,
   "received": 5975,
   "warPreference": "in",
@@ -670,8 +670,8 @@
   "th": 19,
   "exp": 232,
   "trophies": 168,
-  "donations": 242,
-  "received": 642,
+  "donations": 252,
+  "received": 702,
   "warPreference": "in",
   "heroes": [
    {
@@ -708,7 +708,7 @@
   "role": "admin",
   "th": 19,
   "exp": 224,
-  "trophies": 70,
+  "trophies": 85,
   "donations": 2017,
   "received": 2899,
   "warPreference": "in",
@@ -852,7 +852,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 26
+    "level": 27
    }
   ],
   "firstSeen": null
@@ -981,7 +981,7 @@
   "role": "admin",
   "th": 19,
   "exp": 230,
-  "trophies": 119,
+  "trophies": 135,
   "donations": 4827,
   "received": 2376,
   "warPreference": "in",
@@ -1176,7 +1176,7 @@
   "role": "admin",
   "th": 19,
   "exp": 225,
-  "trophies": 128,
+  "trophies": 143,
   "donations": 2346,
   "received": 3142,
   "warPreference": "in",
@@ -1255,7 +1255,7 @@
   "th": 19,
   "exp": 214,
   "trophies": 24,
-  "donations": 1210,
+  "donations": 1213,
   "received": 1239,
   "warPreference": "in",
   "heroes": [
@@ -1334,7 +1334,7 @@
   "exp": 251,
   "trophies": 303,
   "donations": 7643,
-  "received": 3866,
+  "received": 3959,
   "warPreference": "in",
   "heroes": [
    {
@@ -1448,9 +1448,9 @@
   "clanTag": "#2JQUQ2CPL",
   "role": "coLeader",
   "th": 19,
-  "exp": 252,
+  "exp": 253,
   "trophies": 793,
-  "donations": 15253,
+  "donations": 15319,
   "received": 8134,
   "warPreference": "in",
   "heroes": [
@@ -1799,10 +1799,10 @@
   "clanTag": "#2JQUQ2CPL",
   "role": "admin",
   "th": 18,
-  "exp": 233,
+  "exp": 234,
   "trophies": 37,
   "donations": 1679,
-  "received": 1301,
+  "received": 1356,
   "warPreference": "in",
   "heroes": [
    {
@@ -2152,7 +2152,7 @@
   "th": 18,
   "exp": 230,
   "trophies": 0,
-  "donations": 408,
+  "donations": 495,
   "received": 439,
   "warPreference": "in",
   "heroes": [
@@ -2192,7 +2192,7 @@
   "exp": 205,
   "trophies": 432,
   "donations": 2563,
-  "received": 4068,
+  "received": 4071,
   "warPreference": "in",
   "heroes": [
    {
@@ -2580,8 +2580,8 @@
   "role": "admin",
   "th": 18,
   "exp": 237,
-  "trophies": 0,
-  "donations": 528,
+  "trophies": 20,
+  "donations": 583,
   "received": 1170,
   "warPreference": "in",
   "heroes": [
@@ -2697,7 +2697,7 @@
   "role": "admin",
   "th": 17,
   "exp": 185,
-  "trophies": 53,
+  "trophies": 68,
   "donations": 290,
   "received": 87,
   "warPreference": "in",
@@ -3204,9 +3204,9 @@
   "role": "admin",
   "th": 16,
   "exp": 183,
-  "trophies": 105,
+  "trophies": 130,
   "donations": 656,
-  "received": 2836,
+  "received": 2902,
   "warPreference": "in",
   "heroes": [
    {
