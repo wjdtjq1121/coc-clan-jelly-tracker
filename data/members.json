@@ -84,8 +84,8 @@
   "role": "admin",
   "th": 19,
   "exp": 254,
-  "trophies": 313,
-  "donations": 2335,
+  "trophies": 327,
+  "donations": 2370,
   "received": 3915,
   "warPreference": "in",
   "heroes": [
@@ -356,8 +356,8 @@
   "clanTag": "#2JQUQ2CPL",
   "role": "admin",
   "th": 19,
-  "exp": 243,
-  "trophies": 368,
+  "exp": 244,
+  "trophies": 511,
   "donations": 936,
   "received": 1152,
   "warPreference": "in",
@@ -384,7 +384,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 28
+    "level": 29
    }
   ],
   "firstSeen": null
@@ -436,7 +436,7 @@
   "th": 19,
   "exp": 252,
   "trophies": 361,
-  "donations": 8868,
+  "donations": 8962,
   "received": 3357,
   "warPreference": "in",
   "heroes": [
@@ -904,7 +904,7 @@
   "th": 19,
   "exp": 220,
   "trophies": 339,
-  "donations": 2152,
+  "donations": 2181,
   "received": 2575,
   "warPreference": "in",
   "heroes": [
@@ -1139,7 +1139,7 @@
   "exp": 137,
   "trophies": 345,
   "donations": 1931,
-  "received": 8290,
+  "received": 8427,
   "warPreference": "in",
   "heroes": [
    {
@@ -1215,7 +1215,7 @@
   "role": "admin",
   "th": 19,
   "exp": 234,
-  "trophies": 155,
+  "trophies": 183,
   "donations": 1740,
   "received": 967,
   "warPreference": "in",
@@ -1332,7 +1332,7 @@
   "role": "admin",
   "th": 19,
   "exp": 251,
-  "trophies": 517,
+  "trophies": 543,
   "donations": 7957,
   "received": 4331,
   "warPreference": "in",
@@ -1645,7 +1645,7 @@
   "th": 19,
   "exp": 165,
   "trophies": 89,
-  "donations": 3993,
+  "donations": 4036,
   "received": 5588,
   "warPreference": "in",
   "heroes": [
@@ -1683,9 +1683,9 @@
   "role": "admin",
   "th": 19,
   "exp": 250,
-  "trophies": 913,
+  "trophies": 953,
   "donations": 2811,
-  "received": 4314,
+  "received": 4378,
   "warPreference": "in",
   "heroes": [
    {
@@ -1776,7 +1776,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 86
+    "level": 87
    },
    {
     "name": "Royal Champion",
@@ -3087,7 +3087,7 @@
   "role": "admin",
   "th": 16,
   "exp": 205,
-  "trophies": 220,
+  "trophies": 230,
   "donations": 5,
   "received": 0,
   "warPreference": "in",
@@ -3360,7 +3360,7 @@
   "role": "member",
   "th": 16,
   "exp": 174,
-  "trophies": 92,
+  "trophies": 109,
   "donations": 55,
   "received": 83,
   "warPreference": "out",
@@ -3399,7 +3399,7 @@
   "role": "admin",
   "th": 15,
   "exp": 195,
-  "trophies": 141,
+  "trophies": 168,
   "donations": 2094,
   "received": 377,
   "warPreference": "out",
