@@ -629,7 +629,7 @@
   "clanTag": "#2GRCVJQ2C",
   "role": "admin",
   "th": 19,
-  "exp": 208,
+  "exp": 209,
   "trophies": 58,
   "donations": 0,
   "received": 0,
@@ -748,7 +748,7 @@
   "th": 19,
   "exp": 222,
   "trophies": 0,
-  "donations": 10587,
+  "donations": 10589,
   "received": 6431,
   "warPreference": "in",
   "heroes": [
@@ -1332,9 +1332,9 @@
   "role": "admin",
   "th": 19,
   "exp": 251,
-  "trophies": 386,
+  "trophies": 517,
   "donations": 7838,
-  "received": 4144,
+  "received": 4237,
   "warPreference": "in",
   "heroes": [
    {
@@ -1450,7 +1450,7 @@
   "th": 19,
   "exp": 253,
   "trophies": 1095,
-  "donations": 16601,
+  "donations": 16692,
   "received": 8228,
   "warPreference": "in",
   "heroes": [
@@ -3048,7 +3048,7 @@
   "role": "coLeader",
   "th": 16,
   "exp": 184,
-  "trophies": 61,
+  "trophies": 82,
   "donations": 0,
   "received": 0,
   "warPreference": "out",
