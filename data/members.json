@@ -86,7 +86,7 @@
   "exp": 254,
   "trophies": 327,
   "donations": 2370,
-  "received": 3915,
+  "received": 4039,
   "warPreference": "in",
   "heroes": [
    {
@@ -357,7 +357,7 @@
   "role": "admin",
   "th": 19,
   "exp": 244,
-  "trophies": 511,
+  "trophies": 535,
   "donations": 936,
   "received": 1152,
   "warPreference": "in",
@@ -475,7 +475,7 @@
   "th": 19,
   "exp": 231,
   "trophies": 0,
-  "donations": 4968,
+  "donations": 5032,
   "received": 3069,
   "warPreference": "in",
   "heroes": [
@@ -552,7 +552,7 @@
   "role": "admin",
   "th": 19,
   "exp": 198,
-  "trophies": 48,
+  "trophies": 77,
   "donations": 623,
   "received": 528,
   "warPreference": "out",
@@ -903,7 +903,7 @@
   "role": "admin",
   "th": 19,
   "exp": 220,
-  "trophies": 339,
+  "trophies": 419,
   "donations": 2181,
   "received": 2575,
   "warPreference": "in",
@@ -1022,7 +1022,7 @@
   "exp": 229,
   "trophies": 186,
   "donations": 2653,
-  "received": 2747,
+  "received": 2811,
   "warPreference": "in",
   "heroes": [
    {
@@ -1061,7 +1061,7 @@
   "exp": 139,
   "trophies": 0,
   "donations": 2584,
-  "received": 960,
+  "received": 1084,
   "warPreference": "in",
   "heroes": [
    {
@@ -1293,7 +1293,7 @@
   "role": "admin",
   "th": 19,
   "exp": 222,
-  "trophies": 503,
+  "trophies": 543,
   "donations": 1468,
   "received": 1283,
   "warPreference": "in",
@@ -2346,8 +2346,8 @@
   "role": "admin",
   "th": 18,
   "exp": 205,
-  "trophies": 569,
-  "donations": 1000,
+  "trophies": 591,
+  "donations": 1124,
   "received": 178,
   "warPreference": "out",
   "heroes": [
@@ -2424,7 +2424,7 @@
   "role": "admin",
   "th": 18,
   "exp": 241,
-  "trophies": 540,
+  "trophies": 548,
   "donations": 2196,
   "received": 3350,
   "warPreference": "in",
@@ -2657,9 +2657,9 @@
   "clanTag": "#2JQUQ2CPL",
   "role": "admin",
   "th": 17,
-  "exp": 211,
+  "exp": 212,
   "trophies": 0,
-  "donations": 49,
+  "donations": 173,
   "received": 170,
   "warPreference": "out",
   "heroes": [
@@ -3904,11 +3904,11 @@
   "heroes": [
    {
     "name": "Barbarian King",
-    "level": 24
+    "level": 25
    },
    {
     "name": "Archer Queen",
-    "level": 17
+    "level": 18
    },
    {
     "name": "Minion Prince",

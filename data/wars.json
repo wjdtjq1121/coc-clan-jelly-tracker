@@ -3,6 +3,26 @@
   "state": "private",
   "last": null
  },
+ "#2G0Q00Y8Y": {
+  "state": "notInWar",
+  "last": {
+   "state": "warEnded",
+   "missing": true,
+   "type": "regular",
+   "teamSize": 5,
+   "attacksPerMember": 2,
+   "endTime": "2026-10-31T10:06:11.000Z",
+   "stars": 15,
+   "destruction": 100,
+   "attacksUsed": 8,
+   "opponent": {
+    "tag": "#J0UV0CQU",
+    "name": "GOD OF WARS",
+    "stars": 12,
+    "destruction": 88.4
+   }
+  }
+ },
  "#2JQUQ2CPL": {
   "state": "inWar",
   "type": "regular",
@@ -10,13 +30,13 @@
   "attacksPerMember": 2,
   "startTime": "2026-12-24T08:17:05.000Z",
   "endTime": "2026-12-25T08:17:05.000Z",
-  "stars": 53,
-  "destruction": 62.8,
+  "stars": 56,
+  "destruction": 66.1,
   "opponent": {
    "tag": "#2YU2CU0UP",
    "name": "Ecdad-ı Osmanlı",
-   "stars": 34,
-   "destruction": 39.633335
+   "stars": 47,
+   "destruction": 54.2
   },
   "members": [
    {
@@ -78,8 +98,8 @@
     "name": "니니니",
     "th": 19,
     "pos": 7,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 1,
+    "stars": 2,
     "three": 0
    },
    {
@@ -204,9 +224,9 @@
     "name": "온타임피트니스",
     "th": 18,
     "pos": 21,
-    "attacks": 1,
-    "stars": 3,
-    "three": 1
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#99Q289QJ8",
@@ -624,26 +644,6 @@
    ]
   }
  },
- "#2G0Q00Y8Y": {
-  "state": "notInWar",
-  "last": {
-   "state": "warEnded",
-   "missing": true,
-   "type": "regular",
-   "teamSize": 5,
-   "attacksPerMember": 2,
-   "endTime": "2026-10-31T10:06:11.000Z",
-   "stars": 15,
-   "destruction": 100,
-   "attacksUsed": 8,
-   "opponent": {
-    "tag": "#J0UV0CQU",
-    "name": "GOD OF WARS",
-    "stars": 12,
-    "destruction": 88.4
-   }
-  }
- },
  "#2GRCVJQ2C": {
   "state": "inWar",
   "type": "regular",
@@ -651,13 +651,13 @@
   "attacksPerMember": 2,
   "startTime": "2026-12-24T11:00:02.000Z",
   "endTime": "2026-12-25T11:00:02.000Z",
-  "stars": 31,
-  "destruction": 42.64,
+  "stars": 36,
+  "destruction": 49.08,
   "opponent": {
    "tag": "#2QRCJQ029",
    "name": "NUSANTARA",
-   "stars": 11,
-   "destruction": 19
+   "stars": 29,
+   "destruction": 39.8
   },
   "members": [
    {
@@ -737,9 +737,9 @@
     "name": "우라공",
     "th": 19,
     "pos": 9,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 5,
+    "three": 1
    },
    {
     "tag": "#GJY2YY9VJ",
@@ -1520,6 +1520,26 @@
    ]
   }
  },
+ "#2G9LQG029": {
+  "state": "notInWar",
+  "last": {
+   "state": "warEnded",
+   "missing": true,
+   "type": "regular",
+   "teamSize": 10,
+   "attacksPerMember": 2,
+   "endTime": "2024-12-09T11:24:56.000Z",
+   "stars": 30,
+   "destruction": 100,
+   "attacksUsed": 16,
+   "opponent": {
+    "tag": "#2LRJPCP2J",
+    "name": "淵澄×川流",
+    "stars": 30,
+    "destruction": 100
+   }
+  }
+ },
  "#2R8G098CP": {
   "state": "warEnded",
   "type": "regular",
@@ -1824,26 +1844,6 @@
      "three": 0
     }
    ]
-  }
- },
- "#2G9LQG029": {
-  "state": "notInWar",
-  "last": {
-   "state": "warEnded",
-   "missing": true,
-   "type": "regular",
-   "teamSize": 10,
-   "attacksPerMember": 2,
-   "endTime": "2024-12-09T11:24:56.000Z",
-   "stars": 30,
-   "destruction": 100,
-   "attacksUsed": 16,
-   "opponent": {
-    "tag": "#2LRJPCP2J",
-    "name": "淵澄×川流",
-    "stars": 30,
-    "destruction": 100
-   }
   }
  }
 }
