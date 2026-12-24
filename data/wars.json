@@ -534,6 +534,26 @@
    ]
   }
  },
+ "#2G0Q00Y8Y": {
+  "state": "notInWar",
+  "last": {
+   "state": "warEnded",
+   "missing": true,
+   "type": "regular",
+   "teamSize": 5,
+   "attacksPerMember": 2,
+   "endTime": "2026-10-31T10:06:11.000Z",
+   "stars": 15,
+   "destruction": 100,
+   "attacksUsed": 8,
+   "opponent": {
+    "tag": "#J0UV0CQU",
+    "name": "GOD OF WARS",
+    "stars": 12,
+    "destruction": 88.4
+   }
+  }
+ },
  "#2JQUQ2CPL": {
   "state": "inWar",
   "type": "regular",
@@ -546,8 +566,8 @@
   "opponent": {
    "tag": "#2YU2CU0UP",
    "name": "Ecdad-ı Osmanlı",
-   "stars": 66,
-   "destruction": 79.066666
+   "stars": 69,
+   "destruction": 82.4
   },
   "members": [
    {
@@ -1153,26 +1173,6 @@
      "three": 0
     }
    ]
-  }
- },
- "#2G0Q00Y8Y": {
-  "state": "notInWar",
-  "last": {
-   "state": "warEnded",
-   "missing": true,
-   "type": "regular",
-   "teamSize": 5,
-   "attacksPerMember": 2,
-   "endTime": "2026-10-31T10:06:11.000Z",
-   "stars": 15,
-   "destruction": 100,
-   "attacksUsed": 8,
-   "opponent": {
-    "tag": "#J0UV0CQU",
-    "name": "GOD OF WARS",
-    "stars": 12,
-    "destruction": 88.4
-   }
   }
  },
  "#2RVVU0PQR": {
