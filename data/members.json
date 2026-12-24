@@ -318,7 +318,7 @@
   "role": "admin",
   "th": 19,
   "exp": 174,
-  "trophies": 37,
+  "trophies": 63,
   "donations": 2366,
   "received": 1754,
   "warPreference": "in",
@@ -359,7 +359,7 @@
   "exp": 243,
   "trophies": 354,
   "donations": 936,
-  "received": 1058,
+  "received": 1152,
   "warPreference": "in",
   "heroes": [
    {
@@ -475,7 +475,7 @@
   "th": 19,
   "exp": 231,
   "trophies": 0,
-  "donations": 4684,
+  "donations": 4872,
   "received": 3069,
   "warPreference": "in",
   "heroes": [
@@ -903,7 +903,7 @@
   "role": "admin",
   "th": 19,
   "exp": 220,
-  "trophies": 331,
+  "trophies": 339,
   "donations": 2152,
   "received": 2575,
   "warPreference": "in",
@@ -1060,7 +1060,7 @@
   "th": 19,
   "exp": 139,
   "trophies": 0,
-  "donations": 2401,
+  "donations": 2492,
   "received": 960,
   "warPreference": "in",
   "heroes": [
@@ -1333,8 +1333,8 @@
   "th": 19,
   "exp": 251,
   "trophies": 517,
-  "donations": 7838,
-  "received": 4237,
+  "donations": 7957,
+  "received": 4331,
   "warPreference": "in",
   "heroes": [
    {
@@ -1646,7 +1646,7 @@
   "exp": 165,
   "trophies": 49,
   "donations": 3993,
-  "received": 5159,
+  "received": 5310,
   "warPreference": "in",
   "heroes": [
    {
@@ -1802,7 +1802,7 @@
   "exp": 234,
   "trophies": 165,
   "donations": 1797,
-  "received": 1594,
+  "received": 1713,
   "warPreference": "in",
   "heroes": [
    {
@@ -2002,7 +2002,7 @@
   "heroes": [
    {
     "name": "Barbarian King",
-    "level": 106
+    "level": 107
    },
    {
     "name": "Archer Queen",
@@ -3087,7 +3087,7 @@
   "role": "admin",
   "th": 16,
   "exp": 205,
-  "trophies": 180,
+  "trophies": 220,
   "donations": 5,
   "received": 0,
   "warPreference": "in",
@@ -3126,7 +3126,7 @@
   "role": "admin",
   "th": 16,
   "exp": 148,
-  "trophies": 175,
+  "trophies": 184,
   "donations": 64,
   "received": 0,
   "warPreference": "in",
@@ -3517,7 +3517,7 @@
   "th": 15,
   "exp": 114,
   "trophies": 489,
-  "donations": 994,
+  "donations": 1054,
   "received": 2509,
   "warPreference": "in",
   "heroes": [
