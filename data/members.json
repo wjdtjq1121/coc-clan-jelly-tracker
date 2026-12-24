@@ -280,7 +280,7 @@
   "th": 19,
   "exp": 233,
   "trophies": 934,
-  "donations": 8174,
+  "donations": 8614,
   "received": 6163,
   "warPreference": "in",
   "heroes": [
@@ -396,7 +396,7 @@
   "role": "admin",
   "th": 19,
   "exp": 235,
-  "trophies": 492,
+  "trophies": 519,
   "donations": 602,
   "received": 1094,
   "warPreference": "in",
@@ -552,7 +552,7 @@
   "role": "admin",
   "th": 19,
   "exp": 198,
-  "trophies": 0,
+  "trophies": 20,
   "donations": 623,
   "received": 528,
   "warPreference": "out",
@@ -981,9 +981,9 @@
   "role": "admin",
   "th": 19,
   "exp": 230,
-  "trophies": 211,
+  "trophies": 349,
   "donations": 4827,
-  "received": 2376,
+  "received": 2468,
   "warPreference": "in",
   "heroes": [
    {
@@ -1148,7 +1148,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 76
+    "level": 77
    },
    {
     "name": "Grand Warden",
@@ -1723,7 +1723,7 @@
   "th": 19,
   "exp": 270,
   "trophies": 0,
-  "donations": 40,
+  "donations": 121,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1839,9 +1839,9 @@
   "role": "admin",
   "th": 18,
   "exp": 224,
-  "trophies": 315,
+  "trophies": 413,
   "donations": 6010,
-  "received": 4539,
+  "received": 4944,
   "warPreference": "in",
   "heroes": [
    {
@@ -1995,8 +1995,8 @@
   "role": "admin",
   "th": 18,
   "exp": 176,
-  "trophies": 0,
-  "donations": 1669,
+  "trophies": 29,
+  "donations": 1726,
   "received": 5993,
   "warPreference": "in",
   "heroes": [
@@ -3048,7 +3048,7 @@
   "role": "coLeader",
   "th": 16,
   "exp": 184,
-  "trophies": 48,
+  "trophies": 61,
   "donations": 0,
   "received": 0,
   "warPreference": "out",
@@ -3323,7 +3323,7 @@
   "exp": 135,
   "trophies": 0,
   "donations": 48,
-  "received": 2,
+  "received": 53,
   "warPreference": "out",
   "heroes": [
    {
@@ -3361,7 +3361,7 @@
   "th": 16,
   "exp": 174,
   "trophies": 92,
-  "donations": 2,
+  "donations": 55,
   "received": 0,
   "warPreference": "out",
   "heroes": [
@@ -3401,7 +3401,7 @@
   "exp": 195,
   "trophies": 141,
   "donations": 2094,
-  "received": 294,
+  "received": 377,
   "warPreference": "out",
   "heroes": [
    {
