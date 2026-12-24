@@ -47,7 +47,7 @@
   "exp": 237,
   "trophies": 0,
   "donations": 463,
-  "received": 204,
+  "received": 264,
   "warPreference": "in",
   "heroes": [
    {
@@ -163,7 +163,7 @@
   "th": 19,
   "exp": 219,
   "trophies": 763,
-  "donations": 65,
+  "donations": 208,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -177,7 +177,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 85
+    "level": 86
    },
    {
     "name": "Royal Champion",
@@ -396,7 +396,7 @@
   "role": "admin",
   "th": 19,
   "exp": 235,
-  "trophies": 519,
+  "trophies": 533,
   "donations": 602,
   "received": 1188,
   "warPreference": "in",
@@ -748,7 +748,7 @@
   "th": 19,
   "exp": 222,
   "trophies": 0,
-  "donations": 10644,
+  "donations": 10699,
   "received": 6617,
   "warPreference": "in",
   "heroes": [
@@ -905,7 +905,7 @@
   "exp": 220,
   "trophies": 499,
   "donations": 2181,
-  "received": 2638,
+  "received": 2766,
   "warPreference": "in",
   "heroes": [
    {
@@ -942,9 +942,9 @@
   "role": "admin",
   "th": 19,
   "exp": 243,
-  "trophies": 875,
+  "trophies": 915,
   "donations": 3742,
-  "received": 5337,
+  "received": 5427,
   "warPreference": "out",
   "heroes": [
    {
@@ -1137,9 +1137,9 @@
   "role": "coLeader",
   "th": 19,
   "exp": 137,
-  "trophies": 345,
+  "trophies": 449,
   "donations": 1931,
-  "received": 8427,
+  "received": 8511,
   "warPreference": "in",
   "heroes": [
    {
@@ -1217,7 +1217,7 @@
   "exp": 234,
   "trophies": 303,
   "donations": 1860,
-  "received": 1138,
+  "received": 1197,
   "warPreference": "in",
   "heroes": [
    {
@@ -1333,7 +1333,7 @@
   "th": 19,
   "exp": 251,
   "trophies": 543,
-  "donations": 8051,
+  "donations": 8110,
   "received": 4482,
   "warPreference": "in",
   "heroes": [
@@ -1371,7 +1371,7 @@
   "role": "admin",
   "th": 19,
   "exp": 242,
-  "trophies": 706,
+  "trophies": 723,
   "donations": 2355,
   "received": 0,
   "warPreference": "in",
@@ -1437,7 +1437,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 27
+    "level": 28
    }
   ],
   "firstSeen": "2026-12-12T02:22:42.976Z"
@@ -1565,9 +1565,9 @@
   "clanTag": "#2GRCVJQ2C",
   "role": "coLeader",
   "th": 19,
-  "exp": 232,
+  "exp": 233,
   "trophies": 223,
-  "donations": 5238,
+  "donations": 5366,
   "received": 2421,
   "warPreference": "in",
   "heroes": [
@@ -1645,7 +1645,7 @@
   "th": 19,
   "exp": 165,
   "trophies": 129,
-  "donations": 4064,
+  "donations": 4183,
   "received": 5680,
   "warPreference": "in",
   "heroes": [
@@ -3401,7 +3401,7 @@
   "exp": 195,
   "trophies": 195,
   "donations": 2094,
-  "received": 377,
+  "received": 460,
   "warPreference": "out",
   "heroes": [
    {
