@@ -1020,7 +1020,7 @@
   "role": "admin",
   "th": 19,
   "exp": 229,
-  "trophies": 186,
+  "trophies": 201,
   "donations": 2653,
   "received": 2811,
   "warPreference": "in",
@@ -1293,7 +1293,7 @@
   "role": "admin",
   "th": 19,
   "exp": 222,
-  "trophies": 629,
+  "trophies": 638,
   "donations": 1471,
   "received": 1283,
   "warPreference": "in",
@@ -1371,7 +1371,7 @@
   "role": "admin",
   "th": 19,
   "exp": 242,
-  "trophies": 723,
+  "trophies": 748,
   "donations": 2396,
   "received": 0,
   "warPreference": "in",
@@ -1527,7 +1527,7 @@
   "role": "member",
   "th": 19,
   "exp": 205,
-  "trophies": 76,
+  "trophies": 90,
   "donations": 1482,
   "received": 1255,
   "warPreference": "in",
@@ -2353,7 +2353,7 @@
   "heroes": [
    {
     "name": "Barbarian King",
-    "level": 70
+    "level": 71
    },
    {
     "name": "Archer Queen",
@@ -3515,7 +3515,7 @@
   "clanTag": "#2JQUQ2CPL",
   "role": "coLeader",
   "th": 15,
-  "exp": 114,
+  "exp": 115,
   "trophies": 489,
   "donations": 1120,
   "received": 2509,
@@ -3527,7 +3527,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 68
+    "level": 69
    },
    {
     "name": "Grand Warden",
