@@ -1,4 +1,8 @@
 {
+ "#2JL02Y00L": {
+  "state": "private",
+  "last": null
+ },
  "#2G0Q00Y8Y": {
   "state": "notInWar",
   "last": {
@@ -31,8 +35,8 @@
   "opponent": {
    "tag": "#2QRCJQ029",
    "name": "NUSANTARA",
-   "stars": 69,
-   "destruction": 92
+   "stars": 75,
+   "destruction": 100
   },
   "members": [
    {
@@ -805,8 +809,8 @@
     "name": "대두송해",
     "th": 16,
     "pos": 27,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 1,
+    "stars": 2,
     "three": 0
    },
    {
@@ -1173,30 +1177,6 @@
  },
  "#2RVVU0PQR": {
   "state": "notInWar",
-  "last": null
- },
- "#2G9LQG029": {
-  "state": "notInWar",
-  "last": {
-   "state": "warEnded",
-   "missing": true,
-   "type": "regular",
-   "teamSize": 10,
-   "attacksPerMember": 2,
-   "endTime": "2024-12-09T11:24:56.000Z",
-   "stars": 30,
-   "destruction": 100,
-   "attacksUsed": 16,
-   "opponent": {
-    "tag": "#2LRJPCP2J",
-    "name": "淵澄×川流",
-    "stars": 30,
-    "destruction": 100
-   }
-  }
- },
- "#2JL02Y00L": {
-  "state": "private",
   "last": null
  },
  "#9JP888QL": {
@@ -1844,6 +1824,26 @@
      "three": 0
     }
    ]
+  }
+ },
+ "#2G9LQG029": {
+  "state": "notInWar",
+  "last": {
+   "state": "warEnded",
+   "missing": true,
+   "type": "regular",
+   "teamSize": 10,
+   "attacksPerMember": 2,
+   "endTime": "2024-12-09T11:24:56.000Z",
+   "stars": 30,
+   "destruction": 100,
+   "attacksUsed": 16,
+   "opponent": {
+    "tag": "#2LRJPCP2J",
+    "name": "淵澄×川流",
+    "stars": 30,
+    "destruction": 100
+   }
   }
  }
 }
