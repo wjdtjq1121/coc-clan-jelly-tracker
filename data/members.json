@@ -124,8 +124,8 @@
   "th": 19,
   "exp": 251,
   "trophies": 0,
-  "donations": 3929,
-  "received": 8279,
+  "donations": 3931,
+  "received": 8371,
   "warPreference": "in",
   "heroes": [
    {
@@ -396,7 +396,7 @@
   "role": "admin",
   "th": 19,
   "exp": 235,
-  "trophies": 562,
+  "trophies": 590,
   "donations": 602,
   "received": 1188,
   "warPreference": "in",
@@ -787,7 +787,7 @@
   "th": 19,
   "exp": 208,
   "trophies": 0,
-  "donations": 1216,
+  "donations": 1328,
   "received": 1214,
   "warPreference": "out",
   "heroes": [
@@ -840,7 +840,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 89
+    "level": 90
    },
    {
     "name": "Royal Champion",
@@ -863,10 +863,10 @@
   "clanTag": "#2GRCVJQ2C",
   "role": "coLeader",
   "th": 19,
-  "exp": 152,
+  "exp": 153,
   "trophies": 354,
   "donations": 1662,
-  "received": 1935,
+  "received": 1970,
   "warPreference": "in",
   "heroes": [
    {
@@ -1334,7 +1334,7 @@
   "exp": 251,
   "trophies": 730,
   "donations": 8470,
-  "received": 4857,
+  "received": 4882,
   "warPreference": "in",
   "heroes": [
    {
@@ -1488,7 +1488,7 @@
   "role": "admin",
   "th": 19,
   "exp": 277,
-  "trophies": 120,
+  "trophies": 150,
   "donations": 264,
   "received": 0,
   "warPreference": "in",
@@ -1645,7 +1645,7 @@
   "th": 19,
   "exp": 165,
   "trophies": 229,
-  "donations": 4521,
+  "donations": 4613,
   "received": 5774,
   "warPreference": "in",
   "heroes": [
@@ -2190,9 +2190,9 @@
   "role": "admin",
   "th": 18,
   "exp": 205,
-  "trophies": 596,
+  "trophies": 610,
   "donations": 2748,
-  "received": 4427,
+  "received": 4516,
   "warPreference": "in",
   "heroes": [
    {
@@ -2893,7 +2893,7 @@
   "th": 17,
   "exp": 214,
   "trophies": 493,
-  "donations": 931,
+  "donations": 966,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -3048,7 +3048,7 @@
   "role": "coLeader",
   "th": 16,
   "exp": 184,
-  "trophies": 99,
+  "trophies": 128,
   "donations": 0,
   "received": 0,
   "warPreference": "out",
