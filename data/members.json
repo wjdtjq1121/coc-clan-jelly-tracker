@@ -86,7 +86,7 @@
   "exp": 254,
   "trophies": 339,
   "donations": 2612,
-  "received": 4351,
+  "received": 4411,
   "warPreference": "in",
   "heroes": [
    {
@@ -124,8 +124,8 @@
   "th": 19,
   "exp": 251,
   "trophies": 0,
-  "donations": 3872,
-  "received": 8095,
+  "donations": 3929,
+  "received": 8187,
   "warPreference": "in",
   "heroes": [
    {
@@ -240,7 +240,7 @@
   "role": "admin",
   "th": 19,
   "exp": 217,
-  "trophies": 200,
+  "trophies": 217,
   "donations": 983,
   "received": 1627,
   "warPreference": "in",
@@ -513,14 +513,14 @@
   "role": "admin",
   "th": 19,
   "exp": 224,
-  "trophies": 318,
-  "donations": 550,
+  "trophies": 551,
+  "donations": 620,
   "received": 0,
   "warPreference": "in",
   "heroes": [
    {
     "name": "Barbarian King",
-    "level": 92
+    "level": 93
    },
    {
     "name": "Archer Queen",
@@ -748,8 +748,8 @@
   "th": 19,
   "exp": 222,
   "trophies": 0,
-  "donations": 10857,
-  "received": 6617,
+  "donations": 11011,
+  "received": 6711,
   "warPreference": "in",
   "heroes": [
    {
@@ -827,7 +827,7 @@
   "exp": 161,
   "trophies": 506,
   "donations": 2754,
-  "received": 2276,
+  "received": 2368,
   "warPreference": "in",
   "heroes": [
    {
@@ -864,7 +864,7 @@
   "role": "coLeader",
   "th": 19,
   "exp": 152,
-  "trophies": 216,
+  "trophies": 282,
   "donations": 1662,
   "received": 1826,
   "warPreference": "in",
@@ -943,7 +943,7 @@
   "th": 19,
   "exp": 243,
   "trophies": 1031,
-  "donations": 3834,
+  "donations": 3898,
   "received": 5525,
   "warPreference": "out",
   "heroes": [
@@ -1060,7 +1060,7 @@
   "th": 19,
   "exp": 139,
   "trophies": 0,
-  "donations": 2703,
+  "donations": 2797,
   "received": 1176,
   "warPreference": "in",
   "heroes": [
@@ -1100,7 +1100,7 @@
   "exp": 157,
   "trophies": 571,
   "donations": 2137,
-  "received": 9894,
+  "received": 9988,
   "warPreference": "in",
   "heroes": [
    {
@@ -1139,7 +1139,7 @@
   "exp": 137,
   "trophies": 512,
   "donations": 1931,
-  "received": 9550,
+  "received": 9674,
   "warPreference": "in",
   "heroes": [
    {
@@ -1294,7 +1294,7 @@
   "th": 19,
   "exp": 222,
   "trophies": 760,
-  "donations": 1471,
+  "donations": 1563,
   "received": 1475,
   "warPreference": "in",
   "heroes": [
@@ -1333,7 +1333,7 @@
   "th": 19,
   "exp": 251,
   "trophies": 730,
-  "donations": 8319,
+  "donations": 8413,
   "received": 4857,
   "warPreference": "in",
   "heroes": [
@@ -1606,7 +1606,7 @@
   "th": 19,
   "exp": 238,
   "trophies": 0,
-  "donations": 1450,
+  "donations": 1510,
   "received": 1430,
   "warPreference": "in",
   "heroes": [
@@ -1644,9 +1644,9 @@
   "role": "coLeader",
   "th": 19,
   "exp": 165,
-  "trophies": 174,
-  "donations": 4438,
-  "received": 5680,
+  "trophies": 214,
+  "donations": 4521,
+  "received": 5774,
   "warPreference": "in",
   "heroes": [
    {
@@ -2229,7 +2229,7 @@
   "role": "member",
   "th": 18,
   "exp": 201,
-  "trophies": 283,
+  "trophies": 302,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -2309,7 +2309,7 @@
   "exp": 200,
   "trophies": 682,
   "donations": 1997,
-  "received": 1063,
+  "received": 1181,
   "warPreference": "in",
   "heroes": [
    {
@@ -2465,7 +2465,7 @@
   "exp": 160,
   "trophies": 0,
   "donations": 6858,
-  "received": 4282,
+  "received": 4401,
   "warPreference": "in",
   "heroes": [
    {
@@ -2620,7 +2620,7 @@
   "th": 18,
   "exp": 161,
   "trophies": 0,
-  "donations": 4754,
+  "donations": 4873,
   "received": 6277,
   "warPreference": "in",
   "heroes": [
@@ -2821,7 +2821,7 @@
   "heroes": [
    {
     "name": "Barbarian King",
-    "level": 77
+    "level": 78
    },
    {
     "name": "Archer Queen",
