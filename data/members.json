@@ -279,8 +279,8 @@
   "role": "admin",
   "th": 19,
   "exp": 233,
-  "trophies": 999,
-  "donations": 9173,
+  "trophies": 1025,
+  "donations": 9894,
   "received": 6538,
   "warPreference": "in",
   "heroes": [
@@ -904,8 +904,8 @@
   "th": 19,
   "exp": 220,
   "trophies": 607,
-  "donations": 2359,
-  "received": 2833,
+  "donations": 2361,
+  "received": 2893,
   "warPreference": "in",
   "heroes": [
    {
@@ -1840,7 +1840,7 @@
   "th": 18,
   "exp": 224,
   "trophies": 486,
-  "donations": 6474,
+  "donations": 6637,
   "received": 5345,
   "warPreference": "in",
   "heroes": [
@@ -1850,7 +1850,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 109
+    "level": 110
    },
    {
     "name": "Grand Warden",
@@ -1995,9 +1995,9 @@
   "role": "admin",
   "th": 18,
   "exp": 176,
-  "trophies": 156,
+  "trophies": 434,
   "donations": 1961,
-  "received": 6436,
+  "received": 7144,
   "warPreference": "in",
   "heroes": [
    {
@@ -2036,7 +2036,7 @@
   "exp": 223,
   "trophies": 0,
   "donations": 935,
-  "received": 1269,
+  "received": 1387,
   "warPreference": "out",
   "heroes": [
    {
@@ -2580,7 +2580,7 @@
   "role": "admin",
   "th": 18,
   "exp": 237,
-  "trophies": 80,
+  "trophies": 120,
   "donations": 583,
   "received": 1170,
   "warPreference": "in",
