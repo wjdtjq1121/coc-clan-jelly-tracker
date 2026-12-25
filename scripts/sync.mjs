@@ -350,7 +350,8 @@ const perClanCount = {};
 await writeJson('war_history.json', warHistory.filter((r) => (perClanCount[r.clanTag] = (perClanCount[r.clanTag] || 0) + 1) <= WAR_HISTORY_PER_CLAN));
 await writeJson('cwl/index.json', cwlIndex);
 await writeJson('meta.json', {
-  updatedAt: nowIso,
+  // 동기화를 마친 시각. 화면의 '최근 동기화 날짜·시간' 이 이 값이에요
+  updatedAt: new Date().toISOString(),
   clansOk: okClanTags.size,
   clansTotal: config.clans.length,
   members: members.length,

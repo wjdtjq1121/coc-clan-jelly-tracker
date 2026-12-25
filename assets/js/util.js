@@ -27,6 +27,31 @@ export function dateFull(iso) {
   return `${d.getMonth() + 1}월 ${d.getDate()}일(${'일월화수목금토'[d.getDay()]}) ${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
 }
 
+// 동기화 시각처럼 기준 시간대가 정해진 값은 기기 설정과 상관없이 한국 시간(KST, UTC+9)으로 보여 줘요
+const kstParts = (iso) => {
+  const t = new Date(new Date(iso).getTime() + 9 * 3600e3);
+  if (Number.isNaN(t.getTime())) return null;
+  return {
+    m: t.getUTCMonth() + 1,
+    d: t.getUTCDate(),
+    w: '일월화수목금토'[t.getUTCDay()],
+    hh: String(t.getUTCHours()).padStart(2, '0'),
+    mm: String(t.getUTCMinutes()).padStart(2, '0'),
+  };
+};
+
+// "12월 25일(금) 17:01"
+export function dateFullKST(iso) {
+  const p = iso ? kstParts(iso) : null;
+  return p ? `${p.m}월 ${p.d}일(${p.w}) ${p.hh}:${p.mm}` : '-';
+}
+
+// "12/25 17:01" (좁은 화면용)
+export function dateTimeKST(iso) {
+  const p = iso ? kstParts(iso) : null;
+  return p ? `${p.m}/${p.d} ${p.hh}:${p.mm}` : '-';
+}
+
 export function remaining(iso) {
   if (!iso) return '';
   const s = (new Date(iso).getTime() - Date.now()) / 1000;

@@ -1,5 +1,5 @@
 import { store, loadAll } from './data.js';
-import { esc, timeAgo, dateTime } from './util.js';
+import { esc, timeAgo, dateFullKST, dateTimeKST } from './util.js';
 import dashboard from './pages/dashboard.js';
 import members from './pages/members.js';
 import war from './pages/war.js';
@@ -81,30 +81,46 @@ nav.addEventListener('click', (e) => {
 });
 
 // ---------- 수동 동기화 (관리자) ----------
-const syncState = { busy: false, note: '' };
+const syncState = { busy: false, note: '', ok: false };
 syncEl.addEventListener('click', async (e) => {
   if (!e.target.closest('#sync-now') || syncState.busy) return;
   syncState.busy = true;
   syncState.note = '';
+  syncState.ok = false;
   renderSync();
   const before = store.meta?.updatedAt;
   try {
     const r = await triggerSync();
-    syncState.note = r.running ? '이미 동기화가 돌고 있어요' : '';
+    if (r.running) {
+      syncState.note = '이미 동기화가 돌고 있어요';
+      renderSync();
+    }
     // 새 데이터가 배포될 때까지 15초마다 확인 (최대 8분)
     const until = Date.now() + 8 * 60 * 1000;
+    let done = false;
     while (Date.now() < until) {
       await new Promise((res) => setTimeout(res, 15000));
       const res = await fetch(`./data/meta.json?v=${Date.now()}`, { cache: 'no-store' }).catch(() => null);
       const meta = res?.ok ? await res.json() : null;
       if (meta?.updatedAt && meta.updatedAt !== before) {
         await loadAll();
-        syncState.note = '';
+        // updatedAt 은 sync.mjs 가 데이터를 다 쓴 뒤 기록한 실제 완료 시각이에요
+        syncState.note = `동기화 완료 · ${dateFullKST(store.meta?.updatedAt)} KST`;
+        syncState.ok = true;
+        done = true;
         if (!keepView()) route();
+        // 모바일에서는 완료 문구가 아래 메뉴를 덮으므로 잠시 뒤 지우고, 상단의 동기화 시각만 남겨요
+        setTimeout(() => {
+          if (syncState.ok) {
+            syncState.note = '';
+            syncState.ok = false;
+            renderSync();
+          }
+        }, 20 * 1000);
         break;
       }
     }
-    if (store.meta?.updatedAt === before) syncState.note = '아직 반영되지 않았어요. 잠시 뒤 새로고침해 주세요';
+    if (!done) syncState.note = '아직 반영되지 않았어요. 잠시 뒤 새로고침해 주세요';
   } catch (err) {
     syncState.note = `동기화 실패: ${err.message}`;
   }
@@ -156,8 +172,11 @@ function renderSync() {
   const btn = admin.ok
     ? `<button type="button" class="btn btn-sm" id="sync-now" ${syncState.busy ? 'disabled' : ''}>${syncState.busy ? '동기화 중…<span class="sync-eta"> (1~3분)</span>' : '수동 동기화'}</button>`
     : '';
-  const note = syncState.note ? `<span class="stat-warn sync-note">${esc(syncState.note)}</span>` : '';
-  syncEl.innerHTML = `${btn}${note}<span class="sync-status"><span class="pulse ok"></span><span title="${esc(dateTime(m.updatedAt))}">${timeAgo(m.updatedAt)} 동기화</span> · 매시간${err}</span>`;
+  const note = syncState.note ? `<span class="${syncState.ok ? 'stat-good' : 'stat-warn'} sync-note">${esc(syncState.note)}</span>` : '';
+  // 마지막 동기화 날짜·시간은 데이터의 updatedAt(meta.json) 기준, 한국 시간으로 표시해요
+  const when = dateFullKST(m.updatedAt);
+  const whenShort = dateTimeKST(m.updatedAt);
+  syncEl.innerHTML = `${btn}${note}<span class="sync-status" title="최근 동기화 ${esc(when)} KST · ${esc(timeAgo(m.updatedAt))}"><span class="pulse ok"></span><span class="sync-when"><span class="sync-full">${esc(when)} KST 동기화</span><span class="sync-short">${esc(whenShort)}</span></span><span class="sync-every"> · 매시간${err}</span></span>`;
 }
 
 let cleanup = null;
