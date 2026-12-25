@@ -91,7 +91,7 @@
   "heroes": [
    {
     "name": "Barbarian King",
-    "level": 108
+    "level": 109
    },
    {
     "name": "Archer Queen",
@@ -279,7 +279,7 @@
   "role": "admin",
   "th": 19,
   "exp": 233,
-  "trophies": 981,
+  "trophies": 999,
   "donations": 9173,
   "received": 6538,
   "warPreference": "in",
@@ -552,7 +552,7 @@
   "role": "admin",
   "th": 19,
   "exp": 199,
-  "trophies": 113,
+  "trophies": 138,
   "donations": 751,
   "received": 744,
   "warPreference": "out",
@@ -669,7 +669,7 @@
   "role": "admin",
   "th": 19,
   "exp": 232,
-  "trophies": 234,
+  "trophies": 254,
   "donations": 252,
   "received": 800,
   "warPreference": "in",
@@ -866,7 +866,7 @@
   "exp": 153,
   "trophies": 354,
   "donations": 1662,
-  "received": 1970,
+  "received": 1975,
   "warPreference": "in",
   "heroes": [
    {
@@ -904,7 +904,7 @@
   "th": 19,
   "exp": 220,
   "trophies": 607,
-  "donations": 2354,
+  "donations": 2359,
   "received": 2829,
   "warPreference": "in",
   "heroes": [
@@ -1215,7 +1215,7 @@
   "role": "admin",
   "th": 19,
   "exp": 234,
-  "trophies": 303,
+  "trophies": 329,
   "donations": 2127,
   "received": 1391,
   "warPreference": "in",
