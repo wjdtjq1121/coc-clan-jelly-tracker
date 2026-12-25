@@ -3,6 +3,602 @@
   "state": "private",
   "last": null
  },
+ "#2JQUQ2CPL": {
+  "state": "preparation",
+  "type": "regular",
+  "teamSize": 30,
+  "attacksPerMember": 2,
+  "startTime": "2026-12-26T07:34:00.000Z",
+  "endTime": "2026-12-27T07:34:00.000Z",
+  "stars": 0,
+  "destruction": 0,
+  "opponent": {
+   "tag": "#9CQG92LP",
+   "name": "Dr. PeeJerGer",
+   "stars": 0,
+   "destruction": 0
+  },
+  "members": [
+   {
+    "tag": "#QYUV29Y",
+    "name": "leejieun",
+    "th": 19,
+    "pos": 1,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#PCPC8PU8",
+    "name": "에드가",
+    "th": 19,
+    "pos": 2,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#QJCL88YCC",
+    "name": "kfc",
+    "th": 19,
+    "pos": 3,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#28CQJL8U0",
+    "name": "MOSFET",
+    "th": 19,
+    "pos": 4,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#9J2JQUGP",
+    "name": "졸렬BoY",
+    "th": 19,
+    "pos": 5,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#URCG9QV",
+    "name": "용봉구리",
+    "th": 19,
+    "pos": 6,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#9UVR9U2GJ",
+    "name": "WIZ*ONE",
+    "th": 19,
+    "pos": 7,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#290GQU0V2",
+    "name": "니니니",
+    "th": 19,
+    "pos": 8,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#UG9R2098",
+    "name": "은지최고",
+    "th": 19,
+    "pos": 9,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#UVL2GJ89",
+    "name": "Dok2 Gonzo",
+    "th": 19,
+    "pos": 10,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#CGV0YL22",
+    "name": "Bisu",
+    "th": 19,
+    "pos": 11,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#2G9GJVPR",
+    "name": "ORLFA LEE",
+    "th": 19,
+    "pos": 12,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#L99YG0CQ",
+    "name": "wooksama",
+    "th": 19,
+    "pos": 13,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#GUR2GUJ8C",
+    "name": "킴바오",
+    "th": 19,
+    "pos": 14,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#82QQY2UCL",
+    "name": "가시나무새",
+    "th": 19,
+    "pos": 15,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#GYGG2L0GR",
+    "name": "런던",
+    "th": 19,
+    "pos": 16,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#LLUYVQ08P",
+    "name": "CubanaDouble",
+    "th": 18,
+    "pos": 17,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#289GCV8U",
+    "name": "효도 잇세이",
+    "th": 18,
+    "pos": 18,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#22JLYJ2GV",
+    "name": "크하하하라",
+    "th": 18,
+    "pos": 19,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#QYJ2QPLL8",
+    "name": "출발천씨팀",
+    "th": 18,
+    "pos": 20,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#20U9800YC",
+    "name": "온타임피트니스",
+    "th": 18,
+    "pos": 21,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#R00RC802P",
+    "name": "뚱바오",
+    "th": 19,
+    "pos": 22,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#99Q289QJ8",
+    "name": "한국의반란",
+    "th": 17,
+    "pos": 23,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#QPV2QLJUV",
+    "name": "gunwxx",
+    "th": 17,
+    "pos": 24,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#R0U29JUUY",
+    "name": "런던지원계정",
+    "th": 19,
+    "pos": 25,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#8YR99RVU",
+    "name": "MeltingACE",
+    "th": 16,
+    "pos": 26,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#GV8CGG2GU",
+    "name": "shdow",
+    "th": 16,
+    "pos": 27,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#9QQ9VUPVG",
+    "name": "대두송해",
+    "th": 16,
+    "pos": 28,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#GUUJCUV28",
+    "name": "또히공주",
+    "th": 15,
+    "pos": 29,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   },
+   {
+    "tag": "#R282YVGRJ",
+    "name": "또히낭군",
+    "th": 15,
+    "pos": 30,
+    "attacks": 0,
+    "stars": 0,
+    "three": 0
+   }
+  ],
+  "last": {
+   "state": "warEnded",
+   "type": "regular",
+   "teamSize": 30,
+   "attacksPerMember": 2,
+   "startTime": "2026-12-24T08:17:05.000Z",
+   "endTime": "2026-12-25T08:17:05.000Z",
+   "stars": 87,
+   "destruction": 99.63333,
+   "opponent": {
+    "tag": "#2YU2CU0UP",
+    "name": "Ecdad-ı Osmanlı",
+    "stars": 83,
+    "destruction": 95.86667
+   },
+   "members": [
+    {
+     "tag": "#QYUV29Y",
+     "name": "leejieun",
+     "th": 19,
+     "pos": 1,
+     "attacks": 2,
+     "stars": 6,
+     "three": 2
+    },
+    {
+     "tag": "#PCPC8PU8",
+     "name": "에드가",
+     "th": 19,
+     "pos": 2,
+     "attacks": 2,
+     "stars": 5,
+     "three": 1
+    },
+    {
+     "tag": "#QJCL88YCC",
+     "name": "kfc",
+     "th": 19,
+     "pos": 3,
+     "attacks": 2,
+     "stars": 6,
+     "three": 2
+    },
+    {
+     "tag": "#28CQJL8U0",
+     "name": "MOSFET",
+     "th": 19,
+     "pos": 4,
+     "attacks": 2,
+     "stars": 4,
+     "three": 1
+    },
+    {
+     "tag": "#9J2JQUGP",
+     "name": "졸렬BoY",
+     "th": 19,
+     "pos": 5,
+     "attacks": 2,
+     "stars": 4,
+     "three": 0
+    },
+    {
+     "tag": "#QJCLRUYP0",
+     "name": "PEPPO",
+     "th": 19,
+     "pos": 6,
+     "attacks": 2,
+     "stars": 6,
+     "three": 2
+    },
+    {
+     "tag": "#290GQU0V2",
+     "name": "니니니",
+     "th": 19,
+     "pos": 7,
+     "attacks": 2,
+     "stars": 5,
+     "three": 1
+    },
+    {
+     "tag": "#UG9R2098",
+     "name": "은지최고",
+     "th": 19,
+     "pos": 8,
+     "attacks": 2,
+     "stars": 5,
+     "three": 1
+    },
+    {
+     "tag": "#UVL2GJ89",
+     "name": "Dok2 Gonzo",
+     "th": 19,
+     "pos": 9,
+     "attacks": 2,
+     "stars": 3,
+     "three": 0
+    },
+    {
+     "tag": "#CGV0YL22",
+     "name": "Bisu",
+     "th": 19,
+     "pos": 10,
+     "attacks": 2,
+     "stars": 4,
+     "three": 1
+    },
+    {
+     "tag": "#2G9GJVPR",
+     "name": "ORLFA LEE",
+     "th": 19,
+     "pos": 11,
+     "attacks": 2,
+     "stars": 4,
+     "three": 0
+    },
+    {
+     "tag": "#GUR2GUJ8C",
+     "name": "킴바오",
+     "th": 19,
+     "pos": 12,
+     "attacks": 2,
+     "stars": 6,
+     "three": 2
+    },
+    {
+     "tag": "#82QQY2UCL",
+     "name": "가시나무새",
+     "th": 19,
+     "pos": 13,
+     "attacks": 2,
+     "stars": 6,
+     "three": 2
+    },
+    {
+     "tag": "#GYGG2L0GR",
+     "name": "런던",
+     "th": 19,
+     "pos": 14,
+     "attacks": 2,
+     "stars": 5,
+     "three": 1
+    },
+    {
+     "tag": "#289GCV8U",
+     "name": "효도 잇세이",
+     "th": 18,
+     "pos": 15,
+     "attacks": 2,
+     "stars": 4,
+     "three": 0
+    },
+    {
+     "tag": "#YVRQQQGJV",
+     "name": "강생구",
+     "th": 18,
+     "pos": 16,
+     "attacks": 0,
+     "stars": 0,
+     "three": 0
+    },
+    {
+     "tag": "#9YP9LY00L",
+     "name": "jason",
+     "th": 18,
+     "pos": 17,
+     "attacks": 0,
+     "stars": 0,
+     "three": 0
+    },
+    {
+     "tag": "#QJ8GYCU9P",
+     "name": "범두",
+     "th": 18,
+     "pos": 18,
+     "attacks": 1,
+     "stars": 3,
+     "three": 1
+    },
+    {
+     "tag": "#22JLYJ2GV",
+     "name": "크하하하라",
+     "th": 18,
+     "pos": 19,
+     "attacks": 2,
+     "stars": 3,
+     "three": 0
+    },
+    {
+     "tag": "#QYJ2QPLL8",
+     "name": "출발천씨팀",
+     "th": 18,
+     "pos": 20,
+     "attacks": 1,
+     "stars": 3,
+     "three": 1
+    },
+    {
+     "tag": "#20U9800YC",
+     "name": "온타임피트니스",
+     "th": 18,
+     "pos": 21,
+     "attacks": 2,
+     "stars": 6,
+     "three": 2
+    },
+    {
+     "tag": "#99Q289QJ8",
+     "name": "한국의반란",
+     "th": 17,
+     "pos": 22,
+     "attacks": 2,
+     "stars": 4,
+     "three": 0
+    },
+    {
+     "tag": "#R00RC802P",
+     "name": "뚱바오",
+     "th": 19,
+     "pos": 23,
+     "attacks": 2,
+     "stars": 6,
+     "three": 2
+    },
+    {
+     "tag": "#R0U29JUUY",
+     "name": "런던지원계정",
+     "th": 19,
+     "pos": 24,
+     "attacks": 2,
+     "stars": 5,
+     "three": 1
+    },
+    {
+     "tag": "#8YR99RVU",
+     "name": "MeltingACE",
+     "th": 16,
+     "pos": 25,
+     "attacks": 2,
+     "stars": 5,
+     "three": 1
+    },
+    {
+     "tag": "#GV8CGG2GU",
+     "name": "shdow",
+     "th": 16,
+     "pos": 26,
+     "attacks": 2,
+     "stars": 2,
+     "three": 0
+    },
+    {
+     "tag": "#9QQ9VUPVG",
+     "name": "대두송해",
+     "th": 16,
+     "pos": 27,
+     "attacks": 2,
+     "stars": 2,
+     "three": 0
+    },
+    {
+     "tag": "#GUUJCUV28",
+     "name": "또히공주",
+     "th": 15,
+     "pos": 28,
+     "attacks": 1,
+     "stars": 3,
+     "three": 1
+    },
+    {
+     "tag": "#R282YVGRJ",
+     "name": "또히낭군",
+     "th": 15,
+     "pos": 29,
+     "attacks": 2,
+     "stars": 6,
+     "three": 2
+    },
+    {
+     "tag": "#RP9CLUGUQ",
+     "name": "니쿠",
+     "th": 3,
+     "pos": 30,
+     "attacks": 0,
+     "stars": 0,
+     "three": 0
+    }
+   ]
+  }
+ },
+ "#2G0Q00Y8Y": {
+  "state": "notInWar",
+  "last": {
+   "state": "warEnded",
+   "missing": true,
+   "type": "regular",
+   "teamSize": 5,
+   "attacksPerMember": 2,
+   "endTime": "2026-10-31T10:06:11.000Z",
+   "stars": 15,
+   "destruction": 100,
+   "attacksUsed": 8,
+   "opponent": {
+    "tag": "#J0UV0CQU",
+    "name": "GOD OF WARS",
+    "stars": 12,
+    "destruction": 88.4
+   }
+  }
+ },
  "#2GRCVJQ2C": {
   "state": "inWar",
   "type": "regular",
@@ -10,8 +606,8 @@
   "attacksPerMember": 2,
   "startTime": "2026-12-24T11:00:02.000Z",
   "endTime": "2026-12-25T11:00:02.000Z",
-  "stars": 63,
-  "destruction": 85.72,
+  "stars": 64,
+  "destruction": 86.88,
   "opponent": {
    "tag": "#2QRCJQ029",
    "name": "NUSANTARA",
@@ -87,9 +683,9 @@
     "name": "bins",
     "th": 19,
     "pos": 8,
-    "attacks": 1,
-    "stars": 2,
-    "three": 0
+    "attacks": 2,
+    "stars": 5,
+    "three": 1
    },
    {
     "tag": "#L290QYR2Q",
@@ -532,647 +1128,6 @@
      "three": 0
     }
    ]
-  }
- },
- "#2JQUQ2CPL": {
-  "state": "warEnded",
-  "type": "regular",
-  "teamSize": 30,
-  "attacksPerMember": 2,
-  "startTime": "2026-12-24T08:17:05.000Z",
-  "endTime": "2026-12-25T08:17:05.000Z",
-  "stars": 87,
-  "destruction": 99.63333,
-  "opponent": {
-   "tag": "#2YU2CU0UP",
-   "name": "Ecdad-ı Osmanlı",
-   "stars": 83,
-   "destruction": 95.86667
-  },
-  "members": [
-   {
-    "tag": "#QYUV29Y",
-    "name": "leejieun",
-    "th": 19,
-    "pos": 1,
-    "attacks": 2,
-    "stars": 6,
-    "three": 2
-   },
-   {
-    "tag": "#PCPC8PU8",
-    "name": "에드가",
-    "th": 19,
-    "pos": 2,
-    "attacks": 2,
-    "stars": 5,
-    "three": 1
-   },
-   {
-    "tag": "#QJCL88YCC",
-    "name": "kfc",
-    "th": 19,
-    "pos": 3,
-    "attacks": 2,
-    "stars": 6,
-    "three": 2
-   },
-   {
-    "tag": "#28CQJL8U0",
-    "name": "MOSFET",
-    "th": 19,
-    "pos": 4,
-    "attacks": 2,
-    "stars": 4,
-    "three": 1
-   },
-   {
-    "tag": "#9J2JQUGP",
-    "name": "졸렬BoY",
-    "th": 19,
-    "pos": 5,
-    "attacks": 2,
-    "stars": 4,
-    "three": 0
-   },
-   {
-    "tag": "#QJCLRUYP0",
-    "name": "PEPPO",
-    "th": 19,
-    "pos": 6,
-    "attacks": 2,
-    "stars": 6,
-    "three": 2
-   },
-   {
-    "tag": "#290GQU0V2",
-    "name": "니니니",
-    "th": 19,
-    "pos": 7,
-    "attacks": 2,
-    "stars": 5,
-    "three": 1
-   },
-   {
-    "tag": "#UG9R2098",
-    "name": "은지최고",
-    "th": 19,
-    "pos": 8,
-    "attacks": 2,
-    "stars": 5,
-    "three": 1
-   },
-   {
-    "tag": "#UVL2GJ89",
-    "name": "Dok2 Gonzo",
-    "th": 19,
-    "pos": 9,
-    "attacks": 2,
-    "stars": 3,
-    "three": 0
-   },
-   {
-    "tag": "#CGV0YL22",
-    "name": "Bisu",
-    "th": 19,
-    "pos": 10,
-    "attacks": 2,
-    "stars": 4,
-    "three": 1
-   },
-   {
-    "tag": "#2G9GJVPR",
-    "name": "ORLFA LEE",
-    "th": 19,
-    "pos": 11,
-    "attacks": 2,
-    "stars": 4,
-    "three": 0
-   },
-   {
-    "tag": "#GUR2GUJ8C",
-    "name": "킴바오",
-    "th": 19,
-    "pos": 12,
-    "attacks": 2,
-    "stars": 6,
-    "three": 2
-   },
-   {
-    "tag": "#82QQY2UCL",
-    "name": "가시나무새",
-    "th": 19,
-    "pos": 13,
-    "attacks": 2,
-    "stars": 6,
-    "three": 2
-   },
-   {
-    "tag": "#GYGG2L0GR",
-    "name": "런던",
-    "th": 19,
-    "pos": 14,
-    "attacks": 2,
-    "stars": 5,
-    "three": 1
-   },
-   {
-    "tag": "#289GCV8U",
-    "name": "효도 잇세이",
-    "th": 18,
-    "pos": 15,
-    "attacks": 2,
-    "stars": 4,
-    "three": 0
-   },
-   {
-    "tag": "#YVRQQQGJV",
-    "name": "강생구",
-    "th": 18,
-    "pos": 16,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#9YP9LY00L",
-    "name": "jason",
-    "th": 18,
-    "pos": 17,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   },
-   {
-    "tag": "#QJ8GYCU9P",
-    "name": "범두",
-    "th": 18,
-    "pos": 18,
-    "attacks": 1,
-    "stars": 3,
-    "three": 1
-   },
-   {
-    "tag": "#22JLYJ2GV",
-    "name": "크하하하라",
-    "th": 18,
-    "pos": 19,
-    "attacks": 2,
-    "stars": 3,
-    "three": 0
-   },
-   {
-    "tag": "#QYJ2QPLL8",
-    "name": "출발천씨팀",
-    "th": 18,
-    "pos": 20,
-    "attacks": 1,
-    "stars": 3,
-    "three": 1
-   },
-   {
-    "tag": "#20U9800YC",
-    "name": "온타임피트니스",
-    "th": 18,
-    "pos": 21,
-    "attacks": 2,
-    "stars": 6,
-    "three": 2
-   },
-   {
-    "tag": "#99Q289QJ8",
-    "name": "한국의반란",
-    "th": 17,
-    "pos": 22,
-    "attacks": 2,
-    "stars": 4,
-    "three": 0
-   },
-   {
-    "tag": "#R00RC802P",
-    "name": "뚱바오",
-    "th": 19,
-    "pos": 23,
-    "attacks": 2,
-    "stars": 6,
-    "three": 2
-   },
-   {
-    "tag": "#R0U29JUUY",
-    "name": "런던지원계정",
-    "th": 19,
-    "pos": 24,
-    "attacks": 2,
-    "stars": 5,
-    "three": 1
-   },
-   {
-    "tag": "#8YR99RVU",
-    "name": "MeltingACE",
-    "th": 16,
-    "pos": 25,
-    "attacks": 2,
-    "stars": 5,
-    "three": 1
-   },
-   {
-    "tag": "#GV8CGG2GU",
-    "name": "shdow",
-    "th": 16,
-    "pos": 26,
-    "attacks": 2,
-    "stars": 2,
-    "three": 0
-   },
-   {
-    "tag": "#9QQ9VUPVG",
-    "name": "대두송해",
-    "th": 16,
-    "pos": 27,
-    "attacks": 2,
-    "stars": 2,
-    "three": 0
-   },
-   {
-    "tag": "#GUUJCUV28",
-    "name": "또히공주",
-    "th": 15,
-    "pos": 28,
-    "attacks": 1,
-    "stars": 3,
-    "three": 1
-   },
-   {
-    "tag": "#R282YVGRJ",
-    "name": "또히낭군",
-    "th": 15,
-    "pos": 29,
-    "attacks": 2,
-    "stars": 6,
-    "three": 2
-   },
-   {
-    "tag": "#RP9CLUGUQ",
-    "name": "니쿠",
-    "th": 3,
-    "pos": 30,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
-   }
-  ],
-  "last": {
-   "state": "warEnded",
-   "type": "regular",
-   "teamSize": 35,
-   "attacksPerMember": 2,
-   "startTime": "2026-12-22T08:14:22.000Z",
-   "endTime": "2026-12-23T08:14:22.000Z",
-   "stars": 105,
-   "destruction": 100,
-   "opponent": {
-    "tag": "#2RUUYLPL0",
-    "name": "曜日王庭",
-    "stars": 105,
-    "destruction": 100
-   },
-   "members": [
-    {
-     "tag": "#QYUV29Y",
-     "name": "leejieun",
-     "th": 19,
-     "pos": 1,
-     "attacks": 2,
-     "stars": 2,
-     "three": 0
-    },
-    {
-     "tag": "#PCPC8PU8",
-     "name": "에드가",
-     "th": 19,
-     "pos": 2,
-     "attacks": 2,
-     "stars": 6,
-     "three": 2
-    },
-    {
-     "tag": "#QJCL88YCC",
-     "name": "kfc",
-     "th": 19,
-     "pos": 3,
-     "attacks": 2,
-     "stars": 3,
-     "three": 0
-    },
-    {
-     "tag": "#28CQJL8U0",
-     "name": "MOSFET",
-     "th": 19,
-     "pos": 4,
-     "attacks": 2,
-     "stars": 6,
-     "three": 2
-    },
-    {
-     "tag": "#URCG9QV",
-     "name": "용봉구리",
-     "th": 19,
-     "pos": 5,
-     "attacks": 0,
-     "stars": 0,
-     "three": 0
-    },
-    {
-     "tag": "#9J2JQUGP",
-     "name": "졸렬BoY",
-     "th": 19,
-     "pos": 6,
-     "attacks": 2,
-     "stars": 5,
-     "three": 1
-    },
-    {
-     "tag": "#9UVR9U2GJ",
-     "name": "WIZ*ONE",
-     "th": 19,
-     "pos": 7,
-     "attacks": 0,
-     "stars": 0,
-     "three": 0
-    },
-    {
-     "tag": "#QJCLRUYP0",
-     "name": "PEPPO",
-     "th": 19,
-     "pos": 8,
-     "attacks": 2,
-     "stars": 6,
-     "three": 2
-    },
-    {
-     "tag": "#290GQU0V2",
-     "name": "니니니",
-     "th": 19,
-     "pos": 9,
-     "attacks": 2,
-     "stars": 6,
-     "three": 2
-    },
-    {
-     "tag": "#UG9R2098",
-     "name": "은지최고",
-     "th": 19,
-     "pos": 10,
-     "attacks": 2,
-     "stars": 4,
-     "three": 1
-    },
-    {
-     "tag": "#UVL2GJ89",
-     "name": "Dok2 Gonzo",
-     "th": 19,
-     "pos": 11,
-     "attacks": 0,
-     "stars": 0,
-     "three": 0
-    },
-    {
-     "tag": "#CGV0YL22",
-     "name": "Bisu",
-     "th": 19,
-     "pos": 12,
-     "attacks": 2,
-     "stars": 6,
-     "three": 2
-    },
-    {
-     "tag": "#2G9GJVPR",
-     "name": "ORLFA LEE",
-     "th": 19,
-     "pos": 13,
-     "attacks": 2,
-     "stars": 5,
-     "three": 1
-    },
-    {
-     "tag": "#GUR2GUJ8C",
-     "name": "킴바오",
-     "th": 19,
-     "pos": 14,
-     "attacks": 2,
-     "stars": 6,
-     "three": 2
-    },
-    {
-     "tag": "#82QQY2UCL",
-     "name": "가시나무새",
-     "th": 19,
-     "pos": 15,
-     "attacks": 2,
-     "stars": 6,
-     "three": 2
-    },
-    {
-     "tag": "#L99YG0CQ",
-     "name": "wooksama",
-     "th": 19,
-     "pos": 16,
-     "attacks": 0,
-     "stars": 0,
-     "three": 0
-    },
-    {
-     "tag": "#GYGG2L0GR",
-     "name": "런던",
-     "th": 19,
-     "pos": 17,
-     "attacks": 2,
-     "stars": 6,
-     "three": 2
-    },
-    {
-     "tag": "#LLUYVQ08P",
-     "name": "CubanaDouble",
-     "th": 18,
-     "pos": 18,
-     "attacks": 0,
-     "stars": 0,
-     "three": 0
-    },
-    {
-     "tag": "#289GCV8U",
-     "name": "효도 잇세이",
-     "th": 18,
-     "pos": 19,
-     "attacks": 0,
-     "stars": 0,
-     "three": 0
-    },
-    {
-     "tag": "#YVRQQQGJV",
-     "name": "강생구",
-     "th": 18,
-     "pos": 20,
-     "attacks": 2,
-     "stars": 4,
-     "three": 0
-    },
-    {
-     "tag": "#9YP9LY00L",
-     "name": "jason",
-     "th": 18,
-     "pos": 21,
-     "attacks": 2,
-     "stars": 6,
-     "three": 2
-    },
-    {
-     "tag": "#QJ8GYCU9P",
-     "name": "범두",
-     "th": 18,
-     "pos": 22,
-     "attacks": 2,
-     "stars": 6,
-     "three": 2
-    },
-    {
-     "tag": "#22JLYJ2GV",
-     "name": "크하하하라",
-     "th": 18,
-     "pos": 23,
-     "attacks": 2,
-     "stars": 6,
-     "three": 2
-    },
-    {
-     "tag": "#QYJ2QPLL8",
-     "name": "출발천씨팀",
-     "th": 18,
-     "pos": 24,
-     "attacks": 2,
-     "stars": 4,
-     "three": 1
-    },
-    {
-     "tag": "#20U9800YC",
-     "name": "온타임피트니스",
-     "th": 18,
-     "pos": 25,
-     "attacks": 2,
-     "stars": 5,
-     "three": 1
-    },
-    {
-     "tag": "#99Q289QJ8",
-     "name": "한국의반란",
-     "th": 17,
-     "pos": 26,
-     "attacks": 2,
-     "stars": 5,
-     "three": 1
-    },
-    {
-     "tag": "#R00RC802P",
-     "name": "뚱바오",
-     "th": 19,
-     "pos": 27,
-     "attacks": 2,
-     "stars": 6,
-     "three": 2
-    },
-    {
-     "tag": "#QPV2QLJUV",
-     "name": "gunwxx",
-     "th": 17,
-     "pos": 28,
-     "attacks": 0,
-     "stars": 0,
-     "three": 0
-    },
-    {
-     "tag": "#R0U29JUUY",
-     "name": "런던지원계정",
-     "th": 19,
-     "pos": 29,
-     "attacks": 2,
-     "stars": 6,
-     "three": 2
-    },
-    {
-     "tag": "#8YR99RVU",
-     "name": "MeltingACE",
-     "th": 16,
-     "pos": 30,
-     "attacks": 2,
-     "stars": 6,
-     "three": 2
-    },
-    {
-     "tag": "#GV8CGG2GU",
-     "name": "shdow",
-     "th": 16,
-     "pos": 31,
-     "attacks": 2,
-     "stars": 6,
-     "three": 2
-    },
-    {
-     "tag": "#9QQ9VUPVG",
-     "name": "대두송해",
-     "th": 16,
-     "pos": 32,
-     "attacks": 2,
-     "stars": 4,
-     "three": 1
-    },
-    {
-     "tag": "#GUUJCUV28",
-     "name": "또히공주",
-     "th": 15,
-     "pos": 33,
-     "attacks": 2,
-     "stars": 6,
-     "three": 2
-    },
-    {
-     "tag": "#R282YVGRJ",
-     "name": "또히낭군",
-     "th": 15,
-     "pos": 34,
-     "attacks": 2,
-     "stars": 6,
-     "three": 2
-    },
-    {
-     "tag": "#RP9CLUGUQ",
-     "name": "니쿠",
-     "th": 3,
-     "pos": 35,
-     "attacks": 0,
-     "stars": 0,
-     "three": 0
-    }
-   ]
-  }
- },
- "#2G0Q00Y8Y": {
-  "state": "notInWar",
-  "last": {
-   "state": "warEnded",
-   "missing": true,
-   "type": "regular",
-   "teamSize": 5,
-   "attacksPerMember": 2,
-   "endTime": "2026-10-31T10:06:11.000Z",
-   "stars": 15,
-   "destruction": 100,
-   "attacksUsed": 8,
-   "opponent": {
-    "tag": "#J0UV0CQU",
-    "name": "GOD OF WARS",
-    "stars": 12,
-    "destruction": 88.4
-   }
   }
  },
  "#2RVVU0PQR": {
