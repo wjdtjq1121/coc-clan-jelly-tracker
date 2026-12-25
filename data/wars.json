@@ -580,14 +580,14 @@
   }
  },
  "#2GRCVJQ2C": {
-  "state": "inWar",
+  "state": "warEnded",
   "type": "regular",
   "teamSize": 25,
   "attacksPerMember": 2,
   "startTime": "2026-12-24T11:00:02.000Z",
   "endTime": "2026-12-25T11:00:02.000Z",
-  "stars": 64,
-  "destruction": 86.88,
+  "stars": 69,
+  "destruction": 95.4,
   "opponent": {
    "tag": "#2QRCJQ029",
    "name": "NUSANTARA",
@@ -744,8 +744,8 @@
     "name": "공든탑",
     "th": 19,
     "pos": 17,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 1,
+    "stars": 1,
     "three": 0
    },
    {
@@ -798,9 +798,9 @@
     "name": "승진",
     "th": 18,
     "pos": 23,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#GUGQ2U908",
@@ -821,6 +821,7 @@
     "three": 0
    }
   ],
+  "snapshotAt": "2026-12-25T11:01:51.995Z",
   "last": {
    "state": "warEnded",
    "type": "regular",
