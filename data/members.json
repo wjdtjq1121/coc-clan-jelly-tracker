@@ -7,7 +7,7 @@
   "th": 19,
   "exp": 241,
   "trophies": 588,
-  "donations": 209,
+  "donations": 235,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -86,7 +86,7 @@
   "exp": 254,
   "trophies": 339,
   "donations": 2612,
-  "received": 4227,
+  "received": 4351,
   "warPreference": "in",
   "heroes": [
    {
@@ -125,7 +125,7 @@
   "exp": 251,
   "trophies": 0,
   "donations": 3872,
-  "received": 8001,
+  "received": 8095,
   "warPreference": "in",
   "heroes": [
    {
@@ -242,7 +242,7 @@
   "exp": 217,
   "trophies": 200,
   "donations": 983,
-  "received": 1533,
+  "received": 1595,
   "warPreference": "in",
   "heroes": [
    {
@@ -553,7 +553,7 @@
   "th": 19,
   "exp": 199,
   "trophies": 113,
-  "donations": 687,
+  "donations": 751,
   "received": 744,
   "warPreference": "out",
   "heroes": [
@@ -825,8 +825,8 @@
   "role": "coLeader",
   "th": 19,
   "exp": 161,
-  "trophies": 186,
-  "donations": 2568,
+  "trophies": 266,
+  "donations": 2694,
   "received": 2276,
   "warPreference": "in",
   "heroes": [
@@ -1332,9 +1332,9 @@
   "role": "admin",
   "th": 19,
   "exp": 251,
-  "trophies": 690,
-  "donations": 8225,
-  "received": 4670,
+  "trophies": 730,
+  "donations": 8319,
+  "received": 4734,
   "warPreference": "in",
   "heroes": [
    {
@@ -1371,7 +1371,7 @@
   "role": "admin",
   "th": 19,
   "exp": 242,
-  "trophies": 748,
+  "trophies": 773,
   "donations": 2426,
   "received": 0,
   "warPreference": "in",
@@ -1893,7 +1893,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 76
+    "level": 77
    },
    {
     "name": "Royal Champion",
@@ -2022,7 +2022,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 23
+    "level": 24
    }
   ],
   "firstSeen": null
@@ -2152,7 +2152,7 @@
   "th": 18,
   "exp": 230,
   "trophies": 0,
-  "donations": 674,
+  "donations": 729,
   "received": 439,
   "warPreference": "in",
   "heroes": [
@@ -2268,8 +2268,8 @@
   "role": "coLeader",
   "th": 18,
   "exp": 134,
-  "trophies": 67,
-  "donations": 714,
+  "trophies": 240,
+  "donations": 774,
   "received": 1929,
   "warPreference": "in",
   "heroes": [
@@ -2387,7 +2387,7 @@
   "exp": 186,
   "trophies": 266,
   "donations": 2046,
-  "received": 3501,
+  "received": 3556,
   "warPreference": "in",
   "heroes": [
    {
@@ -3245,7 +3245,7 @@
   "exp": 82,
   "trophies": 0,
   "donations": 48,
-  "received": 1127,
+  "received": 1153,
   "warPreference": "in",
   "heroes": [
    {
@@ -3360,10 +3360,10 @@
   "role": "member",
   "th": 16,
   "exp": 174,
-  "trophies": 109,
+  "trophies": 429,
   "donations": 66,
   "received": 83,
-  "warPreference": "out",
+  "warPreference": "in",
   "heroes": [
    {
     "name": "Barbarian King",
