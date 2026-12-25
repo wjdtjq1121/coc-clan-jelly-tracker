@@ -1293,7 +1293,7 @@
   "role": "admin",
   "th": 19,
   "exp": 222,
-  "trophies": 693,
+  "trophies": 720,
   "donations": 1471,
   "received": 1411,
   "warPreference": "in",
@@ -3172,7 +3172,7 @@
   "heroes": [
    {
     "name": "Barbarian King",
-    "level": 52
+    "level": 53
    },
    {
     "name": "Archer Queen",
