@@ -1,5 +1,255 @@
 [
  {
+  "id": "#2JQUQ2CPL|2026-12-24T08:17:05.000Z",
+  "clanTag": "#2JQUQ2CPL",
+  "startTime": "2026-12-24T08:17:05.000Z",
+  "endTime": "2026-12-25T08:17:05.000Z",
+  "opponent": "Ecdad-ı Osmanlı",
+  "attacksPerMember": 2,
+  "members": [
+   {
+    "tag": "#QYUV29Y",
+    "name": "leejieun",
+    "th": 19,
+    "attacks": 2,
+    "three": 2,
+    "stars": 6
+   },
+   {
+    "tag": "#PCPC8PU8",
+    "name": "에드가",
+    "th": 19,
+    "attacks": 2,
+    "three": 1,
+    "stars": 5
+   },
+   {
+    "tag": "#QJCL88YCC",
+    "name": "kfc",
+    "th": 19,
+    "attacks": 2,
+    "three": 2,
+    "stars": 6
+   },
+   {
+    "tag": "#28CQJL8U0",
+    "name": "MOSFET",
+    "th": 19,
+    "attacks": 2,
+    "three": 1,
+    "stars": 4
+   },
+   {
+    "tag": "#9J2JQUGP",
+    "name": "졸렬BoY",
+    "th": 19,
+    "attacks": 2,
+    "three": 0,
+    "stars": 4
+   },
+   {
+    "tag": "#QJCLRUYP0",
+    "name": "PEPPO",
+    "th": 19,
+    "attacks": 2,
+    "three": 2,
+    "stars": 6
+   },
+   {
+    "tag": "#290GQU0V2",
+    "name": "니니니",
+    "th": 19,
+    "attacks": 2,
+    "three": 1,
+    "stars": 5
+   },
+   {
+    "tag": "#UG9R2098",
+    "name": "은지최고",
+    "th": 19,
+    "attacks": 2,
+    "three": 1,
+    "stars": 5
+   },
+   {
+    "tag": "#UVL2GJ89",
+    "name": "Dok2 Gonzo",
+    "th": 19,
+    "attacks": 2,
+    "three": 0,
+    "stars": 3
+   },
+   {
+    "tag": "#CGV0YL22",
+    "name": "Bisu",
+    "th": 19,
+    "attacks": 2,
+    "three": 1,
+    "stars": 4
+   },
+   {
+    "tag": "#2G9GJVPR",
+    "name": "ORLFA LEE",
+    "th": 19,
+    "attacks": 2,
+    "three": 0,
+    "stars": 4
+   },
+   {
+    "tag": "#GUR2GUJ8C",
+    "name": "킴바오",
+    "th": 19,
+    "attacks": 2,
+    "three": 2,
+    "stars": 6
+   },
+   {
+    "tag": "#82QQY2UCL",
+    "name": "가시나무새",
+    "th": 19,
+    "attacks": 2,
+    "three": 2,
+    "stars": 6
+   },
+   {
+    "tag": "#GYGG2L0GR",
+    "name": "런던",
+    "th": 19,
+    "attacks": 2,
+    "three": 1,
+    "stars": 5
+   },
+   {
+    "tag": "#289GCV8U",
+    "name": "효도 잇세이",
+    "th": 18,
+    "attacks": 2,
+    "three": 0,
+    "stars": 4
+   },
+   {
+    "tag": "#YVRQQQGJV",
+    "name": "강생구",
+    "th": 18,
+    "attacks": 0,
+    "three": 0,
+    "stars": 0
+   },
+   {
+    "tag": "#9YP9LY00L",
+    "name": "jason",
+    "th": 18,
+    "attacks": 0,
+    "three": 0,
+    "stars": 0
+   },
+   {
+    "tag": "#QJ8GYCU9P",
+    "name": "범두",
+    "th": 18,
+    "attacks": 1,
+    "three": 1,
+    "stars": 3
+   },
+   {
+    "tag": "#22JLYJ2GV",
+    "name": "크하하하라",
+    "th": 18,
+    "attacks": 2,
+    "three": 0,
+    "stars": 3
+   },
+   {
+    "tag": "#QYJ2QPLL8",
+    "name": "출발천씨팀",
+    "th": 18,
+    "attacks": 1,
+    "three": 1,
+    "stars": 3
+   },
+   {
+    "tag": "#20U9800YC",
+    "name": "온타임피트니스",
+    "th": 18,
+    "attacks": 2,
+    "three": 2,
+    "stars": 6
+   },
+   {
+    "tag": "#99Q289QJ8",
+    "name": "한국의반란",
+    "th": 17,
+    "attacks": 2,
+    "three": 0,
+    "stars": 4
+   },
+   {
+    "tag": "#R00RC802P",
+    "name": "뚱바오",
+    "th": 19,
+    "attacks": 2,
+    "three": 2,
+    "stars": 6
+   },
+   {
+    "tag": "#R0U29JUUY",
+    "name": "런던지원계정",
+    "th": 19,
+    "attacks": 2,
+    "three": 1,
+    "stars": 5
+   },
+   {
+    "tag": "#8YR99RVU",
+    "name": "MeltingACE",
+    "th": 16,
+    "attacks": 2,
+    "three": 1,
+    "stars": 5
+   },
+   {
+    "tag": "#GV8CGG2GU",
+    "name": "shdow",
+    "th": 16,
+    "attacks": 2,
+    "three": 0,
+    "stars": 2
+   },
+   {
+    "tag": "#9QQ9VUPVG",
+    "name": "대두송해",
+    "th": 16,
+    "attacks": 2,
+    "three": 0,
+    "stars": 2
+   },
+   {
+    "tag": "#GUUJCUV28",
+    "name": "또히공주",
+    "th": 15,
+    "attacks": 1,
+    "three": 1,
+    "stars": 3
+   },
+   {
+    "tag": "#R282YVGRJ",
+    "name": "또히낭군",
+    "th": 15,
+    "attacks": 2,
+    "three": 2,
+    "stars": 6
+   },
+   {
+    "tag": "#RP9CLUGUQ",
+    "name": "니쿠",
+    "th": 3,
+    "attacks": 0,
+    "three": 0,
+    "stars": 0
+   }
+  ]
+ },
+ {
   "id": "#2R8G098CP|2026-12-23T12:30:27.000Z",
   "clanTag": "#2R8G098CP",
   "startTime": "2026-12-23T12:30:27.000Z",
