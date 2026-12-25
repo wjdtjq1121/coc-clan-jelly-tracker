@@ -85,7 +85,7 @@
   "th": 19,
   "exp": 254,
   "trophies": 339,
-  "donations": 2370,
+  "donations": 2464,
   "received": 4039,
   "warPreference": "in",
   "heroes": [
@@ -553,8 +553,8 @@
   "th": 19,
   "exp": 199,
   "trophies": 96,
-  "donations": 623,
-  "received": 528,
+  "donations": 687,
+  "received": 652,
   "warPreference": "out",
   "heroes": [
    {
@@ -981,9 +981,9 @@
   "role": "admin",
   "th": 19,
   "exp": 230,
-  "trophies": 465,
-  "donations": 5233,
-  "received": 2843,
+  "trophies": 525,
+  "donations": 5534,
+  "received": 3031,
   "warPreference": "in",
   "heroes": [
    {
@@ -1139,7 +1139,7 @@
   "exp": 137,
   "trophies": 512,
   "donations": 1931,
-  "received": 9050,
+  "received": 9144,
   "warPreference": "in",
   "heroes": [
    {
@@ -1160,7 +1160,7 @@
    },
    {
     "name": "Minion Prince",
-    "level": 70
+    "level": 71
    },
    {
     "name": "Dragon Duke",
@@ -1176,9 +1176,9 @@
   "role": "admin",
   "th": 19,
   "exp": 225,
-  "trophies": 263,
-  "donations": 2721,
-  "received": 3548,
+  "trophies": 303,
+  "donations": 2815,
+  "received": 3642,
   "warPreference": "in",
   "heroes": [
    {
@@ -1230,7 +1230,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 88
+    "level": 89
    },
    {
     "name": "Royal Champion",
@@ -1293,9 +1293,9 @@
   "role": "admin",
   "th": 19,
   "exp": 222,
-  "trophies": 646,
+  "trophies": 675,
   "donations": 1471,
-  "received": 1283,
+  "received": 1347,
   "warPreference": "in",
   "heroes": [
    {
@@ -1412,7 +1412,7 @@
   "exp": 143,
   "trophies": 9,
   "donations": 0,
-  "received": 2536,
+  "received": 2743,
   "warPreference": "in",
   "heroes": [
    {
@@ -1450,7 +1450,7 @@
   "th": 19,
   "exp": 253,
   "trophies": 1095,
-  "donations": 17620,
+  "donations": 17709,
   "received": 8320,
   "warPreference": "in",
   "heroes": [
@@ -1567,7 +1567,7 @@
   "th": 19,
   "exp": 233,
   "trophies": 249,
-  "donations": 5366,
+  "donations": 5430,
   "received": 2421,
   "warPreference": "in",
   "heroes": [
@@ -1645,7 +1645,7 @@
   "th": 19,
   "exp": 165,
   "trophies": 174,
-  "donations": 4309,
+  "donations": 4374,
   "received": 5680,
   "warPreference": "in",
   "heroes": [

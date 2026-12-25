@@ -3,6 +3,26 @@
   "state": "private",
   "last": null
  },
+ "#2G0Q00Y8Y": {
+  "state": "notInWar",
+  "last": {
+   "state": "warEnded",
+   "missing": true,
+   "type": "regular",
+   "teamSize": 5,
+   "attacksPerMember": 2,
+   "endTime": "2026-10-31T10:06:11.000Z",
+   "stars": 15,
+   "destruction": 100,
+   "attacksUsed": 8,
+   "opponent": {
+    "tag": "#J0UV0CQU",
+    "name": "GOD OF WARS",
+    "stars": 12,
+    "destruction": 88.4
+   }
+  }
+ },
  "#2GRCVJQ2C": {
   "state": "inWar",
   "type": "regular",
@@ -10,8 +30,8 @@
   "attacksPerMember": 2,
   "startTime": "2026-12-24T11:00:02.000Z",
   "endTime": "2026-12-25T11:00:02.000Z",
-  "stars": 47,
-  "destruction": 63.84,
+  "stars": 51,
+  "destruction": 70.52,
   "opponent": {
    "tag": "#2QRCJQ029",
    "name": "NUSANTARA",
@@ -231,8 +251,8 @@
     "name": "제피로스",
     "th": 19,
     "pos": 24,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 4,
     "three": 0
    },
    {
@@ -534,26 +554,6 @@
    ]
   }
  },
- "#2G0Q00Y8Y": {
-  "state": "notInWar",
-  "last": {
-   "state": "warEnded",
-   "missing": true,
-   "type": "regular",
-   "teamSize": 5,
-   "attacksPerMember": 2,
-   "endTime": "2026-10-31T10:06:11.000Z",
-   "stars": 15,
-   "destruction": 100,
-   "attacksUsed": 8,
-   "opponent": {
-    "tag": "#J0UV0CQU",
-    "name": "GOD OF WARS",
-    "stars": 12,
-    "destruction": 88.4
-   }
-  }
- },
  "#2JQUQ2CPL": {
   "state": "inWar",
   "type": "regular",
@@ -561,8 +561,8 @@
   "attacksPerMember": 2,
   "startTime": "2026-12-24T08:17:05.000Z",
   "endTime": "2026-12-25T08:17:05.000Z",
-  "stars": 76,
-  "destruction": 91.8,
+  "stars": 78,
+  "destruction": 91.46667,
   "opponent": {
    "tag": "#2YU2CU0UP",
    "name": "Ecdad-ı Osmanlı",
@@ -584,8 +584,8 @@
     "name": "에드가",
     "th": 19,
     "pos": 2,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 1,
+    "stars": 2,
     "three": 0
    },
    {
@@ -620,9 +620,9 @@
     "name": "PEPPO",
     "th": 19,
     "pos": 6,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 1,
+    "stars": 3,
+    "three": 1
    },
    {
     "tag": "#290GQU0V2",
@@ -1179,6 +1179,26 @@
   "state": "notInWar",
   "last": null
  },
+ "#2G9LQG029": {
+  "state": "notInWar",
+  "last": {
+   "state": "warEnded",
+   "missing": true,
+   "type": "regular",
+   "teamSize": 10,
+   "attacksPerMember": 2,
+   "endTime": "2024-12-09T11:24:56.000Z",
+   "stars": 30,
+   "destruction": 100,
+   "attacksUsed": 16,
+   "opponent": {
+    "tag": "#2LRJPCP2J",
+    "name": "淵澄×川流",
+    "stars": 30,
+    "destruction": 100
+   }
+  }
+ },
  "#9JP888QL": {
   "state": "notInWar",
   "last": {
@@ -1518,26 +1538,6 @@
      "stars": 0
     }
    ]
-  }
- },
- "#2G9LQG029": {
-  "state": "notInWar",
-  "last": {
-   "state": "warEnded",
-   "missing": true,
-   "type": "regular",
-   "teamSize": 10,
-   "attacksPerMember": 2,
-   "endTime": "2024-12-09T11:24:56.000Z",
-   "stars": 30,
-   "destruction": 100,
-   "attacksUsed": 16,
-   "opponent": {
-    "tag": "#2LRJPCP2J",
-    "name": "淵澄×川流",
-    "stars": 30,
-    "destruction": 100
-   }
   }
  },
  "#2R8G098CP": {
