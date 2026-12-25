@@ -1,24 +1,4 @@
 {
- "#2G0Q00Y8Y": {
-  "state": "notInWar",
-  "last": {
-   "state": "warEnded",
-   "missing": true,
-   "type": "regular",
-   "teamSize": 5,
-   "attacksPerMember": 2,
-   "endTime": "2026-10-31T10:06:11.000Z",
-   "stars": 15,
-   "destruction": 100,
-   "attacksUsed": 8,
-   "opponent": {
-    "tag": "#J0UV0CQU",
-    "name": "GOD OF WARS",
-    "stars": 12,
-    "destruction": 88.4
-   }
-  }
- },
  "#2JL02Y00L": {
   "state": "private",
   "last": null
@@ -30,8 +10,8 @@
   "attacksPerMember": 2,
   "startTime": "2026-12-24T11:00:02.000Z",
   "endTime": "2026-12-25T11:00:02.000Z",
-  "stars": 44,
-  "destruction": 59.84,
+  "stars": 47,
+  "destruction": 63.84,
   "opponent": {
    "tag": "#2QRCJQ029",
    "name": "NUSANTARA",
@@ -80,9 +60,9 @@
     "name": "바람",
     "th": 19,
     "pos": 5,
-    "attacks": 1,
-    "stars": 3,
-    "three": 1
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#QVPPVV090",
@@ -554,6 +534,26 @@
    ]
   }
  },
+ "#2G0Q00Y8Y": {
+  "state": "notInWar",
+  "last": {
+   "state": "warEnded",
+   "missing": true,
+   "type": "regular",
+   "teamSize": 5,
+   "attacksPerMember": 2,
+   "endTime": "2026-10-31T10:06:11.000Z",
+   "stars": 15,
+   "destruction": 100,
+   "attacksUsed": 8,
+   "opponent": {
+    "tag": "#J0UV0CQU",
+    "name": "GOD OF WARS",
+    "stars": 12,
+    "destruction": 88.4
+   }
+  }
+ },
  "#2JQUQ2CPL": {
   "state": "inWar",
   "type": "regular",
@@ -809,7 +809,7 @@
     "name": "대두송해",
     "th": 16,
     "pos": 27,
-    "attacks": 1,
+    "attacks": 2,
     "stars": 2,
     "three": 0
    },
@@ -1175,6 +1175,10 @@
    ]
   }
  },
+ "#2RVVU0PQR": {
+  "state": "notInWar",
+  "last": null
+ },
  "#9JP888QL": {
   "state": "notInWar",
   "last": {
@@ -1515,10 +1519,6 @@
     }
    ]
   }
- },
- "#2RVVU0PQR": {
-  "state": "notInWar",
-  "last": null
  },
  "#2G9LQG029": {
   "state": "notInWar",
