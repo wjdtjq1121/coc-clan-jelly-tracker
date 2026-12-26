@@ -475,7 +475,7 @@
   "th": 19,
   "exp": 232,
   "trophies": 0,
-  "donations": 6189,
+  "donations": 6405,
   "received": 3577,
   "warPreference": "in",
   "heroes": [
@@ -513,7 +513,7 @@
   "role": "admin",
   "th": 19,
   "exp": 224,
-  "trophies": 551,
+  "trophies": 567,
   "donations": 655,
   "received": 0,
   "warPreference": "in",
@@ -630,7 +630,7 @@
   "role": "admin",
   "th": 19,
   "exp": 209,
-  "trophies": 86,
+  "trophies": 99,
   "donations": 0,
   "received": 0,
   "warPreference": "out",
@@ -708,7 +708,7 @@
   "role": "admin",
   "th": 19,
   "exp": 224,
-  "trophies": 109,
+  "trophies": 123,
   "donations": 2017,
   "received": 2899,
   "warPreference": "in",
@@ -943,7 +943,7 @@
   "th": 19,
   "exp": 243,
   "trophies": 1057,
-  "donations": 3960,
+  "donations": 4049,
   "received": 5525,
   "warPreference": "out",
   "heroes": [
@@ -1022,7 +1022,7 @@
   "exp": 230,
   "trophies": 815,
   "donations": 3298,
-  "received": 4008,
+  "received": 4126,
   "warPreference": "in",
   "heroes": [
    {
@@ -1060,8 +1060,8 @@
   "th": 19,
   "exp": 139,
   "trophies": 0,
-  "donations": 2833,
-  "received": 1176,
+  "donations": 2925,
+  "received": 1298,
   "warPreference": "in",
   "heroes": [
    {
@@ -1139,7 +1139,7 @@
   "exp": 137,
   "trophies": 512,
   "donations": 1931,
-  "received": 9892,
+  "received": 9984,
   "warPreference": "in",
   "heroes": [
    {
@@ -1216,7 +1216,7 @@
   "th": 19,
   "exp": 234,
   "trophies": 329,
-  "donations": 2127,
+  "donations": 2157,
   "received": 1391,
   "warPreference": "in",
   "heroes": [
@@ -1643,10 +1643,10 @@
   "clanTag": "#2JQUQ2CPL",
   "role": "coLeader",
   "th": 19,
-  "exp": 165,
+  "exp": 166,
   "trophies": 266,
-  "donations": 4671,
-  "received": 5774,
+  "donations": 4970,
+  "received": 5990,
   "warPreference": "in",
   "heroes": [
    {
@@ -1794,6 +1794,45 @@
   "firstSeen": null
  },
  {
+  "tag": "#2GPVGJ8GQ",
+  "name": "ミ GYOSU 彡",
+  "clanTag": "#2JL02Y00L",
+  "role": "member",
+  "th": 19,
+  "exp": 251,
+  "trophies": 638,
+  "donations": 0,
+  "received": 0,
+  "warPreference": "out",
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 111
+   },
+   {
+    "name": "Archer Queen",
+    "level": 113
+   },
+   {
+    "name": "Grand Warden",
+    "level": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 56
+   },
+   {
+    "name": "Minion Prince",
+    "level": 90
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 30
+   }
+  ],
+  "firstSeen": "2026-12-26T09:40:18.105Z"
+ },
+ {
   "tag": "#L9U80VVQ",
   "name": "ミ SANTA 彡",
   "clanTag": "#2JL02Y00L",
@@ -1839,9 +1878,9 @@
   "role": "admin",
   "th": 18,
   "exp": 234,
-  "trophies": 193,
+  "trophies": 207,
   "donations": 2259,
-  "received": 2009,
+  "received": 2187,
   "warPreference": "in",
   "heroes": [
    {
@@ -3943,7 +3982,7 @@
   "heroes": [
    {
     "name": "Barbarian King",
-    "level": 25
+    "level": 27
    },
    {
     "name": "Archer Queen",

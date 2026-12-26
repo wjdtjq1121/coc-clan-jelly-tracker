@@ -3,26 +3,6 @@
   "state": "private",
   "last": null
  },
- "#2G0Q00Y8Y": {
-  "state": "notInWar",
-  "last": {
-   "state": "warEnded",
-   "missing": true,
-   "type": "regular",
-   "teamSize": 5,
-   "attacksPerMember": 2,
-   "endTime": "2026-10-31T10:06:11.000Z",
-   "stars": 15,
-   "destruction": 100,
-   "attacksUsed": 8,
-   "opponent": {
-    "tag": "#J0UV0CQU",
-    "name": "GOD OF WARS",
-    "stars": 12,
-    "destruction": 88.4
-   }
-  }
- },
  "#2GRCVJQ2C": {
   "state": "preparation",
   "type": "regular",
@@ -509,6 +489,26 @@
    ]
   }
  },
+ "#2G0Q00Y8Y": {
+  "state": "notInWar",
+  "last": {
+   "state": "warEnded",
+   "missing": true,
+   "type": "regular",
+   "teamSize": 5,
+   "attacksPerMember": 2,
+   "endTime": "2026-10-31T10:06:11.000Z",
+   "stars": 15,
+   "destruction": 100,
+   "attacksUsed": 8,
+   "opponent": {
+    "tag": "#J0UV0CQU",
+    "name": "GOD OF WARS",
+    "stars": 12,
+    "destruction": 88.4
+   }
+  }
+ },
  "#2JQUQ2CPL": {
   "state": "inWar",
   "type": "regular",
@@ -516,13 +516,13 @@
   "attacksPerMember": 2,
   "startTime": "2026-12-26T07:34:00.000Z",
   "endTime": "2026-12-27T07:34:00.000Z",
-  "stars": 15,
-  "destruction": 16.666666,
+  "stars": 26,
+  "destruction": 29.833334,
   "opponent": {
    "tag": "#9CQG92LP",
    "name": "Dr. PeeJerGer",
-   "stars": 17,
-   "destruction": 19.666666
+   "stars": 26,
+   "destruction": 31.733334
   },
   "members": [
    {
@@ -647,9 +647,9 @@
     "name": "킴바오",
     "th": 19,
     "pos": 14,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#82QQY2UCL",
@@ -674,9 +674,9 @@
     "name": "CubanaDouble",
     "th": 18,
     "pos": 17,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 5,
+    "three": 1
    },
    {
     "tag": "#289GCV8U",
