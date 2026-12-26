@@ -1232,5 +1232,29 @@
   "name": "ミ GYOSU 彡",
   "clanTag": "#2JL02Y00L",
   "th": 19
+ },
+ {
+  "type": "join",
+  "at": "2026-12-26T10:40:29.014Z",
+  "tag": "#R8Y29YYJU",
+  "name": "ミ DEPOT 彡",
+  "clanTag": "#2JL02Y00L",
+  "th": 9
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-26T10:40:29.014Z",
+  "tag": "#2GPVGJ8GQ",
+  "name": "ミ GYOSU 彡",
+  "clanTag": "#2JL02Y00L",
+  "th": 19
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-26T10:40:29.014Z",
+  "tag": "#L9U80VVQ",
+  "name": "ミ SANTA 彡",
+  "clanTag": "#2JL02Y00L",
+  "th": 19
  }
 ]
