@@ -6,18 +6,6 @@
   "members": [],
   "last": null
  },
- "#2JL02Y00L": {
-  "state": "ongoing",
-  "startTime": "2026-12-25T07:00:00.000Z",
-  "endTime": "2026-12-28T07:00:00.000Z",
-  "members": [],
-  "last": {
-   "state": "ended",
-   "startTime": "2026-12-18T07:00:00.000Z",
-   "endTime": "2026-12-21T07:00:00.000Z",
-   "members": []
-  }
- },
  "#2GRCVJQ2C": {
   "state": "ongoing",
   "startTime": "2026-12-25T07:00:00.000Z",
@@ -103,6 +91,18 @@
    "members": []
   }
  },
+ "#2JL02Y00L": {
+  "state": "ongoing",
+  "startTime": "2026-12-25T07:00:00.000Z",
+  "endTime": "2026-12-28T07:00:00.000Z",
+  "members": [],
+  "last": {
+   "state": "ended",
+   "startTime": "2026-12-18T07:00:00.000Z",
+   "endTime": "2026-12-21T07:00:00.000Z",
+   "members": []
+  }
+ },
  "#2JQUQ2CPL": {
   "state": "ongoing",
   "startTime": "2026-12-25T07:00:00.000Z",
@@ -111,6 +111,12 @@
    {
     "tag": "#28CQJL8U0",
     "name": "MOSFET",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#2PPUPVQJ9",
+    "name": "김형수",
     "attacks": 6,
     "limit": 6
    },
@@ -131,6 +137,12 @@
     "name": "강생구",
     "attacks": 6,
     "limit": 6
+   },
+   {
+    "tag": "#UG9R2098",
+    "name": "은지최고",
+    "attacks": 1,
+    "limit": 5
    },
    {
     "tag": "#GUUJCUV28",
@@ -212,13 +224,6 @@
    "members": []
   }
  },
- "#9JP888QL": {
-  "state": "ended",
-  "startTime": "2026-12-11T07:00:00.000Z",
-  "endTime": "2026-12-14T07:00:00.000Z",
-  "members": [],
-  "last": null
- },
  "#2RVVU0PQR": {
   "state": "ended",
   "startTime": "2026-12-04T07:00:00.000Z",
@@ -230,6 +235,13 @@
   "state": "ended",
   "startTime": "2026-12-04T07:00:00.000Z",
   "endTime": "2026-12-07T07:00:00.000Z",
+  "members": [],
+  "last": null
+ },
+ "#9JP888QL": {
+  "state": "ended",
+  "startTime": "2026-12-11T07:00:00.000Z",
+  "endTime": "2026-12-14T07:00:00.000Z",
   "members": [],
   "last": null
  },

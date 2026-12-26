@@ -1,4 +1,28 @@
 {
+ "#2JL02Y00L": {
+  "state": "private",
+  "last": null
+ },
+ "#2G0Q00Y8Y": {
+  "state": "notInWar",
+  "last": {
+   "state": "warEnded",
+   "missing": true,
+   "type": "regular",
+   "teamSize": 5,
+   "attacksPerMember": 2,
+   "endTime": "2026-10-31T10:06:11.000Z",
+   "stars": 15,
+   "destruction": 100,
+   "attacksUsed": 8,
+   "opponent": {
+    "tag": "#J0UV0CQU",
+    "name": "GOD OF WARS",
+    "stars": 12,
+    "destruction": 88.4
+   }
+  }
+ },
  "#2GRCVJQ2C": {
   "state": "preparation",
   "type": "regular",
@@ -485,30 +509,6 @@
    ]
   }
  },
- "#2G0Q00Y8Y": {
-  "state": "notInWar",
-  "last": {
-   "state": "warEnded",
-   "missing": true,
-   "type": "regular",
-   "teamSize": 5,
-   "attacksPerMember": 2,
-   "endTime": "2026-10-31T10:06:11.000Z",
-   "stars": 15,
-   "destruction": 100,
-   "attacksUsed": 8,
-   "opponent": {
-    "tag": "#J0UV0CQU",
-    "name": "GOD OF WARS",
-    "stars": 12,
-    "destruction": 88.4
-   }
-  }
- },
- "#2JL02Y00L": {
-  "state": "private",
-  "last": null
- },
  "#2JQUQ2CPL": {
   "state": "inWar",
   "type": "regular",
@@ -516,13 +516,13 @@
   "attacksPerMember": 2,
   "startTime": "2026-12-26T07:34:00.000Z",
   "endTime": "2026-12-27T07:34:00.000Z",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 15,
+  "destruction": 16.666666,
   "opponent": {
    "tag": "#9CQG92LP",
    "name": "Dr. PeeJerGer",
-   "stars": 3,
-   "destruction": 3.3333333
+   "stars": 17,
+   "destruction": 19.666666
   },
   "members": [
    {
@@ -602,9 +602,9 @@
     "name": "은지최고",
     "th": 19,
     "pos": 9,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 1,
+    "stars": 3,
+    "three": 1
    },
    {
     "tag": "#UVL2GJ89",
@@ -710,9 +710,9 @@
     "name": "온타임피트니스",
     "th": 18,
     "pos": 21,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#R00RC802P",
@@ -782,9 +782,9 @@
     "name": "또히공주",
     "th": 15,
     "pos": 29,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#R282YVGRJ",
@@ -1084,6 +1084,10 @@
     }
    ]
   }
+ },
+ "#2RVVU0PQR": {
+  "state": "notInWar",
+  "last": null
  },
  "#9JP888QL": {
   "state": "notInWar",
@@ -1426,30 +1430,6 @@
    ]
   }
  },
- "#2G9LQG029": {
-  "state": "notInWar",
-  "last": {
-   "state": "warEnded",
-   "missing": true,
-   "type": "regular",
-   "teamSize": 10,
-   "attacksPerMember": 2,
-   "endTime": "2024-12-09T11:24:56.000Z",
-   "stars": 30,
-   "destruction": 100,
-   "attacksUsed": 16,
-   "opponent": {
-    "tag": "#2LRJPCP2J",
-    "name": "淵澄×川流",
-    "stars": 30,
-    "destruction": 100
-   }
-  }
- },
- "#2RVVU0PQR": {
-  "state": "notInWar",
-  "last": null
- },
  "#2R8G098CP": {
   "state": "preparation",
   "type": "regular",
@@ -1754,6 +1734,26 @@
      "three": 0
     }
    ]
+  }
+ },
+ "#2G9LQG029": {
+  "state": "notInWar",
+  "last": {
+   "state": "warEnded",
+   "missing": true,
+   "type": "regular",
+   "teamSize": 10,
+   "attacksPerMember": 2,
+   "endTime": "2024-12-09T11:24:56.000Z",
+   "stars": 30,
+   "destruction": 100,
+   "attacksUsed": 16,
+   "opponent": {
+    "tag": "#2LRJPCP2J",
+    "name": "淵澄×川流",
+    "stars": 30,
+    "destruction": 100
+   }
   }
  }
 }
