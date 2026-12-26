@@ -125,7 +125,7 @@
   "exp": 251,
   "trophies": 0,
   "donations": 4066,
-  "received": 8931,
+  "received": 9024,
   "warPreference": "in",
   "heroes": [
    {
@@ -435,9 +435,9 @@
   "role": "admin",
   "th": 19,
   "exp": 252,
-  "trophies": 471,
-  "donations": 9487,
-  "received": 3665,
+  "trophies": 511,
+  "donations": 9585,
+  "received": 3759,
   "warPreference": "in",
   "heroes": [
    {
@@ -645,7 +645,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 66
+    "level": 67
    },
    {
     "name": "Royal Champion",
@@ -1020,9 +1020,9 @@
   "role": "admin",
   "th": 19,
   "exp": 230,
-  "trophies": 815,
+  "trophies": 828,
   "donations": 3392,
-  "received": 4193,
+  "received": 4254,
   "warPreference": "in",
   "heroes": [
    {
@@ -1334,7 +1334,7 @@
   "exp": 251,
   "trophies": 786,
   "donations": 9046,
-  "received": 5281,
+  "received": 5286,
   "warPreference": "in",
   "heroes": [
    {
@@ -1527,7 +1527,7 @@
   "role": "member",
   "th": 19,
   "exp": 206,
-  "trophies": 865,
+  "trophies": 877,
   "donations": 3638,
   "received": 3296,
   "warPreference": "in",
@@ -1683,7 +1683,7 @@
   "role": "admin",
   "th": 19,
   "exp": 250,
-  "trophies": 1095,
+  "trophies": 1119,
   "donations": 2929,
   "received": 4685,
   "warPreference": "in",
@@ -2346,7 +2346,7 @@
   "role": "admin",
   "th": 18,
   "exp": 205,
-  "trophies": 628,
+  "trophies": 647,
   "donations": 1477,
   "received": 178,
   "warPreference": "out",
@@ -2425,7 +2425,7 @@
   "th": 18,
   "exp": 241,
   "trophies": 590,
-  "donations": 2417,
+  "donations": 2511,
   "received": 3558,
   "warPreference": "in",
   "heroes": [
@@ -2435,7 +2435,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 106
+    "level": 107
    },
    {
     "name": "Grand Warden",
@@ -2932,7 +2932,7 @@
   "th": 17,
   "exp": 189,
   "trophies": 206,
-  "donations": 695,
+  "donations": 756,
   "received": 1041,
   "warPreference": "in",
   "heroes": [
@@ -3936,6 +3936,10 @@
    {
     "name": "Archer Queen",
     "level": 5
+   },
+   {
+    "name": "Minion Prince",
+    "level": 1
    }
   ],
   "firstSeen": "2026-12-26T10:40:29.014Z"
