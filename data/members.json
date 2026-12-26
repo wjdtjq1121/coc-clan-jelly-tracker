@@ -86,7 +86,7 @@
   "exp": 254,
   "trophies": 369,
   "donations": 2715,
-  "received": 4475,
+  "received": 4539,
   "warPreference": "in",
   "heroes": [
    {
@@ -124,8 +124,8 @@
   "th": 19,
   "exp": 251,
   "trophies": 0,
-  "donations": 3953,
-  "received": 8465,
+  "donations": 4010,
+  "received": 8745,
   "warPreference": "in",
   "heroes": [
    {
@@ -241,7 +241,7 @@
   "th": 19,
   "exp": 217,
   "trophies": 233,
-  "donations": 1045,
+  "donations": 1109,
   "received": 1687,
   "warPreference": "in",
   "heroes": [
@@ -1060,7 +1060,7 @@
   "th": 19,
   "exp": 139,
   "trophies": 0,
-  "donations": 2925,
+  "donations": 2944,
   "received": 1298,
   "warPreference": "in",
   "heroes": [
@@ -1099,7 +1099,7 @@
   "th": 19,
   "exp": 157,
   "trophies": 581,
-  "donations": 2190,
+  "donations": 2284,
   "received": 10175,
   "warPreference": "in",
   "heroes": [
@@ -1139,7 +1139,7 @@
   "exp": 137,
   "trophies": 512,
   "donations": 1939,
-  "received": 10135,
+  "received": 10229,
   "warPreference": "in",
   "heroes": [
    {
@@ -1217,7 +1217,7 @@
   "exp": 234,
   "trophies": 347,
   "donations": 2172,
-  "received": 1391,
+  "received": 1410,
   "warPreference": "in",
   "heroes": [
    {
@@ -1333,8 +1333,8 @@
   "th": 19,
   "exp": 251,
   "trophies": 773,
-  "donations": 8839,
-  "received": 5098,
+  "donations": 8947,
+  "received": 5192,
   "warPreference": "in",
   "heroes": [
    {
@@ -1450,8 +1450,8 @@
   "th": 19,
   "exp": 253,
   "trophies": 1131,
-  "donations": 18692,
-  "received": 8504,
+  "donations": 18790,
+  "received": 8506,
   "warPreference": "in",
   "heroes": [
    {
@@ -1794,13 +1794,52 @@
   "firstSeen": null
  },
  {
+  "tag": "#LPUVG8UCQ",
+  "name": "ミ PURGE 彡",
+  "clanTag": "#2JL02Y00L",
+  "role": "member",
+  "th": 19,
+  "exp": 179,
+  "trophies": 560,
+  "donations": 0,
+  "received": 0,
+  "warPreference": "out",
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 106
+   },
+   {
+    "name": "Archer Queen",
+    "level": 110
+   },
+   {
+    "name": "Grand Warden",
+    "level": 85
+   },
+   {
+    "name": "Royal Champion",
+    "level": 55
+   },
+   {
+    "name": "Minion Prince",
+    "level": 76
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 22
+   }
+  ],
+  "firstSeen": "2026-12-26T14:40:19.702Z"
+ },
+ {
   "tag": "#LLUYVQ08P",
   "name": "CubanaDouble",
   "clanTag": "#2JQUQ2CPL",
   "role": "admin",
   "th": 18,
   "exp": 234,
-  "trophies": 207,
+  "trophies": 236,
   "donations": 2259,
   "received": 2242,
   "warPreference": "in",
@@ -2190,7 +2229,7 @@
   "role": "admin",
   "th": 18,
   "exp": 205,
-  "trophies": 610,
+  "trophies": 642,
   "donations": 2748,
   "received": 4516,
   "warPreference": "in",
@@ -2308,7 +2347,7 @@
   "th": 18,
   "exp": 201,
   "trophies": 682,
-  "donations": 2337,
+  "donations": 2447,
   "received": 1442,
   "warPreference": "in",
   "heroes": [
@@ -2424,7 +2463,7 @@
   "role": "admin",
   "th": 18,
   "exp": 241,
-  "trophies": 561,
+  "trophies": 590,
   "donations": 2417,
   "received": 3558,
   "warPreference": "in",
@@ -2552,7 +2591,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 95
+    "level": 96
    },
    {
     "name": "Grand Warden",
@@ -3205,7 +3244,7 @@
   "th": 16,
   "exp": 183,
   "trophies": 449,
-  "donations": 780,
+  "donations": 783,
   "received": 3506,
   "warPreference": "in",
   "heroes": [
@@ -3492,7 +3531,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 49
+    "level": 50
    },
    {
     "name": "Royal Champion",
