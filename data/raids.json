@@ -11,79 +11,6 @@
    "members": []
   }
  },
- "#2GRCVJQ2C": {
-  "state": "ongoing",
-  "startTime": "2026-12-25T07:00:00.000Z",
-  "endTime": "2026-12-28T07:00:00.000Z",
-  "members": [
-   {
-    "tag": "#Q8922PC0J",
-    "name": "츤데레 아재",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#QUCYCCQ00",
-    "name": "권기백",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#VRQ88VV2",
-    "name": "피순대",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#8PQ2C020C",
-    "name": "ＴＲＵＳＴ",
-    "attacks": 5,
-    "limit": 6
-   },
-   {
-    "tag": "#VRJ2G20V",
-    "name": "츠바오",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#GJUQCQ2J8",
-    "name": "공든탑v2",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#L290QYR2Q",
-    "name": "우라공",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#GRPCV0JVL",
-    "name": "공든탑",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#GVP29YP8L",
-    "name": "공든탑v3",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#GJQY0CJU9",
-    "name": "승진",
-    "attacks": 6,
-    "limit": 6
-   }
-  ],
-  "last": {
-   "state": "ended",
-   "startTime": "2026-12-18T07:00:00.000Z",
-   "endTime": "2026-12-21T07:00:00.000Z",
-   "members": []
-  }
- },
  "#2G0Q00Y8Y": {
   "state": "ended",
   "startTime": "2026-12-18T07:00:00.000Z",
@@ -157,6 +84,12 @@
     "limit": 6
    },
    {
+    "tag": "#QPV2QLJUV",
+    "name": "gunwxx",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
     "tag": "#290GQU0V2",
     "name": "니니니",
     "attacks": 6,
@@ -165,6 +98,79 @@
    {
     "tag": "#GYGG2L0GR",
     "name": "런던",
+    "attacks": 6,
+    "limit": 6
+   }
+  ],
+  "last": {
+   "state": "ended",
+   "startTime": "2026-12-18T07:00:00.000Z",
+   "endTime": "2026-12-21T07:00:00.000Z",
+   "members": []
+  }
+ },
+ "#2GRCVJQ2C": {
+  "state": "ongoing",
+  "startTime": "2026-12-25T07:00:00.000Z",
+  "endTime": "2026-12-28T07:00:00.000Z",
+  "members": [
+   {
+    "tag": "#Q8922PC0J",
+    "name": "츤데레 아재",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#QUCYCCQ00",
+    "name": "권기백",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#VRQ88VV2",
+    "name": "피순대",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#8PQ2C020C",
+    "name": "ＴＲＵＳＴ",
+    "attacks": 5,
+    "limit": 6
+   },
+   {
+    "tag": "#VRJ2G20V",
+    "name": "츠바오",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GJUQCQ2J8",
+    "name": "공든탑v2",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#L290QYR2Q",
+    "name": "우라공",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GRPCV0JVL",
+    "name": "공든탑",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GVP29YP8L",
+    "name": "공든탑v3",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GJQY0CJU9",
+    "name": "승진",
     "attacks": 6,
     "limit": 6
    }
@@ -212,6 +218,12 @@
     "tag": "#QV9U9Q08V",
     "name": "장밀크",
     "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#YCGCUUC9U",
+    "name": "Daniel",
+    "attacks": 5,
     "limit": 6
    }
   ],
