@@ -942,7 +942,7 @@
   "role": "admin",
   "th": 19,
   "exp": 243,
-  "trophies": 1057,
+  "trophies": 1068,
   "donations": 4049,
   "received": 5525,
   "warPreference": "out",
@@ -1683,7 +1683,7 @@
   "role": "admin",
   "th": 19,
   "exp": 250,
-  "trophies": 1119,
+  "trophies": 1131,
   "donations": 2929,
   "received": 4685,
   "warPreference": "in",
@@ -2061,7 +2061,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 22
+    "level": 23
    }
   ],
   "firstSeen": null
