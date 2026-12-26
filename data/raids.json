@@ -1,10 +1,28 @@
 {
- "#2G0Q00Y8Y": {
-  "state": "ended",
-  "startTime": "2026-12-18T07:00:00.000Z",
-  "endTime": "2026-12-21T07:00:00.000Z",
-  "members": [],
-  "last": null
+ "#2JL02Y00L": {
+  "state": "ongoing",
+  "startTime": "2026-12-25T07:00:00.000Z",
+  "endTime": "2026-12-28T07:00:00.000Z",
+  "members": [
+   {
+    "tag": "#2GPVGJ8GQ",
+    "name": "ミ GYOSU 彡",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#L9U80VVQ",
+    "name": "ミ SANTA 彡",
+    "attacks": 6,
+    "limit": 6
+   }
+  ],
+  "last": {
+   "state": "ended",
+   "startTime": "2026-12-18T07:00:00.000Z",
+   "endTime": "2026-12-21T07:00:00.000Z",
+   "members": []
+  }
  },
  "#2GRCVJQ2C": {
   "state": "ongoing",
@@ -91,30 +109,12 @@
    "members": []
   }
  },
- "#2JL02Y00L": {
-  "state": "ongoing",
-  "startTime": "2026-12-25T07:00:00.000Z",
-  "endTime": "2026-12-28T07:00:00.000Z",
-  "members": [
-   {
-    "tag": "#2GPVGJ8GQ",
-    "name": "ミ GYOSU 彡",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#L9U80VVQ",
-    "name": "ミ SANTA 彡",
-    "attacks": 6,
-    "limit": 6
-   }
-  ],
-  "last": {
-   "state": "ended",
-   "startTime": "2026-12-18T07:00:00.000Z",
-   "endTime": "2026-12-21T07:00:00.000Z",
-   "members": []
-  }
+ "#2G0Q00Y8Y": {
+  "state": "ended",
+  "startTime": "2026-12-18T07:00:00.000Z",
+  "endTime": "2026-12-21T07:00:00.000Z",
+  "members": [],
+  "last": null
  },
  "#2JQUQ2CPL": {
   "state": "ongoing",
@@ -137,6 +137,12 @@
     "tag": "#QJCL88YCC",
     "name": "kfc",
     "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#L99YG0CQ",
+    "name": "wooksama",
+    "attacks": 1,
     "limit": 6
    },
    {
@@ -244,20 +250,6 @@
   "members": [],
   "last": null
  },
- "#9JP888QL": {
-  "state": "ended",
-  "startTime": "2026-12-11T07:00:00.000Z",
-  "endTime": "2026-12-14T07:00:00.000Z",
-  "members": [],
-  "last": null
- },
- "#2G9LQG029": {
-  "state": "ended",
-  "startTime": "2026-12-04T07:00:00.000Z",
-  "endTime": "2026-12-07T07:00:00.000Z",
-  "members": [],
-  "last": null
- },
  "#2R8G098CP": {
   "state": "ongoing",
   "startTime": "2026-12-25T07:00:00.000Z",
@@ -266,6 +258,12 @@
    {
     "tag": "#QJYLLR9QC",
     "name": "마파두부",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#UJRJC0P2",
+    "name": "찐찐대장님",
     "attacks": 6,
     "limit": 6
    },
@@ -280,6 +278,18 @@
     "name": "Daniel",
     "attacks": 6,
     "limit": 6
+   },
+   {
+    "tag": "#YYVU280R",
+    "name": "홍이1호",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#2CQUVY00V",
+    "name": "홍이2호",
+    "attacks": 6,
+    "limit": 6
    }
   ],
   "last": {
@@ -288,5 +298,19 @@
    "endTime": "2026-12-21T07:00:00.000Z",
    "members": []
   }
+ },
+ "#9JP888QL": {
+  "state": "ended",
+  "startTime": "2026-12-11T07:00:00.000Z",
+  "endTime": "2026-12-14T07:00:00.000Z",
+  "members": [],
+  "last": null
+ },
+ "#2G9LQG029": {
+  "state": "ended",
+  "startTime": "2026-12-04T07:00:00.000Z",
+  "endTime": "2026-12-07T07:00:00.000Z",
+  "members": [],
+  "last": null
  }
 }

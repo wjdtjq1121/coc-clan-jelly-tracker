@@ -280,8 +280,8 @@
   "th": 19,
   "exp": 233,
   "trophies": 1035,
-  "donations": 10431,
-  "received": 6911,
+  "donations": 10647,
+  "received": 6971,
   "warPreference": "in",
   "heroes": [
    {
@@ -358,7 +358,7 @@
   "th": 19,
   "exp": 244,
   "trophies": 592,
-  "donations": 1177,
+  "donations": 1353,
   "received": 1152,
   "warPreference": "in",
   "heroes": [
@@ -1099,8 +1099,8 @@
   "th": 19,
   "exp": 157,
   "trophies": 581,
-  "donations": 2182,
-  "received": 9988,
+  "donations": 2190,
+  "received": 10175,
   "warPreference": "in",
   "heroes": [
    {
@@ -1138,8 +1138,8 @@
   "th": 19,
   "exp": 137,
   "trophies": 512,
-  "donations": 1931,
-  "received": 10044,
+  "donations": 1939,
+  "received": 10135,
   "warPreference": "in",
   "heroes": [
    {
@@ -1176,7 +1176,7 @@
   "role": "admin",
   "th": 19,
   "exp": 225,
-  "trophies": 357,
+  "trophies": 375,
   "donations": 2815,
   "received": 3736,
   "warPreference": "in",
@@ -1450,8 +1450,8 @@
   "th": 19,
   "exp": 253,
   "trophies": 1131,
-  "donations": 18473,
-  "received": 8320,
+  "donations": 18687,
+  "received": 8504,
   "warPreference": "in",
   "heroes": [
    {
@@ -1684,7 +1684,7 @@
   "th": 19,
   "exp": 250,
   "trophies": 1095,
-  "donations": 2843,
+  "donations": 2929,
   "received": 4622,
   "warPreference": "in",
   "heroes": [
@@ -1723,7 +1723,7 @@
   "th": 19,
   "exp": 270,
   "trophies": 0,
-  "donations": 156,
+  "donations": 228,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1841,7 +1841,7 @@
   "exp": 225,
   "trophies": 689,
   "donations": 6888,
-  "received": 6102,
+  "received": 6278,
   "warPreference": "in",
   "heroes": [
    {
@@ -1996,8 +1996,8 @@
   "th": 18,
   "exp": 176,
   "trophies": 514,
-  "donations": 2010,
-  "received": 7321,
+  "donations": 2059,
+  "received": 7496,
   "warPreference": "in",
   "heroes": [
    {
@@ -2229,7 +2229,7 @@
   "role": "member",
   "th": 18,
   "exp": 201,
-  "trophies": 302,
+  "trophies": 317,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -2308,7 +2308,7 @@
   "th": 18,
   "exp": 200,
   "trophies": 682,
-  "donations": 2233,
+  "donations": 2315,
   "received": 1442,
   "warPreference": "in",
   "heroes": [
@@ -2387,7 +2387,7 @@
   "exp": 186,
   "trophies": 361,
   "donations": 2163,
-  "received": 3734,
+  "received": 3823,
   "warPreference": "in",
   "heroes": [
    {
@@ -2893,7 +2893,7 @@
   "th": 17,
   "exp": 214,
   "trophies": 493,
-  "donations": 966,
+  "donations": 1026,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -3204,14 +3204,14 @@
   "role": "admin",
   "th": 16,
   "exp": 183,
-  "trophies": 424,
+  "trophies": 449,
   "donations": 780,
   "received": 3506,
   "warPreference": "in",
   "heroes": [
    {
     "name": "Barbarian King",
-    "level": 93
+    "level": 94
    },
    {
     "name": "Archer Queen",
@@ -3517,7 +3517,7 @@
   "th": 15,
   "exp": 115,
   "trophies": 501,
-  "donations": 1180,
+  "donations": 1243,
   "received": 2509,
   "warPreference": "in",
   "heroes": [
@@ -3841,7 +3841,7 @@
   "exp": 94,
   "trophies": 0,
   "donations": 9,
-  "received": 753,
+  "received": 825,
   "warPreference": "in",
   "heroes": [
    {
