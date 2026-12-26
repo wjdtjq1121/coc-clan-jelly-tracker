@@ -124,7 +124,7 @@
   "th": 19,
   "exp": 251,
   "trophies": 0,
-  "donations": 3931,
+  "donations": 3953,
   "received": 8371,
   "warPreference": "in",
   "heroes": [
@@ -435,9 +435,9 @@
   "role": "admin",
   "th": 19,
   "exp": 252,
-  "trophies": 392,
-  "donations": 9209,
-  "received": 3511,
+  "trophies": 421,
+  "donations": 9487,
+  "received": 3665,
   "warPreference": "in",
   "heroes": [
    {
@@ -1019,10 +1019,10 @@
   "clanTag": "#2JQUQ2CPL",
   "role": "admin",
   "th": 19,
-  "exp": 229,
-  "trophies": 247,
-  "donations": 3025,
-  "received": 2997,
+  "exp": 230,
+  "trophies": 607,
+  "donations": 3119,
+  "received": 3641,
   "warPreference": "in",
   "heroes": [
    {
@@ -1121,7 +1121,7 @@
    },
    {
     "name": "Minion Prince",
-    "level": 80
+    "level": 81
    },
    {
     "name": "Dragon Duke",
@@ -1333,7 +1333,7 @@
   "th": 19,
   "exp": 251,
   "trophies": 746,
-  "donations": 8470,
+  "donations": 8530,
   "received": 4882,
   "warPreference": "in",
   "heroes": [
@@ -1343,7 +1343,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 106
+    "level": 107
    },
    {
     "name": "Grand Warden",
@@ -1450,7 +1450,7 @@
   "th": 19,
   "exp": 253,
   "trophies": 1106,
-  "donations": 17860,
+  "donations": 18146,
   "received": 8320,
   "warPreference": "in",
   "heroes": [
@@ -1645,7 +1645,7 @@
   "th": 19,
   "exp": 165,
   "trophies": 255,
-  "donations": 4613,
+  "donations": 4671,
   "received": 5774,
   "warPreference": "in",
   "heroes": [
@@ -2385,7 +2385,7 @@
   "role": "admin",
   "th": 18,
   "exp": 186,
-  "trophies": 346,
+  "trophies": 361,
   "donations": 2163,
   "received": 3645,
   "warPreference": "in",
@@ -3858,7 +3858,7 @@
    },
    {
     "name": "Minion Prince",
-    "level": 26
+    "level": 27
    }
   ],
   "firstSeen": null

@@ -1,4 +1,23 @@
 {
+ "#2G0Q00Y8Y": {
+  "state": "ended",
+  "startTime": "2026-12-18T07:00:00.000Z",
+  "endTime": "2026-12-21T07:00:00.000Z",
+  "members": [],
+  "last": null
+ },
+ "#2JL02Y00L": {
+  "state": "ongoing",
+  "startTime": "2026-12-25T07:00:00.000Z",
+  "endTime": "2026-12-28T07:00:00.000Z",
+  "members": [],
+  "last": {
+   "state": "ended",
+   "startTime": "2026-12-18T07:00:00.000Z",
+   "endTime": "2026-12-21T07:00:00.000Z",
+   "members": []
+  }
+ },
  "#2GRCVJQ2C": {
   "state": "ongoing",
   "startTime": "2026-12-25T07:00:00.000Z",
@@ -53,6 +72,12 @@
     "limit": 6
    },
    {
+    "tag": "#GVP29YP8L",
+    "name": "공든탑v3",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
     "tag": "#GJQY0CJU9",
     "name": "승진",
     "attacks": 6,
@@ -65,25 +90,6 @@
    "endTime": "2026-12-21T07:00:00.000Z",
    "members": []
   }
- },
- "#2JL02Y00L": {
-  "state": "ongoing",
-  "startTime": "2026-12-25T07:00:00.000Z",
-  "endTime": "2026-12-28T07:00:00.000Z",
-  "members": [],
-  "last": {
-   "state": "ended",
-   "startTime": "2026-12-18T07:00:00.000Z",
-   "endTime": "2026-12-21T07:00:00.000Z",
-   "members": []
-  }
- },
- "#2G0Q00Y8Y": {
-  "state": "ended",
-  "startTime": "2026-12-18T07:00:00.000Z",
-  "endTime": "2026-12-21T07:00:00.000Z",
-  "members": [],
-  "last": null
  },
  "#2JQUQ2CPL": {
   "state": "ongoing",
@@ -135,7 +141,13 @@
    {
     "tag": "#9J2JQUGP",
     "name": "졸렬BoY",
-    "attacks": 3,
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#R282YVGRJ",
+    "name": "또히낭군",
+    "attacks": 6,
     "limit": 6
    },
    {
@@ -181,6 +193,12 @@
    {
     "tag": "#QJYLLR9QC",
     "name": "마파두부",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#QV9U9Q08V",
+    "name": "장밀크",
     "attacks": 6,
     "limit": 6
    }
