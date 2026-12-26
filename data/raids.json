@@ -11,85 +11,6 @@
    "members": []
   }
  },
- "#2JQUQ2CPL": {
-  "state": "ongoing",
-  "startTime": "2026-12-25T07:00:00.000Z",
-  "endTime": "2026-12-28T07:00:00.000Z",
-  "members": [
-   {
-    "tag": "#QJCL88YCC",
-    "name": "kfc",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#20U9800YC",
-    "name": "온타임피트니스",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#YVRQQQGJV",
-    "name": "강생구",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#PCPC8PU8",
-    "name": "에드가",
-    "attacks": 4,
-    "limit": 6
-   },
-   {
-    "tag": "#R0U29JUUY",
-    "name": "런던지원계정",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#QYJ2QPLL8",
-    "name": "출발천씨팀",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#CGV0YL22",
-    "name": "Bisu",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#9J2JQUGP",
-    "name": "졸렬BoY",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#R282YVGRJ",
-    "name": "또히낭군",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#290GQU0V2",
-    "name": "니니니",
-    "attacks": 3,
-    "limit": 6
-   },
-   {
-    "tag": "#GYGG2L0GR",
-    "name": "런던",
-    "attacks": 6,
-    "limit": 6
-   }
-  ],
-  "last": {
-   "state": "ended",
-   "startTime": "2026-12-18T07:00:00.000Z",
-   "endTime": "2026-12-21T07:00:00.000Z",
-   "members": []
-  }
- },
  "#2GRCVJQ2C": {
   "state": "ongoing",
   "startTime": "2026-12-25T07:00:00.000Z",
@@ -170,14 +91,99 @@
   "members": [],
   "last": null
  },
- "#2G9LQG029": {
+ "#2JQUQ2CPL": {
+  "state": "ongoing",
+  "startTime": "2026-12-25T07:00:00.000Z",
+  "endTime": "2026-12-28T07:00:00.000Z",
+  "members": [
+   {
+    "tag": "#QJCL88YCC",
+    "name": "kfc",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#20U9800YC",
+    "name": "온타임피트니스",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#YVRQQQGJV",
+    "name": "강생구",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GUUJCUV28",
+    "name": "또히공주",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#PCPC8PU8",
+    "name": "에드가",
+    "attacks": 4,
+    "limit": 6
+   },
+   {
+    "tag": "#R0U29JUUY",
+    "name": "런던지원계정",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#QYJ2QPLL8",
+    "name": "출발천씨팀",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#CGV0YL22",
+    "name": "Bisu",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#9J2JQUGP",
+    "name": "졸렬BoY",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#R282YVGRJ",
+    "name": "또히낭군",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#290GQU0V2",
+    "name": "니니니",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GYGG2L0GR",
+    "name": "런던",
+    "attacks": 6,
+    "limit": 6
+   }
+  ],
+  "last": {
+   "state": "ended",
+   "startTime": "2026-12-18T07:00:00.000Z",
+   "endTime": "2026-12-21T07:00:00.000Z",
+   "members": []
+  }
+ },
+ "#2RVVU0PQR": {
   "state": "ended",
   "startTime": "2026-12-04T07:00:00.000Z",
   "endTime": "2026-12-07T07:00:00.000Z",
   "members": [],
   "last": null
  },
- "#2RVVU0PQR": {
+ "#2G9LQG029": {
   "state": "ended",
   "startTime": "2026-12-04T07:00:00.000Z",
   "endTime": "2026-12-07T07:00:00.000Z",
