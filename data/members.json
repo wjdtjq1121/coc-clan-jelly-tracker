@@ -150,7 +150,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 25
+    "level": 26
    }
   ],
   "firstSeen": null
@@ -164,7 +164,7 @@
   "exp": 219,
   "trophies": 784,
   "donations": 258,
-  "received": 90,
+  "received": 94,
   "warPreference": "in",
   "heroes": [
    {
@@ -279,7 +279,7 @@
   "role": "admin",
   "th": 19,
   "exp": 233,
-  "trophies": 1061,
+  "trophies": 1078,
   "donations": 11623,
   "received": 7218,
   "warPreference": "in",
@@ -435,9 +435,9 @@
   "role": "admin",
   "th": 19,
   "exp": 252,
-  "trophies": 612,
+  "trophies": 636,
   "donations": 9587,
-  "received": 4101,
+  "received": 4195,
   "warPreference": "in",
   "heroes": [
    {
@@ -943,7 +943,7 @@
   "th": 19,
   "exp": 243,
   "trophies": 1068,
-  "donations": 4114,
+  "donations": 4208,
   "received": 5525,
   "warPreference": "out",
   "heroes": [
@@ -1293,7 +1293,7 @@
   "role": "admin",
   "th": 19,
   "exp": 222,
-  "trophies": 851,
+  "trophies": 871,
   "donations": 1709,
   "received": 1667,
   "warPreference": "in",
@@ -1371,8 +1371,8 @@
   "role": "admin",
   "th": 19,
   "exp": 242,
-  "trophies": 871,
-  "donations": 2426,
+  "trophies": 911,
+  "donations": 2430,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1449,7 +1449,7 @@
   "role": "coLeader",
   "th": 19,
   "exp": 253,
-  "trophies": 1131,
+  "trophies": 1140,
   "donations": 19653,
   "received": 8510,
   "warPreference": "in",
@@ -1683,7 +1683,7 @@
   "role": "admin",
   "th": 19,
   "exp": 250,
-  "trophies": 1131,
+  "trophies": 1146,
   "donations": 2929,
   "received": 4685,
   "warPreference": "in",
@@ -2424,7 +2424,7 @@
   "role": "admin",
   "th": 18,
   "exp": 241,
-  "trophies": 590,
+  "trophies": 600,
   "donations": 2541,
   "received": 3647,
   "warPreference": "in",
@@ -2439,7 +2439,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 79
+    "level": 80
    },
    {
     "name": "Royal Champion",
@@ -3048,7 +3048,7 @@
   "role": "admin",
   "th": 16,
   "exp": 149,
-  "trophies": 514,
+  "trophies": 542,
   "donations": 64,
   "received": 0,
   "warPreference": "in",
@@ -3282,7 +3282,7 @@
   "role": "admin",
   "th": 15,
   "exp": 195,
-  "trophies": 195,
+  "trophies": 211,
   "donations": 2094,
   "received": 460,
   "warPreference": "out",
@@ -3938,6 +3938,20 @@
   "firstSeen": null
  },
  {
+  "tag": "#RP9CLUGUQ",
+  "name": "니쿠",
+  "clanTag": "#2JQUQ2CPL",
+  "role": "leader",
+  "th": 4,
+  "exp": 6,
+  "trophies": 0,
+  "donations": 0,
+  "received": 10,
+  "warPreference": "in",
+  "heroes": [],
+  "firstSeen": "2026-12-13T23:41:58.825Z"
+ },
+ {
   "tag": "#RL8PC09Y0",
   "name": "쥬디",
   "clanTag": "#2GRCVJQ2C",
@@ -3955,20 +3969,6 @@
    }
   ],
   "firstSeen": null
- },
- {
-  "tag": "#RP9CLUGUQ",
-  "name": "니쿠",
-  "clanTag": "#2JQUQ2CPL",
-  "role": "leader",
-  "th": 3,
-  "exp": 6,
-  "trophies": 0,
-  "donations": 0,
-  "received": 10,
-  "warPreference": "in",
-  "heroes": [],
-  "firstSeen": "2026-12-13T23:41:58.825Z"
  },
  {
   "tag": "#GU8G898UU",
