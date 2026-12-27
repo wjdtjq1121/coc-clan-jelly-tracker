@@ -4,7 +4,7 @@
   "last": null
  },
  "#2JQUQ2CPL": {
-  "state": "inWar",
+  "state": "warEnded",
   "type": "regular",
   "teamSize": 30,
   "attacksPerMember": 2,
@@ -15,8 +15,8 @@
   "opponent": {
    "tag": "#9CQG92LP",
    "name": "Dr. PeeJerGer",
-   "stars": 86,
-   "destruction": 98.833336
+   "stars": 89,
+   "destruction": 99.5
   },
   "members": [
    {
@@ -290,6 +290,7 @@
     "three": 2
    }
   ],
+  "snapshotAt": "2026-12-27T07:36:03.057Z",
   "last": {
    "state": "warEnded",
    "type": "regular",
