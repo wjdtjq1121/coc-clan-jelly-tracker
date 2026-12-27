@@ -513,7 +513,7 @@
   "role": "admin",
   "th": 19,
   "exp": 224,
-  "trophies": 567,
+  "trophies": 576,
   "donations": 685,
   "received": 0,
   "warPreference": "in",
@@ -1527,7 +1527,7 @@
   "role": "member",
   "th": 19,
   "exp": 206,
-  "trophies": 1109,
+  "trophies": 1129,
   "donations": 593,
   "received": 0,
   "warPreference": "in",
@@ -2599,7 +2599,7 @@
    },
    {
     "name": "Royal Champion",
-    "level": 29
+    "level": 30
    },
    {
     "name": "Minion Prince",
@@ -3102,7 +3102,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 66
+    "level": 67
    },
    {
     "name": "Royal Champion",
