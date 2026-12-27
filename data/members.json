@@ -202,7 +202,7 @@
   "th": 19,
   "exp": 227,
   "trophies": 808,
-  "donations": 808,
+  "donations": 813,
   "received": 238,
   "warPreference": "in",
   "heroes": [
@@ -475,8 +475,8 @@
   "th": 19,
   "exp": 232,
   "trophies": 0,
-  "donations": 6405,
-  "received": 3641,
+  "donations": 6523,
+  "received": 3705,
   "warPreference": "in",
   "heroes": [
    {
@@ -669,7 +669,7 @@
   "role": "admin",
   "th": 19,
   "exp": 232,
-  "trophies": 343,
+  "trophies": 383,
   "donations": 252,
   "received": 865,
   "warPreference": "in",
@@ -1022,7 +1022,7 @@
   "exp": 230,
   "trophies": 828,
   "donations": 3407,
-  "received": 4342,
+  "received": 4465,
   "warPreference": "in",
   "heroes": [
    {
@@ -1450,7 +1450,7 @@
   "th": 19,
   "exp": 253,
   "trophies": 1131,
-  "donations": 19045,
+  "donations": 19049,
   "received": 8508,
   "warPreference": "in",
   "heroes": [
@@ -1644,7 +1644,7 @@
   "role": "coLeader",
   "th": 19,
   "exp": 166,
-  "trophies": 266,
+  "trophies": 286,
   "donations": 5235,
   "received": 5990,
   "warPreference": "in",
@@ -2542,7 +2542,7 @@
   "th": 18,
   "exp": 224,
   "trophies": 0,
-  "donations": 32,
+  "donations": 33,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -3125,7 +3125,7 @@
   "clanTag": "#2JQUQ2CPL",
   "role": "admin",
   "th": 16,
-  "exp": 148,
+  "exp": 149,
   "trophies": 514,
   "donations": 64,
   "received": 0,
@@ -3362,7 +3362,7 @@
   "exp": 175,
   "trophies": 557,
   "donations": 77,
-  "received": 183,
+  "received": 184,
   "warPreference": "in",
   "heroes": [
    {
@@ -3517,7 +3517,7 @@
   "th": 15,
   "exp": 115,
   "trophies": 501,
-  "donations": 1301,
+  "donations": 1361,
   "received": 2509,
   "warPreference": "in",
   "heroes": [
@@ -3896,7 +3896,7 @@
   "clanTag": "#2R8G098CP",
   "role": "admin",
   "th": 9,
-  "exp": 51,
+  "exp": 52,
   "trophies": 0,
   "donations": 0,
   "received": 0,
@@ -3935,7 +3935,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 5
+    "level": 6
    },
    {
     "name": "Minion Prince",

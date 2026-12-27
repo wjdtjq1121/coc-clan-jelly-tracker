@@ -489,26 +489,6 @@
    ]
   }
  },
- "#2G0Q00Y8Y": {
-  "state": "notInWar",
-  "last": {
-   "state": "warEnded",
-   "missing": true,
-   "type": "regular",
-   "teamSize": 5,
-   "attacksPerMember": 2,
-   "endTime": "2026-10-31T10:06:11.000Z",
-   "stars": 15,
-   "destruction": 100,
-   "attacksUsed": 8,
-   "opponent": {
-    "tag": "#J0UV0CQU",
-    "name": "GOD OF WARS",
-    "stars": 12,
-    "destruction": 88.4
-   }
-  }
- },
  "#2JQUQ2CPL": {
   "state": "inWar",
   "type": "regular",
@@ -557,9 +537,9 @@
     "name": "MOSFET",
     "th": 19,
     "pos": 4,
-    "attacks": 1,
-    "stars": 3,
-    "three": 1
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#9J2JQUGP",
@@ -611,8 +591,8 @@
     "name": "Dok2 Gonzo",
     "th": 19,
     "pos": 10,
-    "attacks": 1,
-    "stars": 2,
+    "attacks": 2,
+    "stars": 4,
     "three": 0
    },
    {
@@ -1085,9 +1065,25 @@
    ]
   }
  },
- "#2RVVU0PQR": {
+ "#2G0Q00Y8Y": {
   "state": "notInWar",
-  "last": null
+  "last": {
+   "state": "warEnded",
+   "missing": true,
+   "type": "regular",
+   "teamSize": 5,
+   "attacksPerMember": 2,
+   "endTime": "2026-10-31T10:06:11.000Z",
+   "stars": 15,
+   "destruction": 100,
+   "attacksUsed": 8,
+   "opponent": {
+    "tag": "#J0UV0CQU",
+    "name": "GOD OF WARS",
+    "stars": 12,
+    "destruction": 88.4
+   }
+  }
  },
  "#9JP888QL": {
   "state": "notInWar",
@@ -1442,8 +1438,8 @@
   "opponent": {
    "tag": "#RJVG8CYY",
    "name": "PiccoliStregoni",
-   "stars": 40,
-   "destruction": 89.333336
+   "stars": 43,
+   "destruction": 97.6
   },
   "members": [
    {
@@ -1735,6 +1731,10 @@
     }
    ]
   }
+ },
+ "#2RVVU0PQR": {
+  "state": "notInWar",
+  "last": null
  },
  "#2G9LQG029": {
   "state": "notInWar",
