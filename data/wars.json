@@ -4,7 +4,7 @@
   "last": null
  },
  "#2GRCVJQ2C": {
-  "state": "inWar",
+  "state": "warEnded",
   "type": "regular",
   "teamSize": 25,
   "attacksPerMember": 2,
@@ -245,6 +245,7 @@
     "three": 0
    }
   ],
+  "snapshotAt": "2026-12-27T10:05:41.393Z",
   "last": {
    "state": "warEnded",
    "type": "regular",
@@ -1431,7 +1432,7 @@
   }
  },
  "#2R8G098CP": {
-  "state": "inWar",
+  "state": "warEnded",
   "type": "regular",
   "teamSize": 15,
   "attacksPerMember": 2,
@@ -1582,6 +1583,7 @@
     "three": 0
    }
   ],
+  "snapshotAt": "2026-12-27T09:52:06.203Z",
   "last": {
    "state": "warEnded",
    "type": "regular",
