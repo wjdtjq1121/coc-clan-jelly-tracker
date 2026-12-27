@@ -1296,5 +1296,14 @@
   "name": "- ` 천마 바라기 ´ -",
   "clanTag": "#2JL02Y00L",
   "th": 16
+ },
+ {
+  "type": "move",
+  "at": "2026-12-27T14:10:18.738Z",
+  "tag": "#GJY2YY9VJ",
+  "name": "찰쓰",
+  "clanTag": "#2JQUQ2CPL",
+  "from": "#2GRCVJQ2C",
+  "th": 19
  }
 ]
