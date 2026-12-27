@@ -1313,5 +1313,14 @@
   "name": "ミ DEPOT 彡",
   "clanTag": "#2JL02Y00L",
   "th": 9
+ },
+ {
+  "type": "move",
+  "at": "2026-12-27T15:20:22.780Z",
+  "tag": "#GJY2YY9VJ",
+  "name": "찰쓰",
+  "clanTag": "#2GRCVJQ2C",
+  "from": "#2JQUQ2CPL",
+  "th": 19
  }
 ]

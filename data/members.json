@@ -86,7 +86,7 @@
   "exp": 254,
   "trophies": 529,
   "donations": 2898,
-  "received": 4603,
+  "received": 4663,
   "warPreference": "in",
   "heroes": [
    {
@@ -124,7 +124,7 @@
   "th": 19,
   "exp": 251,
   "trophies": 0,
-  "donations": 4351,
+  "donations": 4381,
   "received": 9209,
   "warPreference": "in",
   "heroes": [
@@ -435,9 +435,9 @@
   "role": "admin",
   "th": 19,
   "exp": 252,
-  "trophies": 543,
-  "donations": 9585,
-  "received": 3913,
+  "trophies": 612,
+  "donations": 9587,
+  "received": 4101,
   "warPreference": "in",
   "heroes": [
    {
@@ -748,7 +748,7 @@
   "th": 19,
   "exp": 222,
   "trophies": 0,
-  "donations": 11136,
+  "donations": 11195,
   "received": 6805,
   "warPreference": "in",
   "heroes": [
@@ -1021,7 +1021,7 @@
   "th": 19,
   "exp": 230,
   "trophies": 842,
-  "donations": 3824,
+  "donations": 3926,
   "received": 4465,
   "warPreference": "in",
   "heroes": [
@@ -1332,7 +1332,7 @@
   "role": "admin",
   "th": 19,
   "exp": 251,
-  "trophies": 892,
+  "trophies": 918,
   "donations": 9463,
   "received": 5744,
   "warPreference": "in",
@@ -1450,7 +1450,7 @@
   "th": 19,
   "exp": 253,
   "trophies": 1131,
-  "donations": 19589,
+  "donations": 19653,
   "received": 8510,
   "warPreference": "in",
   "heroes": [
@@ -1523,12 +1523,12 @@
  {
   "tag": "#GJY2YY9VJ",
   "name": "찰쓰",
-  "clanTag": "#2JQUQ2CPL",
+  "clanTag": "#2GRCVJQ2C",
   "role": "member",
   "th": 19,
   "exp": 206,
   "trophies": 1109,
-  "donations": 1234,
+  "donations": 593,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1557,7 +1557,7 @@
     "level": 26
    }
   ],
-  "firstSeen": "2026-12-27T14:10:18.738Z"
+  "firstSeen": "2026-12-27T15:20:22.780Z"
  },
  {
   "tag": "#VRJ2G20V",
@@ -1566,9 +1566,9 @@
   "role": "coLeader",
   "th": 19,
   "exp": 233,
-  "trophies": 1042,
-  "donations": 8048,
-  "received": 4758,
+  "trophies": 1249,
+  "donations": 8108,
+  "received": 5351,
   "warPreference": "in",
   "heroes": [
    {
@@ -1644,9 +1644,9 @@
   "role": "coLeader",
   "th": 19,
   "exp": 166,
-  "trophies": 865,
+  "trophies": 1010,
   "donations": 5525,
-  "received": 7289,
+  "received": 7662,
   "warPreference": "in",
   "heroes": [
    {
@@ -1671,7 +1671,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 26
+    "level": 27
    }
   ],
   "firstSeen": null
@@ -2425,7 +2425,7 @@
   "th": 18,
   "exp": 241,
   "trophies": 590,
-  "donations": 2511,
+  "donations": 2541,
   "received": 3647,
   "warPreference": "in",
   "heroes": [
@@ -3128,7 +3128,7 @@
   "exp": 183,
   "trophies": 449,
   "donations": 802,
-  "received": 3574,
+  "received": 3724,
   "warPreference": "in",
   "heroes": [
    {
@@ -3362,7 +3362,7 @@
   "exp": 132,
   "trophies": 0,
   "donations": 2,
-  "received": 551,
+  "received": 566,
   "warPreference": "in",
   "heroes": [
    {
