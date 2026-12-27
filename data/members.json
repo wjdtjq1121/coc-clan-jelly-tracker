@@ -396,7 +396,7 @@
   "role": "admin",
   "th": 19,
   "exp": 235,
-  "trophies": 628,
+  "trophies": 640,
   "donations": 602,
   "received": 1188,
   "warPreference": "in",
@@ -514,7 +514,7 @@
   "th": 19,
   "exp": 224,
   "trophies": 567,
-  "donations": 655,
+  "donations": 685,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -708,9 +708,9 @@
   "role": "admin",
   "th": 19,
   "exp": 224,
-  "trophies": 353,
-  "donations": 2161,
-  "received": 3071,
+  "trophies": 384,
+  "donations": 2220,
+  "received": 3195,
   "warPreference": "in",
   "heroes": [
    {
@@ -864,7 +864,7 @@
   "role": "coLeader",
   "th": 19,
   "exp": 153,
-  "trophies": 379,
+  "trophies": 404,
   "donations": 1662,
   "received": 1975,
   "warPreference": "in",
@@ -943,7 +943,7 @@
   "th": 19,
   "exp": 243,
   "trophies": 1068,
-  "donations": 4113,
+  "donations": 4114,
   "received": 5525,
   "warPreference": "out",
   "heroes": [
@@ -1333,7 +1333,7 @@
   "th": 19,
   "exp": 251,
   "trophies": 869,
-  "donations": 9356,
+  "donations": 9415,
   "received": 5651,
   "warPreference": "in",
   "heroes": [
@@ -1527,9 +1527,9 @@
   "role": "member",
   "th": 19,
   "exp": 206,
-  "trophies": 904,
+  "trophies": 973,
   "donations": 3638,
-  "received": 3296,
+  "received": 3577,
   "warPreference": "in",
   "heroes": [
    {
@@ -1567,13 +1567,13 @@
   "th": 19,
   "exp": 233,
   "trophies": 1042,
-  "donations": 7486,
+  "donations": 7767,
   "received": 4758,
   "warPreference": "in",
   "heroes": [
    {
     "name": "Barbarian King",
-    "level": 110
+    "level": 111
    },
    {
     "name": "Archer Queen",
@@ -1839,7 +1839,7 @@
   "role": "admin",
   "th": 18,
   "exp": 225,
-  "trophies": 689,
+  "trophies": 714,
   "donations": 7136,
   "received": 7339,
   "warPreference": "in",
@@ -2190,9 +2190,9 @@
   "role": "admin",
   "th": 18,
   "exp": 205,
-  "trophies": 745,
+  "trophies": 785,
   "donations": 2852,
-  "received": 4783,
+  "received": 4872,
   "warPreference": "in",
   "heroes": [
    {
@@ -2308,7 +2308,7 @@
   "th": 18,
   "exp": 201,
   "trophies": 694,
-  "donations": 2447,
+  "donations": 2511,
   "received": 1443,
   "warPreference": "in",
   "heroes": [
@@ -3254,7 +3254,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 72
+    "level": 73
    },
    {
     "name": "Grand Warden",
