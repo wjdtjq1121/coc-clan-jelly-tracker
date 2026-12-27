@@ -174,6 +174,12 @@
     "limit": 6
    },
    {
+    "tag": "#GV8CGG2GU",
+    "name": "shdow",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
     "tag": "#9J2JQUGP",
     "name": "졸렬BoY",
     "attacks": 6,
@@ -230,13 +236,6 @@
   "members": [],
   "last": null
  },
- "#2RVVU0PQR": {
-  "state": "ended",
-  "startTime": "2026-12-04T07:00:00.000Z",
-  "endTime": "2026-12-07T07:00:00.000Z",
-  "members": [],
-  "last": null
- },
  "#2GRCVJQ2C": {
   "state": "ongoing",
   "startTime": "2026-12-25T07:00:00.000Z",
@@ -269,7 +268,7 @@
    {
     "tag": "#GYLPLCC9",
     "name": "bins",
-    "attacks": 4,
+    "attacks": 6,
     "limit": 6
    },
    {
@@ -370,6 +369,13 @@
    "members": []
   }
  },
+ "#2RVVU0PQR": {
+  "state": "ended",
+  "startTime": "2026-12-04T07:00:00.000Z",
+  "endTime": "2026-12-07T07:00:00.000Z",
+  "members": [],
+  "last": null
+ },
  "#9JP888QL": {
   "state": "ended",
   "startTime": "2026-12-11T07:00:00.000Z",
@@ -439,7 +445,7 @@
    {
     "tag": "#8RRVY8UY0",
     "name": "Alexandre",
-    "attacks": 5,
+    "attacks": 6,
     "limit": 6
    },
    {

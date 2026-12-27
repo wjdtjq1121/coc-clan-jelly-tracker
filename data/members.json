@@ -84,7 +84,7 @@
   "role": "admin",
   "th": 19,
   "exp": 254,
-  "trophies": 409,
+  "trophies": 449,
   "donations": 2834,
   "received": 4539,
   "warPreference": "in",
@@ -3001,45 +3001,6 @@
    }
   ],
   "firstSeen": null
- },
- {
-  "tag": "#QP229GYL2",
-  "name": "- ` 천마 바라기 ´ -",
-  "clanTag": "#2JL02Y00L",
-  "role": "coLeader",
-  "th": 16,
-  "exp": 190,
-  "trophies": 0,
-  "donations": 0,
-  "received": 0,
-  "warPreference": "out",
-  "heroes": [
-   {
-    "name": "Barbarian King",
-    "level": 89
-   },
-   {
-    "name": "Archer Queen",
-    "level": 87
-   },
-   {
-    "name": "Grand Warden",
-    "level": 66
-   },
-   {
-    "name": "Royal Champion",
-    "level": 40
-   },
-   {
-    "name": "Minion Prince",
-    "level": 70
-   },
-   {
-    "name": "Dragon Duke",
-    "level": 12
-   }
-  ],
-  "firstSeen": "2026-12-20T19:14:14.507Z"
  },
  {
   "tag": "#8YR99RVU",
