@@ -280,7 +280,7 @@
   "th": 19,
   "exp": 233,
   "trophies": 1061,
-  "donations": 11481,
+  "donations": 11623,
   "received": 7218,
   "warPreference": "in",
   "heroes": [
@@ -552,7 +552,7 @@
   "role": "admin",
   "th": 19,
   "exp": 199,
-  "trophies": 706,
+  "trophies": 718,
   "donations": 809,
   "received": 932,
   "warPreference": "out",
@@ -708,8 +708,8 @@
   "role": "admin",
   "th": 19,
   "exp": 224,
-  "trophies": 313,
-  "donations": 2093,
+  "trophies": 353,
+  "donations": 2161,
   "received": 3071,
   "warPreference": "in",
   "heroes": [
@@ -1802,7 +1802,7 @@
   "exp": 234,
   "trophies": 236,
   "donations": 2442,
-  "received": 2242,
+  "received": 2331,
   "warPreference": "in",
   "heroes": [
    {
@@ -1819,7 +1819,7 @@
    },
    {
     "name": "Royal Champion",
-    "level": 29
+    "level": 30
    },
    {
     "name": "Minion Prince",
@@ -1841,7 +1841,7 @@
   "exp": 225,
   "trophies": 689,
   "donations": 7136,
-  "received": 7110,
+  "received": 7339,
   "warPreference": "in",
   "heroes": [
    {
@@ -2035,7 +2035,7 @@
   "th": 18,
   "exp": 223,
   "trophies": 0,
-  "donations": 965,
+  "donations": 1052,
   "received": 1387,
   "warPreference": "out",
   "heroes": [
@@ -2581,7 +2581,7 @@
   "th": 18,
   "exp": 237,
   "trophies": 180,
-  "donations": 673,
+  "donations": 762,
   "received": 1348,
   "warPreference": "in",
   "heroes": [
@@ -3128,7 +3128,7 @@
   "exp": 183,
   "trophies": 449,
   "donations": 802,
-  "received": 3506,
+  "received": 3574,
   "warPreference": "in",
   "heroes": [
    {
@@ -3167,7 +3167,7 @@
   "exp": 82,
   "trophies": 0,
   "donations": 48,
-  "received": 1225,
+  "received": 1234,
   "warPreference": "in",
   "heroes": [
    {
@@ -3244,7 +3244,7 @@
   "th": 16,
   "exp": 175,
   "trophies": 557,
-  "donations": 77,
+  "donations": 86,
   "received": 184,
   "warPreference": "in",
   "heroes": [
@@ -3814,7 +3814,7 @@
   "heroes": [
    {
     "name": "Barbarian King",
-    "level": 6
+    "level": 7
    },
    {
     "name": "Archer Queen",
