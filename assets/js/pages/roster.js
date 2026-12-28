@@ -2,6 +2,7 @@ import { store, loadSeason } from '../data.js';
 import { admin, onAdminChange, getVotes, getRoster, saveRoster, getRosterConfig, saveRosterConfig, ROSTER_SIZES, adminSetVote, adminClearVotes, adminCall, targetSeason, isManualTag } from '../db.js';
 import { buildCandidates, recommend, previousSeasonKey, thCmp, WEIGHTS } from '../recommend.js';
 import { esc, clanChip, thBadge, tagPath, timeAgo } from '../util.js';
+import { openRosterBoard } from '../cwl-board.js';
 
 const monthLabel = (s) => `${s.slice(0, 4)}년 ${Number(s.slice(5, 7))}월`;
 const shiftMonth = (s, d) => {
@@ -193,7 +194,8 @@ export default async function roster(root) {
         <span class="spacer"></span>
         <a class="btn btn-ghost" href="#/apply">참여 신청 페이지</a>
         <button class="btn" id="copy">텍스트 복사</button>
-        ${editable ? '<button class="btn" id="auto">자동 추천 다시 적용</button><button class="btn" id="clear">비우기</button><button class="btn btn-primary" id="save">저장</button>' : ''}
+        <button type="button" class="btn btn-primary" id="export">⬇ 명단 내보내기</button>
+        ${editable ? '<button class="btn" id="auto">자동 추천 다시 적용</button><button class="btn" id="clear">비우기</button><button class="btn" id="save">저장</button>' : ''}
       </div>
       ${editable ? `<button type="button" class="cfg-btn" id="cfg-open">
         <span class="cfg-btn-title">⚙ 리그전 구성</span>
@@ -323,6 +325,7 @@ export default async function roster(root) {
     root.querySelector('#prev').onclick = () => ((ui.season = shiftMonth(season, -1)), roster(root));
     root.querySelector('#next').onclick = () => ((ui.season = shiftMonth(season, 1)), roster(root));
     root.querySelector('#copy').onclick = copyText;
+    root.querySelector('#export').onclick = () => openRosterBoard(season);
     if (!admin.ok) return;
     root.querySelector('#cfg-open').onclick = openCfg;
     root.querySelector('#auto').onclick = () => {
