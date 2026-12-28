@@ -84,7 +84,7 @@
   "role": "admin",
   "th": 19,
   "exp": 254,
-  "trophies": 0,
+  "trophies": 10,
   "donations": 0,
   "received": 60,
   "warPreference": "in",
@@ -435,7 +435,7 @@
   "role": "admin",
   "th": 19,
   "exp": 252,
-  "trophies": 0,
+  "trophies": 17,
   "donations": 144,
   "received": 60,
   "warPreference": "in",
@@ -513,7 +513,7 @@
   "role": "admin",
   "th": 19,
   "exp": 224,
-  "trophies": 0,
+  "trophies": 17,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -708,7 +708,7 @@
   "role": "admin",
   "th": 19,
   "exp": 224,
-  "trophies": 0,
+  "trophies": 27,
   "donations": 63,
   "received": 92,
   "warPreference": "in",
@@ -1332,7 +1332,7 @@
   "role": "admin",
   "th": 19,
   "exp": 251,
-  "trophies": 0,
+  "trophies": 15,
   "donations": 128,
   "received": 178,
   "warPreference": "in",
@@ -1371,7 +1371,7 @@
   "role": "admin",
   "th": 19,
   "exp": 242,
-  "trophies": 0,
+  "trophies": 17,
   "donations": 31,
   "received": 0,
   "warPreference": "in",
@@ -1488,7 +1488,7 @@
   "role": "admin",
   "th": 19,
   "exp": 277,
-  "trophies": 0,
+  "trophies": 31,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -1607,7 +1607,7 @@
   "exp": 238,
   "trophies": 0,
   "donations": 0,
-  "received": 90,
+  "received": 182,
   "warPreference": "in",
   "heroes": [
    {
@@ -1683,7 +1683,7 @@
   "role": "admin",
   "th": 19,
   "exp": 250,
-  "trophies": 0,
+  "trophies": 16,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -1872,45 +1872,6 @@
   "firstSeen": null
  },
  {
-  "tag": "#9YP9LY00L",
-  "name": "jason",
-  "clanTag": "#2JQUQ2CPL",
-  "role": "admin",
-  "th": 18,
-  "exp": 231,
-  "trophies": 0,
-  "donations": 0,
-  "received": 0,
-  "warPreference": "in",
-  "heroes": [
-   {
-    "name": "Barbarian King",
-    "level": 83
-   },
-   {
-    "name": "Archer Queen",
-    "level": 100
-   },
-   {
-    "name": "Grand Warden",
-    "level": 78
-   },
-   {
-    "name": "Royal Champion",
-    "level": 41
-   },
-   {
-    "name": "Minion Prince",
-    "level": 63
-   },
-   {
-    "name": "Dragon Duke",
-    "level": 25
-   }
-  ],
-  "firstSeen": null
- },
- {
   "tag": "#YV82L8L",
   "name": "JAX",
   "clanTag": "#2RVVU0PQR",
@@ -2035,7 +1996,7 @@
   "th": 18,
   "exp": 223,
   "trophies": 0,
-  "donations": 0,
+  "donations": 36,
   "received": 0,
   "warPreference": "out",
   "heroes": [
@@ -2192,7 +2153,7 @@
   "exp": 206,
   "trophies": 0,
   "donations": 0,
-  "received": 0,
+  "received": 35,
   "warPreference": "in",
   "heroes": [
    {
@@ -2307,7 +2268,7 @@
   "role": "admin",
   "th": 18,
   "exp": 201,
-  "trophies": 0,
+  "trophies": 11,
   "donations": 25,
   "received": 0,
   "warPreference": "in",
@@ -2385,7 +2346,7 @@
   "role": "admin",
   "th": 18,
   "exp": 187,
-  "trophies": 0,
+  "trophies": 9,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -2464,8 +2425,8 @@
   "th": 18,
   "exp": 161,
   "trophies": 0,
-  "donations": 60,
-  "received": 0,
+  "donations": 114,
+  "received": 238,
   "warPreference": "in",
   "heroes": [
    {
@@ -2620,7 +2581,7 @@
   "th": 18,
   "exp": 162,
   "trophies": 0,
-  "donations": 0,
+  "donations": 240,
   "received": 0,
   "warPreference": "in",
   "heroes": [
