@@ -279,7 +279,7 @@
   "role": "admin",
   "th": 19,
   "exp": 233,
-  "trophies": 29,
+  "trophies": 47,
   "donations": 258,
   "received": 64,
   "warPreference": "in",
@@ -1293,7 +1293,7 @@
   "role": "member",
   "th": 19,
   "exp": 222,
-  "trophies": 13,
+  "trophies": 23,
   "donations": 0,
   "received": 64,
   "warPreference": "in",
@@ -1332,7 +1332,7 @@
   "role": "admin",
   "th": 19,
   "exp": 251,
-  "trophies": 15,
+  "trophies": 28,
   "donations": 128,
   "received": 178,
   "warPreference": "in",
@@ -1450,7 +1450,7 @@
   "th": 19,
   "exp": 253,
   "trophies": 0,
-  "donations": 544,
+  "donations": 598,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1464,7 +1464,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 87
+    "level": 88
    },
    {
     "name": "Royal Champion",
@@ -2153,7 +2153,7 @@
   "exp": 206,
   "trophies": 0,
   "donations": 0,
-  "received": 35,
+  "received": 89,
   "warPreference": "in",
   "heroes": [
    {
@@ -2853,7 +2853,7 @@
   "role": "admin",
   "th": 17,
   "exp": 214,
-  "trophies": 0,
+  "trophies": 11,
   "donations": 77,
   "received": 0,
   "warPreference": "in",
@@ -3204,7 +3204,7 @@
   "role": "member",
   "th": 16,
   "exp": 175,
-  "trophies": 0,
+  "trophies": 8,
   "donations": 12,
   "received": 82,
   "warPreference": "in",
@@ -3359,7 +3359,7 @@
   "clanTag": "#2JQUQ2CPL",
   "role": "coLeader",
   "th": 15,
-  "exp": 115,
+  "exp": 116,
   "trophies": 0,
   "donations": 0,
   "received": 0,
