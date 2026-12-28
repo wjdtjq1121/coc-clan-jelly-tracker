@@ -21,7 +21,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 87
+    "level": 88
    },
    {
     "name": "Royal Champion",
@@ -177,7 +177,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 86
+    "level": 87
    },
    {
     "name": "Royal Champion",
@@ -436,7 +436,7 @@
   "th": 19,
   "exp": 252,
   "trophies": 0,
-  "donations": 0,
+  "donations": 55,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -641,7 +641,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 94
+    "level": 95
    },
    {
     "name": "Grand Warden",
@@ -1295,7 +1295,7 @@
   "exp": 222,
   "trophies": 0,
   "donations": 0,
-  "received": 0,
+  "received": 4,
   "warPreference": "in",
   "heroes": [
    {
@@ -1450,7 +1450,7 @@
   "th": 19,
   "exp": 253,
   "trophies": 0,
-  "donations": 505,
+  "donations": 509,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -2153,7 +2153,7 @@
   "exp": 230,
   "trophies": 0,
   "donations": 0,
-  "received": 0,
+  "received": 55,
   "warPreference": "in",
   "heroes": [
    {
@@ -3410,7 +3410,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 69
+    "level": 71
    },
    {
     "name": "Grand Warden",
