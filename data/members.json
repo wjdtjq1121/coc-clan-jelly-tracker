@@ -177,7 +177,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 87
+    "level": 88
    },
    {
     "name": "Royal Champion",
@@ -918,7 +918,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 85
+    "level": 86
    },
    {
     "name": "Royal Champion",
@@ -1295,7 +1295,7 @@
   "exp": 222,
   "trophies": 0,
   "donations": 0,
-  "received": 4,
+  "received": 64,
   "warPreference": "in",
   "heroes": [
    {
@@ -1333,7 +1333,7 @@
   "th": 19,
   "exp": 251,
   "trophies": 0,
-  "donations": 68,
+  "donations": 128,
   "received": 178,
   "warPreference": "in",
   "heroes": [
@@ -2189,7 +2189,7 @@
   "clanTag": "#2JQUQ2CPL",
   "role": "admin",
   "th": 18,
-  "exp": 205,
+  "exp": 206,
   "trophies": 0,
   "donations": 0,
   "received": 0,
@@ -3961,7 +3961,7 @@
   "name": "쥬디",
   "clanTag": "#2GRCVJQ2C",
   "role": "leader",
-  "th": 4,
+  "th": 5,
   "exp": 8,
   "trophies": 0,
   "donations": 0,
