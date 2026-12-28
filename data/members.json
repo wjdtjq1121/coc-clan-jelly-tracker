@@ -13,7 +13,7 @@
   "heroes": [
    {
     "name": "Barbarian King",
-    "level": 110
+    "level": 111
    },
    {
     "name": "Archer Queen",
@@ -85,8 +85,8 @@
   "th": 19,
   "exp": 254,
   "trophies": 586,
-  "donations": 2992,
-  "received": 4723,
+  "donations": 3116,
+  "received": 4787,
   "warPreference": "in",
   "heroes": [
    {
@@ -239,10 +239,10 @@
   "clanTag": "#2GRCVJQ2C",
   "role": "admin",
   "th": 19,
-  "exp": 217,
+  "exp": 218,
   "trophies": 643,
-  "donations": 1224,
-  "received": 1999,
+  "donations": 1325,
+  "received": 2089,
   "warPreference": "in",
   "heroes": [
    {
@@ -552,7 +552,7 @@
   "role": "admin",
   "th": 19,
   "exp": 199,
-  "trophies": 743,
+  "trophies": 762,
   "donations": 810,
   "received": 1026,
   "warPreference": "out",
@@ -630,7 +630,7 @@
   "role": "admin",
   "th": 19,
   "exp": 209,
-  "trophies": 500,
+  "trophies": 516,
   "donations": 0,
   "received": 0,
   "warPreference": "out",
@@ -708,9 +708,9 @@
   "role": "admin",
   "th": 19,
   "exp": 224,
-  "trophies": 563,
+  "trophies": 603,
   "donations": 2260,
-  "received": 3452,
+  "received": 3488,
   "warPreference": "in",
   "heroes": [
    {
@@ -723,7 +723,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 78
+    "level": 79
    },
    {
     "name": "Royal Champion",
@@ -981,9 +981,9 @@
   "role": "admin",
   "th": 19,
   "exp": 230,
-  "trophies": 959,
-  "donations": 6757,
-  "received": 3968,
+  "trophies": 1185,
+  "donations": 7186,
+  "received": 4498,
   "warPreference": "in",
   "heroes": [
    {
@@ -1109,7 +1109,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 98
+    "level": 99
    },
    {
     "name": "Grand Warden",
@@ -1148,7 +1148,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 77
+    "level": 78
    },
    {
     "name": "Grand Warden",
@@ -1176,9 +1176,9 @@
   "role": "admin",
   "th": 19,
   "exp": 225,
-  "trophies": 702,
-  "donations": 3776,
-  "received": 4674,
+  "trophies": 967,
+  "donations": 4360,
+  "received": 5140,
   "warPreference": "in",
   "heroes": [
    {
@@ -1293,7 +1293,7 @@
   "role": "admin",
   "th": 19,
   "exp": 222,
-  "trophies": 881,
+  "trophies": 907,
   "donations": 1709,
   "received": 1667,
   "warPreference": "in",
@@ -1410,9 +1410,9 @@
   "role": "admin",
   "th": 19,
   "exp": 143,
-  "trophies": 89,
+  "trophies": 118,
   "donations": 0,
-  "received": 3034,
+  "received": 3122,
   "warPreference": "in",
   "heroes": [
    {
@@ -1488,7 +1488,7 @@
   "role": "admin",
   "th": 19,
   "exp": 277,
-  "trophies": 368,
+  "trophies": 396,
   "donations": 264,
   "received": 0,
   "warPreference": "in",
@@ -1566,7 +1566,7 @@
   "role": "coLeader",
   "th": 19,
   "exp": 233,
-  "trophies": 1289,
+  "trophies": 1300,
   "donations": 8108,
   "received": 5351,
   "warPreference": "in",
@@ -2152,7 +2152,7 @@
   "th": 18,
   "exp": 230,
   "trophies": 0,
-  "donations": 759,
+  "donations": 795,
   "received": 554,
   "warPreference": "in",
   "heroes": [
@@ -3063,7 +3063,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 67
+    "level": 68
    },
    {
     "name": "Royal Champion",
