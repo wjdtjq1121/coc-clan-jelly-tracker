@@ -710,7 +710,7 @@
   "exp": 224,
   "trophies": 0,
   "donations": 63,
-  "received": 59,
+  "received": 92,
   "warPreference": "in",
   "heroes": [
    {
@@ -748,7 +748,7 @@
   "th": 19,
   "exp": 222,
   "trophies": 0,
-  "donations": 0,
+  "donations": 64,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -905,7 +905,7 @@
   "exp": 220,
   "trophies": 0,
   "donations": 119,
-  "received": 124,
+  "received": 188,
   "warPreference": "in",
   "heroes": [
    {
@@ -1021,7 +1021,7 @@
   "th": 19,
   "exp": 230,
   "trophies": 0,
-  "donations": 46,
+  "donations": 79,
   "received": 88,
   "warPreference": "in",
   "heroes": [
@@ -2231,7 +2231,7 @@
   "exp": 201,
   "trophies": 0,
   "donations": 0,
-  "received": 0,
+  "received": 1,
   "warPreference": "in",
   "heroes": [
    {
@@ -3244,7 +3244,7 @@
   "th": 16,
   "exp": 175,
   "trophies": 0,
-  "donations": 11,
+  "donations": 12,
   "received": 82,
   "warPreference": "in",
   "heroes": [
@@ -3301,7 +3301,7 @@
    },
    {
     "name": "Royal Champion",
-    "level": 34
+    "level": 35
    },
    {
     "name": "Minion Prince",
