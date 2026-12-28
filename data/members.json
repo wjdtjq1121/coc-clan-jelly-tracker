@@ -124,8 +124,8 @@
   "th": 19,
   "exp": 251,
   "trophies": 0,
-  "donations": 94,
-  "received": 435,
+  "donations": 140,
+  "received": 653,
   "warPreference": "in",
   "heroes": [
    {
@@ -138,11 +138,11 @@
    },
    {
     "name": "Grand Warden",
-    "level": 66
+    "level": 67
    },
    {
     "name": "Royal Champion",
-    "level": 48
+    "level": 49
    },
    {
     "name": "Minion Prince",
@@ -680,7 +680,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 111
+    "level": 112
    },
    {
     "name": "Grand Warden",
@@ -1021,8 +1021,8 @@
   "th": 19,
   "exp": 230,
   "trophies": 0,
-  "donations": 0,
-  "received": 0,
+  "donations": 46,
+  "received": 34,
   "warPreference": "in",
   "heroes": [
    {
@@ -1100,7 +1100,7 @@
   "exp": 158,
   "trophies": 0,
   "donations": 0,
-  "received": 94,
+  "received": 280,
   "warPreference": "in",
   "heroes": [
    {
@@ -1139,7 +1139,7 @@
   "exp": 137,
   "trophies": 0,
   "donations": 4,
-  "received": 0,
+  "received": 93,
   "warPreference": "in",
   "heroes": [
    {
@@ -1333,8 +1333,8 @@
   "th": 19,
   "exp": 251,
   "trophies": 0,
-  "donations": 0,
-  "received": 0,
+  "donations": 68,
+  "received": 60,
   "warPreference": "in",
   "heroes": [
    {
@@ -1450,7 +1450,7 @@
   "th": 19,
   "exp": 253,
   "trophies": 0,
-  "donations": 0,
+  "donations": 444,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -2893,7 +2893,7 @@
   "th": 17,
   "exp": 214,
   "trophies": 0,
-  "donations": 0,
+  "donations": 77,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -3127,8 +3127,8 @@
   "th": 16,
   "exp": 183,
   "trophies": 0,
-  "donations": 0,
-  "received": 0,
+  "donations": 55,
+  "received": 68,
   "warPreference": "in",
   "heroes": [
    {
@@ -3245,7 +3245,7 @@
   "exp": 175,
   "trophies": 0,
   "donations": 0,
-  "received": 0,
+  "received": 77,
   "warPreference": "in",
   "heroes": [
    {
