@@ -1,6 +1,7 @@
 import { store, loadSeason, seasonPlayers, clanSeasonSummary } from '../data.js';
 import { rosterClanTags } from '../db.js';
 import { esc, clanChip, thBadge, tagPath, pct, WAR_STATE, RESULT, LEAGUE_KO, remaining, copyText, nagMessage } from '../util.js';
+import { openRosterBoard } from '../cwl-board.js';
 
 // 진행 중인 라운드에서 아직 공격 안 한 출전자 재촉 문구
 function leagueNag(c, entry) {
@@ -121,7 +122,11 @@ export default async function league(root) {
   const seasons = store.cwlSeasons;
   if (!seasons.length) {
     root.innerHTML = `<div class="page-head"><p class="eyebrow">// CLAN WAR LEAGUE</p><h1>리그전</h1></div>
+      <div class="filters"><button type="button" class="btn btn-primary" data-export>⬇ 명단 내보내기</button></div>
       <p class="empty">저장된 리그전 기록이 없어요. 리그전이 시작되면 자동으로 쌓여요.</p>`;
+    root.onclick = (e) => {
+      if (e.target.closest('[data-export]')) openRosterBoard(null);
+    };
     return;
   }
   if (!seasons.includes(ui.season)) ui.season = seasons[0];
@@ -146,6 +151,7 @@ export default async function league(root) {
       <p class="muted">클랜을 고르면 라운드별 기록과 그 클랜의 시즌 순위를 볼 수 있어요.</p></div>
     <div class="filters">
       <select id="season" aria-label="시즌">${seasons.map((s) => `<option ${s === ui.season ? 'selected' : ''}>${esc(s)}</option>`).join('')}</select>
+      <button type="button" class="btn btn-primary" data-export>⬇ 명단 내보내기</button>
       ${anyLive ? '<span class="spacer"></span><button type="button" class="btn nag-btn" data-nag="all">전체 클랜 미공격 재촉 복사</button>' : ''}
     </div>
     <div class="clan-tabs" role="tablist" aria-label="클랜 선택">
@@ -159,8 +165,9 @@ export default async function league(root) {
       : `${tableHead('전체 클랜 시즌 개인 기록', `모든 클랜 합산 · ${ORDER}`)}${playerTable(seasonPlayers(season), true)}`}`;
 
   root.onclick = (e) => {
-    const t = e.target.closest('[data-clan],[data-round],[data-nag]');
+    const t = e.target.closest('[data-clan],[data-round],[data-nag],[data-export]');
     if (!t) return;
+    if (t.dataset.export != null) return openRosterBoard(ui.season);
     if (t.dataset.clan) return (ui.clan = t.dataset.clan), (ui.round = null), league(root);
     if (t.dataset.round) return (ui.round = Number(t.dataset.round)), league(root);
     const list = t.dataset.nag === 'all' ? clans : clans.filter((c) => c.tag === t.dataset.nag);

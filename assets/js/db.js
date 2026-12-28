@@ -86,6 +86,19 @@ export async function rosterClanTags(season) {
   return (store.config.roster?.clans || []).map((c) => c.tag).filter((t) => store.clanByTag[t]);
 }
 export const saveRosterConfig = (season, clans) => rpc('admin_save_roster_config', { p_token: admin.token, p_season: season, p_clans: clans });
+// 리그전 명단 보드용: 저장된 리그전 구성(클랜·정원)을 최근 시즌부터 돌려줘요. 없으면 config.json 기본값
+// (시즌 선택이 없는 fallback 은 null 로 돌려서, 보드가 '그 명단'인지 알 수 있게 해요)
+export async function getRosterConfigs() {
+  try {
+    const rows = await req('cwl_roster_config?select=season,clans&order=season.desc');
+    const list = rows
+      .map((r) => ({ season: r.season, clans: (r.clans || []).filter((c) => store.clanByTag[c.tag] && ROSTER_SIZES.includes(c.size)).map((c) => ({ tag: c.tag, size: c.size })) }))
+      .filter((r) => r.clans.length);
+    if (list.length) return list;
+  } catch {}
+  const clans = (store.config.roster?.clans || []).map((c) => ({ tag: c.tag, size: c.size })).filter((c) => store.clanByTag[c.tag]);
+  return clans.length ? [{ season: null, clans }] : [];
+}
 
 // ---------- 관리자 ----------
 export async function adminInit() {

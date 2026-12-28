@@ -480,3 +480,54 @@ dialog.drawer[open] { animation: drawer-in 0.18s ease-out; }
 .last-when { flex-basis: 100%; padding-left: 21px; color: var(--muted); font-size: 12px; }
 .last-when b { color: var(--text); font-weight: 600; }
 .stale-note { margin: 0 0 12px; padding: 8px 10px; border-radius: 8px; background: rgba(250, 204, 21, 0.08); border: 1px solid rgba(250, 204, 21, 0.25); color: var(--warn); }
+
+/* ---------- 리그전 명단 보드 (명단 내보내기) ---------- */
+dialog.cwl-dlg { width: min(1180px, 96vw); max-width: none; padding: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; color: var(--text); overflow: hidden; }
+dialog.cwl-dlg::backdrop { background: rgba(6, 4, 14, 0.72); backdrop-filter: blur(4px); }
+.cwl-bar { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 10px; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+.cwl-bar h2 { margin: 0; font-size: 16px; }
+.cwl-sub { font-size: 12px; }
+.cwl-status { font-size: 12px; min-width: 0; }
+.cwl-scroll { overflow: auto; max-height: calc(94vh - 108px); padding: 12px; background: #08060f; }
+.cwl-scroll > .empty, .cwl-body > .empty { padding: 40px 12px; text-align: center; color: var(--muted); }
+
+.cwb {
+  --cwb-line: rgba(167, 139, 250, 0.1);
+  background: #0d0a18; color: #ece8ff; border-radius: 10px; padding: 22px 24px 14px;
+  width: 100%; max-width: calc(var(--cols) * 172px + 128px); min-width: calc(var(--cols) * 150px + 96px); margin: 0 auto;
+  background-image: radial-gradient(520px 260px at 14% 0%, rgba(88, 60, 170, 0.22), transparent 70%);
+}
+.cwb-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 14px; }
+.cwb-eyebrow { margin: 0; font-family: var(--mono); font-size: 10.5px; font-weight: 600; letter-spacing: 0.1em; color: #67e8f9; }
+.cwb-title { margin: 3px 0 0; font-size: clamp(20px, 2.6vw, 28px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.15; color: #fff; }
+.cwb-meta { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; white-space: nowrap; padding-top: 2px; }
+.cwb-meta b { font-family: var(--mono); font-size: 10.5px; font-weight: 600; letter-spacing: 0.18em; color: #cbc5e8; }
+.cwb-meta span { font-size: 12px; color: #9a94bd; }
+.cwb-row { display: grid; grid-template-columns: 34px repeat(var(--cols), minmax(0, 1fr)); }
+.cwb-idx { display: flex; align-items: center; justify-content: center; font-family: var(--mono); font-size: 10.5px; color: #6f6995; }
+.cwb-ch {
+  position: relative; display: flex; flex-direction: column; align-items: center; text-align: center;
+  padding: 20px 6px 9px; background: #141026; border-left: 1px solid var(--cwb-line); min-width: 0;
+}
+.cwb-hrow .cwb-idx { background: #141026; }
+.cwb-strip { position: absolute; left: 0; right: 0; top: 0; height: 5px; background: var(--c); }
+.cwb-badge { width: 56px; height: 56px; display: grid; place-items: center; font-weight: 800; font-size: 22px; color: var(--c); }
+.cwb-badge img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.cwb-name { margin-top: 7px; font-size: 15px; font-weight: 700; color: #fff; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; line-height: 1.25; }
+.cwb-tier { margin-top: 2px; font-size: 12px; font-weight: 700; color: #facc15; line-height: 1.3; }
+.cwb-none { visibility: hidden; }
+.cwb-tag { margin-top: 1px; font-family: var(--mono); font-size: 10px; color: #7a749c; }
+.cwb-count { margin-top: 2px; font-family: var(--mono); font-size: 12px; font-weight: 700; color: #facc15; }
+.cwb-count.over { color: var(--bad); }
+.cwb-row:not(.cwb-hrow) { height: 30px; }
+.cwb-row.odd { background: #16112a; }
+.cwb-cell { position: relative; display: flex; align-items: center; justify-content: center; padding: 0 24px 0 8px; border-left: 1px solid var(--cwb-line); min-width: 0; }
+.cwb-pname { font-size: 12.5px; font-weight: 600; color: #ece8ff; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 100%; line-height: 1.2; }
+.cwb-th { position: absolute; right: 7px; top: 50%; transform: translateY(-50%); font-family: var(--mono); font-size: 10px; color: #6f6995; }
+.cwb-foot { display: flex; justify-content: space-between; gap: 12px; margin-top: 10px; font-family: var(--mono); font-size: 9.5px; color: #6f6995; }
+@media (max-width: 640px) {
+  .cwl-bar { padding: 10px 12px; }
+  .cwl-bar h2 { font-size: 15px; }
+  .cwl-scroll { padding: 8px; }
+  .cwb { padding: 18px 16px 12px; }
+}
