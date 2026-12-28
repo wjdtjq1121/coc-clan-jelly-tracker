@@ -743,12 +743,12 @@
  {
   "tag": "#82QQY2UCL",
   "name": "가시나무새",
-  "clanTag": "#2JQUQ2CPL",
-  "role": "admin",
+  "clanTag": "#2GRCVJQ2C",
+  "role": "member",
   "th": 19,
   "exp": 222,
   "trophies": 0,
-  "donations": 93,
+  "donations": 0,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -777,7 +777,7 @@
     "level": 29
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-28T10:00:26.357Z"
  },
  {
   "tag": "#PLQ9008LP",
@@ -905,7 +905,7 @@
   "exp": 220,
   "trophies": 0,
   "donations": 0,
-  "received": 0,
+  "received": 60,
   "warPreference": "in",
   "heroes": [
    {
@@ -1022,7 +1022,7 @@
   "exp": 230,
   "trophies": 0,
   "donations": 46,
-  "received": 34,
+  "received": 88,
   "warPreference": "in",
   "heroes": [
    {
@@ -1294,7 +1294,7 @@
   "th": 19,
   "exp": 222,
   "trophies": 0,
-  "donations": 0,
+  "donations": 60,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1334,7 +1334,7 @@
   "exp": 251,
   "trophies": 0,
   "donations": 68,
-  "received": 60,
+  "received": 117,
   "warPreference": "in",
   "heroes": [
    {
@@ -2384,7 +2384,7 @@
   "clanTag": "#2JQUQ2CPL",
   "role": "admin",
   "th": 18,
-  "exp": 186,
+  "exp": 187,
   "trophies": 0,
   "donations": 0,
   "received": 0,
@@ -3478,7 +3478,7 @@
   "th": 15,
   "exp": 102,
   "trophies": 0,
-  "donations": 136,
+  "donations": 0,
   "received": 0,
   "warPreference": "out",
   "heroes": [
@@ -3942,7 +3942,7 @@
   "name": "니쿠",
   "clanTag": "#2JQUQ2CPL",
   "role": "leader",
-  "th": 4,
+  "th": 5,
   "exp": 8,
   "trophies": 0,
   "donations": 0,
