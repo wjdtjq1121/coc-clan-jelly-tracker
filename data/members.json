@@ -255,7 +255,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 60
+    "level": 61
    },
    {
     "name": "Royal Champion",
@@ -280,8 +280,8 @@
   "th": 19,
   "exp": 233,
   "trophies": 0,
-  "donations": 0,
-  "received": 0,
+  "donations": 258,
+  "received": 64,
   "warPreference": "in",
   "heroes": [
    {
@@ -904,8 +904,8 @@
   "th": 19,
   "exp": 220,
   "trophies": 0,
-  "donations": 0,
-  "received": 60,
+  "donations": 119,
+  "received": 124,
   "warPreference": "in",
   "heroes": [
    {
@@ -1289,12 +1289,12 @@
  {
   "tag": "#L290QYR2Q",
   "name": "우라공",
-  "clanTag": "#2GRCVJQ2C",
-  "role": "admin",
+  "clanTag": "#2JQUQ2CPL",
+  "role": "member",
   "th": 19,
   "exp": 222,
   "trophies": 0,
-  "donations": 60,
+  "donations": 0,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1323,7 +1323,7 @@
     "level": 29
    }
   ],
-  "firstSeen": "2026-12-15T01:21:18.251Z"
+  "firstSeen": "2026-12-28T11:00:23.758Z"
  },
  {
   "tag": "#UG9R2098",
@@ -1334,7 +1334,7 @@
   "exp": 251,
   "trophies": 0,
   "donations": 68,
-  "received": 117,
+  "received": 178,
   "warPreference": "in",
   "heroes": [
    {
@@ -1372,7 +1372,7 @@
   "th": 19,
   "exp": 242,
   "trophies": 0,
-  "donations": 0,
+  "donations": 31,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1398,7 +1398,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 28
+    "level": 29
    }
   ],
   "firstSeen": null
@@ -1450,7 +1450,7 @@
   "th": 19,
   "exp": 253,
   "trophies": 0,
-  "donations": 444,
+  "donations": 505,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1528,7 +1528,7 @@
   "th": 19,
   "exp": 206,
   "trophies": 0,
-  "donations": 0,
+  "donations": 90,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1607,7 +1607,7 @@
   "exp": 238,
   "trophies": 0,
   "donations": 0,
-  "received": 0,
+  "received": 90,
   "warPreference": "in",
   "heroes": [
    {
@@ -1841,7 +1841,7 @@
   "exp": 225,
   "trophies": 0,
   "donations": 0,
-  "received": 0,
+  "received": 227,
   "warPreference": "in",
   "heroes": [
    {
@@ -1997,7 +1997,7 @@
   "exp": 176,
   "trophies": 0,
   "donations": 0,
-  "received": 0,
+  "received": 86,
   "warPreference": "in",
   "heroes": [
    {
@@ -2646,7 +2646,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 12
+    "level": 13
    }
   ],
   "firstSeen": null
@@ -3167,7 +3167,7 @@
   "exp": 82,
   "trophies": 0,
   "donations": 0,
-  "received": 0,
+  "received": 37,
   "warPreference": "in",
   "heroes": [
    {
@@ -3244,8 +3244,8 @@
   "th": 16,
   "exp": 175,
   "trophies": 0,
-  "donations": 0,
-  "received": 77,
+  "donations": 11,
+  "received": 82,
   "warPreference": "in",
   "heroes": [
    {
