@@ -86,7 +86,7 @@
   "exp": 254,
   "trophies": 586,
   "donations": 3116,
-  "received": 4787,
+  "received": 4915,
   "warPreference": "in",
   "heroes": [
    {
@@ -201,7 +201,7 @@
   "role": "admin",
   "th": 19,
   "exp": 227,
-  "trophies": 830,
+  "trophies": 847,
   "donations": 813,
   "received": 238,
   "warPreference": "in",
@@ -708,9 +708,9 @@
   "role": "admin",
   "th": 19,
   "exp": 224,
-  "trophies": 603,
+  "trophies": 615,
   "donations": 2260,
-  "received": 3488,
+  "received": 3539,
   "warPreference": "in",
   "heroes": [
    {
@@ -982,7 +982,7 @@
   "th": 19,
   "exp": 230,
   "trophies": 1185,
-  "donations": 7186,
+  "donations": 7517,
   "received": 4498,
   "warPreference": "in",
   "heroes": [
@@ -1021,7 +1021,7 @@
   "th": 19,
   "exp": 230,
   "trophies": 842,
-  "donations": 4073,
+  "donations": 4124,
   "received": 4525,
   "warPreference": "in",
   "heroes": [
@@ -1098,7 +1098,7 @@
   "role": "coLeader",
   "th": 19,
   "exp": 158,
-  "trophies": 598,
+  "trophies": 612,
   "donations": 2284,
   "received": 10966,
   "warPreference": "in",
@@ -1176,9 +1176,9 @@
   "role": "admin",
   "th": 19,
   "exp": 225,
-  "trophies": 967,
+  "trophies": 1025,
   "donations": 4360,
-  "received": 5140,
+  "received": 5264,
   "warPreference": "in",
   "heroes": [
    {
@@ -1332,7 +1332,7 @@
   "role": "admin",
   "th": 19,
   "exp": 251,
-  "trophies": 938,
+  "trophies": 953,
   "donations": 9864,
   "received": 5838,
   "warPreference": "in",
@@ -1410,9 +1410,9 @@
   "role": "admin",
   "th": 19,
   "exp": 143,
-  "trophies": 118,
+  "trophies": 668,
   "donations": 0,
-  "received": 3122,
+  "received": 3329,
   "warPreference": "in",
   "heroes": [
    {
@@ -2620,7 +2620,7 @@
   "th": 18,
   "exp": 162,
   "trophies": 0,
-  "donations": 5260,
+  "donations": 5324,
   "received": 6277,
   "warPreference": "in",
   "heroes": [
@@ -2813,7 +2813,7 @@
   "clanTag": "#2R8G098CP",
   "role": "admin",
   "th": 17,
-  "exp": 161,
+  "exp": 162,
   "trophies": 438,
   "donations": 0,
   "received": 0,
@@ -2888,12 +2888,12 @@
  {
   "tag": "#VRQ88VV2",
   "name": "피순대",
-  "clanTag": "#2GRCVJQ2C",
-  "role": "admin",
+  "clanTag": "#2R8G098CP",
+  "role": "member",
   "th": 17,
   "exp": 214,
   "trophies": 502,
-  "donations": 1118,
+  "donations": 0,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -2922,7 +2922,7 @@
     "level": 11
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-28T04:40:20.729Z"
  },
  {
   "tag": "#99Q289QJ8",
@@ -3048,7 +3048,7 @@
   "role": "admin",
   "th": 16,
   "exp": 149,
-  "trophies": 542,
+  "trophies": 557,
   "donations": 64,
   "received": 0,
   "warPreference": "in",
