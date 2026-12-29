@@ -1924,5 +1924,22 @@
   "clanTag": "#2RVVU0PQR",
   "from": "#2JQUQ2CPL",
   "th": 18
+ },
+ {
+  "type": "move",
+  "at": "2026-12-29T21:30:23.149Z",
+  "tag": "#YYUCPLPLJ",
+  "name": "불도넛",
+  "clanTag": "#2RVVU0PQR",
+  "from": "#2R8G098CP",
+  "th": 18
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-29T21:30:23.149Z",
+  "tag": "#L99YG0CQ",
+  "name": "wooksama",
+  "clanTag": "#2JQUQ2CPL",
+  "th": 19
  }
 ]

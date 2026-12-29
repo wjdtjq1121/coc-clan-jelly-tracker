@@ -384,7 +384,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 29
+    "level": 30
    }
   ],
   "firstSeen": "2026-12-29T12:20:21.986Z"
@@ -702,45 +702,6 @@
   "firstSeen": "2026-12-29T09:00:23.662Z"
  },
  {
-  "tag": "#L99YG0CQ",
-  "name": "wooksama",
-  "clanTag": "#2JQUQ2CPL",
-  "role": "admin",
-  "th": 19,
-  "exp": 224,
-  "trophies": 49,
-  "donations": 103,
-  "received": 92,
-  "warPreference": "in",
-  "heroes": [
-   {
-    "name": "Barbarian King",
-    "level": 93
-   },
-   {
-    "name": "Archer Queen",
-    "level": 102
-   },
-   {
-    "name": "Grand Warden",
-    "level": 79
-   },
-   {
-    "name": "Royal Champion",
-    "level": 54
-   },
-   {
-    "name": "Minion Prince",
-    "level": 82
-   },
-   {
-    "name": "Dragon Duke",
-    "level": 25
-   }
-  ],
-  "firstSeen": null
- },
- {
   "tag": "#82QQY2UCL",
   "name": "가시나무새",
   "clanTag": "#2G0Q00Y8Y",
@@ -904,7 +865,7 @@
   "th": 19,
   "exp": 220,
   "trophies": 25,
-  "donations": 60,
+  "donations": 124,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1334,7 +1295,7 @@
   "exp": 223,
   "trophies": 255,
   "donations": 24,
-  "received": 130,
+  "received": 194,
   "warPreference": "in",
   "heroes": [
    {
@@ -1761,7 +1722,7 @@
   "role": "member",
   "th": 19,
   "exp": 270,
-  "trophies": 18,
+  "trophies": 29,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -2264,13 +2225,13 @@
  {
   "tag": "#YYUCPLPLJ",
   "name": "불도넛",
-  "clanTag": "#2R8G098CP",
+  "clanTag": "#2RVVU0PQR",
   "role": "member",
   "th": 18,
   "exp": 201,
-  "trophies": 59,
+  "trophies": 72,
   "donations": 0,
-  "received": 1,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -2298,7 +2259,7 @@
     "level": 15
    }
   ],
-  "firstSeen": "2026-12-12T02:22:42.976Z"
+  "firstSeen": "2026-12-29T21:30:23.149Z"
  },
  {
   "tag": "#GJQY0CJU9",
@@ -2385,7 +2346,7 @@
   "role": "admin",
   "th": 18,
   "exp": 205,
-  "trophies": 52,
+  "trophies": 82,
   "donations": 89,
   "received": 0,
   "warPreference": "out",
