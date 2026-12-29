@@ -510,7 +510,7 @@
   }
  },
  "#2JQUQ2CPL": {
-  "state": "inWar",
+  "state": "warEnded",
   "type": "regular",
   "teamSize": 30,
   "attacksPerMember": 2,
@@ -674,8 +674,8 @@
     "name": "효도 잇세이",
     "th": 18,
     "pos": 17,
-    "attacks": 1,
-    "stars": 1,
+    "attacks": 2,
+    "stars": 3,
     "three": 0
    },
    {
@@ -796,6 +796,7 @@
     "three": 2
    }
   ],
+  "snapshotAt": "2026-12-29T07:58:43.764Z",
   "last": {
    "state": "warEnded",
    "type": "regular",
