@@ -99,7 +99,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 88
+    "level": 89
    },
    {
     "name": "Royal Champion",
@@ -396,7 +396,7 @@
   "role": "admin",
   "th": 19,
   "exp": 235,
-  "trophies": 36,
+  "trophies": 49,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -1176,7 +1176,7 @@
   "role": "coLeader",
   "th": 19,
   "exp": 137,
-  "trophies": 0,
+  "trophies": 8,
   "donations": 4,
   "received": 153,
   "warPreference": "in",
@@ -1488,7 +1488,7 @@
   "role": "coLeader",
   "th": 19,
   "exp": 253,
-  "trophies": 0,
+  "trophies": 11,
   "donations": 905,
   "received": 0,
   "warPreference": "in",
@@ -2424,7 +2424,7 @@
   "role": "admin",
   "th": 18,
   "exp": 187,
-  "trophies": 158,
+  "trophies": 183,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -3081,6 +3081,45 @@
   "firstSeen": null
  },
  {
+  "tag": "#QP229GYL2",
+  "name": "- ` 천마 바라기 ´ -",
+  "clanTag": "#2RVVU0PQR",
+  "role": "member",
+  "th": 16,
+  "exp": 190,
+  "trophies": 0,
+  "donations": 0,
+  "received": 0,
+  "warPreference": "out",
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 89
+   },
+   {
+    "name": "Archer Queen",
+    "level": 87
+   },
+   {
+    "name": "Grand Warden",
+    "level": 66
+   },
+   {
+    "name": "Royal Champion",
+    "level": 40
+   },
+   {
+    "name": "Minion Prince",
+    "level": 70
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 12
+   }
+  ],
+  "firstSeen": "2026-12-29T04:00:22.716Z"
+ },
+ {
   "tag": "#8YR99RVU",
   "name": "MeltingACE",
   "clanTag": "#2JQUQ2CPL",
@@ -3473,13 +3512,13 @@
  {
   "tag": "#R282YVGRJ",
   "name": "또히낭군",
-  "clanTag": "#2JQUQ2CPL",
-  "role": "coLeader",
+  "clanTag": "#2G0Q00Y8Y",
+  "role": "member",
   "th": 15,
   "exp": 116,
   "trophies": 40,
-  "donations": 62,
-  "received": 83,
+  "donations": 0,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -3507,7 +3546,7 @@
     "level": 10
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-29T04:00:22.716Z"
  },
  {
   "tag": "#QRUPGYU0R",
@@ -3799,7 +3838,7 @@
   "clanTag": "#2R8G098CP",
   "role": "admin",
   "th": 12,
-  "exp": 94,
+  "exp": 95,
   "trophies": 0,
   "donations": 0,
   "received": 0,
@@ -3811,7 +3850,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 31
+    "level": 32
    },
    {
     "name": "Grand Warden",
@@ -4066,6 +4105,20 @@
   "warPreference": "in",
   "heroes": [],
   "firstSeen": "2026-12-17T04:13:44.474Z"
+ },
+ {
+  "tag": "#GV9CQURYQ",
+  "name": "병행용조렬이",
+  "clanTag": "#2G0Q00Y8Y",
+  "role": "coLeader",
+  "th": 3,
+  "exp": 2,
+  "trophies": 0,
+  "donations": 0,
+  "received": 0,
+  "warPreference": "in",
+  "heroes": [],
+  "firstSeen": "2026-12-29T04:00:22.716Z"
  },
  {
   "tag": "#R0YL9LRGP",

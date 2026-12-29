@@ -1417,5 +1417,30 @@
   "clanTag": "#2G9LQG029",
   "from": "#2GRCVJQ2C",
   "th": 7
+ },
+ {
+  "type": "move",
+  "at": "2026-12-29T04:00:22.716Z",
+  "tag": "#R282YVGRJ",
+  "name": "또히낭군",
+  "clanTag": "#2G0Q00Y8Y",
+  "from": "#2JQUQ2CPL",
+  "th": 15
+ },
+ {
+  "type": "join",
+  "at": "2026-12-29T04:00:22.716Z",
+  "tag": "#GV9CQURYQ",
+  "name": "병행용조렬이",
+  "clanTag": "#2G0Q00Y8Y",
+  "th": 3
+ },
+ {
+  "type": "join",
+  "at": "2026-12-29T04:00:22.716Z",
+  "tag": "#QP229GYL2",
+  "name": "- ` 천마 바라기 ´ -",
+  "clanTag": "#2RVVU0PQR",
+  "th": 16
  }
 ]
