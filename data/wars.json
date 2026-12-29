@@ -1,24 +1,4 @@
 {
- "#2G0Q00Y8Y": {
-  "state": "notInWar",
-  "last": {
-   "state": "warEnded",
-   "missing": true,
-   "type": "regular",
-   "teamSize": 5,
-   "attacksPerMember": 2,
-   "endTime": "2026-10-31T10:06:11.000Z",
-   "stars": 15,
-   "destruction": 100,
-   "attacksUsed": 8,
-   "opponent": {
-    "tag": "#J0UV0CQU",
-    "name": "GOD OF WARS",
-    "stars": 12,
-    "destruction": 88.4
-   }
-  }
- },
  "#2JL02Y00L": {
   "state": "private",
   "last": null
@@ -30,8 +10,8 @@
   "attacksPerMember": 2,
   "startTime": "2026-12-28T07:57:26.000Z",
   "endTime": "2026-12-29T07:57:26.000Z",
-  "stars": 89,
-  "destruction": 99.23333,
+  "stars": 90,
+  "destruction": 100,
   "opponent": {
    "tag": "#PQQRR09C",
    "name": "Tehran Army",
@@ -152,9 +132,9 @@
     "name": "킴바오",
     "th": 19,
     "pos": 13,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#82QQY2UCL",
@@ -251,9 +231,9 @@
     "name": "뚱바오",
     "th": 19,
     "pos": 24,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#R0U29JUUY",
@@ -598,10 +578,6 @@
     }
    ]
   }
- },
- "#2RVVU0PQR": {
-  "state": "notInWar",
-  "last": null
  },
  "#2GRCVJQ2C": {
   "state": "inWar",
@@ -1089,6 +1065,30 @@
    ]
   }
  },
+ "#2G0Q00Y8Y": {
+  "state": "notInWar",
+  "last": {
+   "state": "warEnded",
+   "missing": true,
+   "type": "regular",
+   "teamSize": 5,
+   "attacksPerMember": 2,
+   "endTime": "2026-10-31T10:06:11.000Z",
+   "stars": 15,
+   "destruction": 100,
+   "attacksUsed": 8,
+   "opponent": {
+    "tag": "#J0UV0CQU",
+    "name": "GOD OF WARS",
+    "stars": 12,
+    "destruction": 88.4
+   }
+  }
+ },
+ "#2RVVU0PQR": {
+  "state": "notInWar",
+  "last": null
+ },
  "#9JP888QL": {
   "state": "notInWar",
   "last": {
@@ -1442,8 +1442,8 @@
   "opponent": {
    "tag": "#2Y20CPR29",
    "name": "2nd Amendment",
-   "stars": 18,
-   "destruction": 41.133335
+   "stars": 20,
+   "destruction": 43
   },
   "members": [
    {
