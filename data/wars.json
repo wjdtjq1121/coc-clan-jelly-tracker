@@ -170,8 +170,8 @@
     "name": "Hamza3",
     "th": 19,
     "pos": 15,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 2,
     "three": 0
    },
    {
@@ -242,8 +242,8 @@
     "name": "승진",
     "th": 18,
     "pos": 23,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 2,
     "three": 0
    },
    {
@@ -796,7 +796,6 @@
     "three": 2
    }
   ],
-  "snapshotAt": "2026-12-29T07:58:43.764Z",
   "last": {
    "state": "warEnded",
    "type": "regular",
@@ -1443,8 +1442,8 @@
   "opponent": {
    "tag": "#2Y20CPR29",
    "name": "2nd Amendment",
-   "stars": 26,
-   "destruction": 57.066666
+   "stars": 37,
+   "destruction": 81.666664
   },
   "members": [
    {
