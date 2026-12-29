@@ -124,8 +124,8 @@
   "th": 19,
   "exp": 251,
   "trophies": 0,
-  "donations": 0,
-  "received": 374,
+  "donations": 22,
+  "received": 467,
   "warPreference": "in",
   "heroes": [
    {
@@ -240,7 +240,7 @@
   "role": "admin",
   "th": 19,
   "exp": 218,
-  "trophies": 21,
+  "trophies": 38,
   "donations": 0,
   "received": 60,
   "warPreference": "in",
@@ -275,13 +275,13 @@
  {
   "tag": "#2QVRQU0GQ",
   "name": "God bless you⚡️",
-  "clanTag": "#2GRCVJQ2C",
-  "role": "admin",
+  "clanTag": "#2G0Q00Y8Y",
+  "role": "member",
   "th": 19,
   "exp": 233,
   "trophies": 489,
-  "donations": 482,
-  "received": 950,
+  "donations": 0,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -309,13 +309,13 @@
     "level": 30
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-29T11:20:19.798Z"
  },
  {
   "tag": "#G8LGR2YCJ",
   "name": "Hamza3",
-  "clanTag": "#2GRCVJQ2C",
-  "role": "admin",
+  "clanTag": "#2G0Q00Y8Y",
+  "role": "member",
   "th": 19,
   "exp": 175,
   "trophies": 28,
@@ -348,7 +348,7 @@
     "level": 26
    }
   ],
-  "firstSeen": "2026-12-12T02:22:42.976Z"
+  "firstSeen": "2026-12-29T11:20:19.798Z"
  },
  {
   "tag": "#QJCL88YCC",
@@ -587,8 +587,8 @@
  {
   "tag": "#Q9YCRCPQY",
   "name": "Reyad10",
-  "clanTag": "#2GRCVJQ2C",
-  "role": "admin",
+  "clanTag": "#2G0Q00Y8Y",
+  "role": "member",
   "th": 19,
   "exp": 188,
   "trophies": 0,
@@ -621,7 +621,7 @@
     "level": 25
    }
   ],
-  "firstSeen": "2026-12-12T02:22:42.976Z"
+  "firstSeen": "2026-12-29T11:20:19.798Z"
  },
  {
   "tag": "#LQY0R2P88",
@@ -821,8 +821,8 @@
  {
   "tag": "#GRPCV0JVL",
   "name": "공든탑",
-  "clanTag": "#2GRCVJQ2C",
-  "role": "coLeader",
+  "clanTag": "#2G0Q00Y8Y",
+  "role": "member",
   "th": 19,
   "exp": 161,
   "trophies": 10,
@@ -855,13 +855,13 @@
     "level": 29
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-29T11:20:19.798Z"
  },
  {
   "tag": "#GJUQCQ2J8",
   "name": "공든탑v2",
-  "clanTag": "#2GRCVJQ2C",
-  "role": "coLeader",
+  "clanTag": "#2G0Q00Y8Y",
+  "role": "member",
   "th": 19,
   "exp": 153,
   "trophies": 0,
@@ -894,7 +894,7 @@
     "level": 26
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-29T11:20:19.798Z"
  },
  {
   "tag": "#QUCYCCQ00",
@@ -903,7 +903,7 @@
   "role": "admin",
   "th": 19,
   "exp": 220,
-  "trophies": 0,
+  "trophies": 25,
   "donations": 182,
   "received": 248,
   "warPreference": "in",
@@ -942,7 +942,7 @@
   "role": "member",
   "th": 19,
   "exp": 243,
-  "trophies": 45,
+  "trophies": 58,
   "donations": 0,
   "received": 0,
   "warPreference": "out",
@@ -1016,13 +1016,13 @@
  {
   "tag": "#290GQU0V2",
   "name": "니니니",
-  "clanTag": "#2JQUQ2CPL",
-  "role": "admin",
+  "clanTag": "#2G0Q00Y8Y",
+  "role": "member",
   "th": 19,
   "exp": 230,
-  "trophies": 95,
-  "donations": 257,
-  "received": 220,
+  "trophies": 163,
+  "donations": 93,
+  "received": 128,
   "warPreference": "in",
   "heroes": [
    {
@@ -1050,7 +1050,7 @@
     "level": 30
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-29T11:20:19.798Z"
  },
  {
   "tag": "#VUYJCQG9",
@@ -1332,8 +1332,8 @@
   "role": "member",
   "th": 19,
   "exp": 222,
-  "trophies": 127,
-  "donations": 0,
+  "trophies": 185,
+  "donations": 24,
   "received": 65,
   "warPreference": "in",
   "heroes": [
@@ -1489,7 +1489,7 @@
   "th": 19,
   "exp": 253,
   "trophies": 22,
-  "donations": 92,
+  "donations": 176,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1636,45 +1636,6 @@
    }
   ],
   "firstSeen": "2026-12-29T06:00:35.700Z"
- },
- {
-  "tag": "#Q8922PC0J",
-  "name": "츤데레 아재",
-  "clanTag": "#2GRCVJQ2C",
-  "role": "admin",
-  "th": 19,
-  "exp": 238,
-  "trophies": 0,
-  "donations": 0,
-  "received": 182,
-  "warPreference": "in",
-  "heroes": [
-   {
-    "name": "Barbarian King",
-    "level": 110
-   },
-   {
-    "name": "Archer Queen",
-    "level": 110
-   },
-   {
-    "name": "Grand Warden",
-    "level": 88
-   },
-   {
-    "name": "Royal Champion",
-    "level": 56
-   },
-   {
-    "name": "Minion Prince",
-    "level": 95
-   },
-   {
-    "name": "Dragon Duke",
-    "level": 28
-   }
-  ],
-  "firstSeen": null
  },
  {
   "tag": "#GUR2GUJ8C",
@@ -1874,13 +1835,13 @@
  {
   "tag": "#RL8CQRVU",
   "name": "Good luck⭐️",
-  "clanTag": "#2GRCVJQ2C",
-  "role": "admin",
+  "clanTag": "#2G0Q00Y8Y",
+  "role": "member",
   "th": 18,
   "exp": 225,
   "trophies": 174,
-  "donations": 908,
-  "received": 528,
+  "donations": 0,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -1908,7 +1869,7 @@
     "level": 25
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-29T11:20:19.798Z"
  },
  {
   "tag": "#9YP9LY00L",
@@ -2030,13 +1991,13 @@
  {
   "tag": "#2L28PLUYQ",
   "name": "Pray for you ⭐️",
-  "clanTag": "#2GRCVJQ2C",
-  "role": "admin",
+  "clanTag": "#2G0Q00Y8Y",
+  "role": "member",
   "th": 18,
   "exp": 176,
   "trophies": 66,
-  "donations": 15,
-  "received": 259,
+  "donations": 0,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -2064,7 +2025,7 @@
     "level": 25
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-29T11:20:19.798Z"
  },
  {
   "tag": "#8PQ2C020C",
@@ -2230,7 +2191,7 @@
   "th": 18,
   "exp": 206,
   "trophies": 40,
-  "donations": 0,
+  "donations": 35,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -2303,12 +2264,12 @@
  {
   "tag": "#GJQY0CJU9",
   "name": "승진",
-  "clanTag": "#2GRCVJQ2C",
-  "role": "coLeader",
+  "clanTag": "#2G0Q00Y8Y",
+  "role": "member",
   "th": 18,
   "exp": 135,
   "trophies": 0,
-  "donations": 0,
+  "donations": 22,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -2337,7 +2298,7 @@
     "level": 24
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-29T11:20:19.798Z"
  },
  {
   "tag": "#20U9800YC",
@@ -2420,13 +2381,13 @@
  {
   "tag": "#QYJ2QPLL8",
   "name": "출발천씨팀",
-  "clanTag": "#2JQUQ2CPL",
-  "role": "admin",
+  "clanTag": "#2RVVU0PQR",
+  "role": "member",
   "th": 18,
   "exp": 187,
-  "trophies": 202,
+  "trophies": 233,
   "donations": 0,
-  "received": 89,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -2454,7 +2415,7 @@
     "level": 21
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-29T11:20:19.798Z"
  },
  {
   "tag": "#22JLYJ2GV",
@@ -2498,13 +2459,13 @@
  {
   "tag": "#R8GQ88UQ9",
   "name": "혼남",
-  "clanTag": "#2GRCVJQ2C",
-  "role": "admin",
+  "clanTag": "#2G0Q00Y8Y",
+  "role": "member",
   "th": 18,
   "exp": 161,
   "trophies": 0,
-  "donations": 114,
-  "received": 595,
+  "donations": 0,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -2532,7 +2493,7 @@
     "level": 13
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-29T11:20:19.798Z"
  },
  {
   "tag": "#8PGU29YR2",
@@ -2654,12 +2615,12 @@
  {
   "tag": "#R990Y2LLQ",
   "name": "흔남",
-  "clanTag": "#2GRCVJQ2C",
-  "role": "admin",
+  "clanTag": "#2G0Q00Y8Y",
+  "role": "member",
   "th": 18,
   "exp": 162,
   "trophies": 0,
-  "donations": 597,
+  "donations": 0,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -2688,7 +2649,7 @@
     "level": 13
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-29T11:20:19.798Z"
  },
  {
   "tag": "#Y00JUU289",
@@ -3008,8 +2969,8 @@
   "clanTag": "#2JQUQ2CPL",
   "role": "admin",
   "th": 17,
-  "exp": 189,
-  "trophies": 28,
+  "exp": 190,
+  "trophies": 45,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -3126,7 +3087,7 @@
   "role": "admin",
   "th": 16,
   "exp": 206,
-  "trophies": 9,
+  "trophies": 118,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -3200,8 +3161,8 @@
  {
   "tag": "#GVP29YP8L",
   "name": "공든탑v3",
-  "clanTag": "#2GRCVJQ2C",
-  "role": "admin",
+  "clanTag": "#2G0Q00Y8Y",
+  "role": "member",
   "th": 16,
   "exp": 88,
   "trophies": 0,
@@ -3234,7 +3195,7 @@
     "level": 12
    }
   ],
-  "firstSeen": "2026-12-12T02:22:42.976Z"
+  "firstSeen": "2026-12-29T11:20:19.798Z"
  },
  {
   "tag": "#9QQ9VUPVG",
@@ -3284,7 +3245,7 @@
   "exp": 82,
   "trophies": 0,
   "donations": 0,
-  "received": 37,
+  "received": 72,
   "warPreference": "in",
   "heroes": [
    {
@@ -3516,7 +3477,7 @@
   "role": "member",
   "th": 15,
   "exp": 116,
-  "trophies": 40,
+  "trophies": 80,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -4112,7 +4073,7 @@
   "clanTag": "#2G0Q00Y8Y",
   "role": "coLeader",
   "th": 3,
-  "exp": 2,
+  "exp": 5,
   "trophies": 0,
   "donations": 0,
   "received": 0,
