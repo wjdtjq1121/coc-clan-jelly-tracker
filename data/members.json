@@ -241,7 +241,7 @@
   "th": 19,
   "exp": 218,
   "trophies": 38,
-  "donations": 0,
+  "donations": 40,
   "received": 154,
   "warPreference": "in",
   "heroes": [
@@ -435,7 +435,7 @@
   "role": "admin",
   "th": 19,
   "exp": 252,
-  "trophies": 96,
+  "trophies": 121,
   "donations": 231,
   "received": 60,
   "warPreference": "in",
@@ -944,7 +944,7 @@
   "exp": 243,
   "trophies": 83,
   "donations": 0,
-  "received": 65,
+  "received": 105,
   "warPreference": "out",
   "heroes": [
    {
