@@ -280,7 +280,7 @@
   "th": 19,
   "exp": 233,
   "trophies": 248,
-  "donations": 333,
+  "donations": 422,
   "received": 443,
   "warPreference": "in",
   "heroes": [
@@ -435,7 +435,7 @@
   "role": "admin",
   "th": 19,
   "exp": 252,
-  "trophies": 36,
+  "trophies": 45,
   "donations": 231,
   "received": 60,
   "warPreference": "in",
@@ -982,8 +982,8 @@
   "th": 19,
   "exp": 230,
   "trophies": 25,
-  "donations": 0,
-  "received": 0,
+  "donations": 88,
+  "received": 217,
   "warPreference": "in",
   "heroes": [
    {
@@ -1177,7 +1177,7 @@
   "th": 19,
   "exp": 225,
   "trophies": 11,
-  "donations": 0,
+  "donations": 217,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1332,9 +1332,9 @@
   "role": "admin",
   "th": 19,
   "exp": 251,
-  "trophies": 28,
+  "trophies": 41,
   "donations": 128,
-  "received": 238,
+  "received": 332,
   "warPreference": "in",
   "heroes": [
    {
@@ -1412,7 +1412,7 @@
   "exp": 143,
   "trophies": 0,
   "donations": 0,
-  "received": 0,
+  "received": 88,
   "warPreference": "in",
   "heroes": [
    {
@@ -1450,7 +1450,7 @@
   "th": 19,
   "exp": 253,
   "trophies": 0,
-  "donations": 728,
+  "donations": 822,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1839,9 +1839,9 @@
   "role": "admin",
   "th": 18,
   "exp": 225,
-  "trophies": 40,
-  "donations": 379,
-  "received": 384,
+  "trophies": 80,
+  "donations": 464,
+  "received": 473,
   "warPreference": "in",
   "heroes": [
    {
@@ -1878,7 +1878,7 @@
   "role": "member",
   "th": 18,
   "exp": 231,
-  "trophies": 158,
+  "trophies": 177,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -1995,9 +1995,9 @@
   "role": "admin",
   "th": 18,
   "exp": 176,
-  "trophies": 26,
+  "trophies": 66,
   "donations": 15,
-  "received": 174,
+  "received": 259,
   "warPreference": "in",
   "heroes": [
    {
@@ -2010,7 +2010,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 84
+    "level": 85
    },
    {
     "name": "Royal Champion",
@@ -3289,7 +3289,7 @@
   "heroes": [
    {
     "name": "Barbarian King",
-    "level": 79
+    "level": 80
    },
    {
     "name": "Archer Queen",
