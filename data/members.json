@@ -1410,7 +1410,7 @@
   "role": "admin",
   "th": 19,
   "exp": 242,
-  "trophies": 396,
+  "trophies": 419,
   "donations": 31,
   "received": 0,
   "warPreference": "in",
@@ -3802,6 +3802,37 @@
   "firstSeen": null
  },
  {
+  "tag": "#QRJPV8VCV",
+  "name": "ㅔㅔㅔㅔㅔ",
+  "clanTag": "#2R8G098CP",
+  "role": "admin",
+  "th": 13,
+  "exp": 95,
+  "trophies": 0,
+  "donations": 0,
+  "received": 2,
+  "warPreference": "in",
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 22
+   },
+   {
+    "name": "Archer Queen",
+    "level": 32
+   },
+   {
+    "name": "Grand Warden",
+    "level": 11
+   },
+   {
+    "name": "Minion Prince",
+    "level": 27
+   }
+  ],
+  "firstSeen": null
+ },
+ {
   "tag": "#2UJ8UQLQL",
   "name": "오우야",
   "clanTag": "#9JP888QL",
@@ -3828,37 +3859,6 @@
    {
     "name": "Minion Prince",
     "level": 9
-   }
-  ],
-  "firstSeen": null
- },
- {
-  "tag": "#QRJPV8VCV",
-  "name": "ㅔㅔㅔㅔㅔ",
-  "clanTag": "#2R8G098CP",
-  "role": "admin",
-  "th": 12,
-  "exp": 95,
-  "trophies": 0,
-  "donations": 0,
-  "received": 2,
-  "warPreference": "in",
-  "heroes": [
-   {
-    "name": "Barbarian King",
-    "level": 22
-   },
-   {
-    "name": "Archer Queen",
-    "level": 32
-   },
-   {
-    "name": "Grand Warden",
-    "level": 11
-   },
-   {
-    "name": "Minion Prince",
-    "level": 27
    }
   ],
   "firstSeen": null
