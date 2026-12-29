@@ -669,7 +669,7 @@
   "role": "member",
   "th": 19,
   "exp": 232,
-  "trophies": 66,
+  "trophies": 94,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -904,7 +904,7 @@
   "th": 19,
   "exp": 220,
   "trophies": 25,
-  "donations": 0,
+  "donations": 60,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -944,7 +944,7 @@
   "exp": 243,
   "trophies": 83,
   "donations": 0,
-  "received": 0,
+  "received": 65,
   "warPreference": "out",
   "heroes": [
    {
@@ -1099,7 +1099,7 @@
   "th": 19,
   "exp": 140,
   "trophies": 0,
-  "donations": 0,
+  "donations": 124,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1137,7 +1137,7 @@
   "role": "member",
   "th": 19,
   "exp": 158,
-  "trophies": 0,
+  "trophies": 26,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -1250,13 +1250,13 @@
  {
   "tag": "#PCPC8PU8",
   "name": "에드가",
-  "clanTag": "#2JQUQ2CPL",
-  "role": "admin",
+  "clanTag": "#2RVVU0PQR",
+  "role": "member",
   "th": 19,
   "exp": 234,
   "trophies": 18,
   "donations": 0,
-  "received": 59,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -1284,7 +1284,7 @@
     "level": 28
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-29T15:20:22.509Z"
  },
  {
   "tag": "#URCG9QV",
@@ -1334,7 +1334,7 @@
   "exp": 222,
   "trophies": 205,
   "donations": 24,
-  "received": 69,
+  "received": 129,
   "warPreference": "in",
   "heroes": [
    {
@@ -1489,7 +1489,7 @@
   "th": 19,
   "exp": 253,
   "trophies": 49,
-  "donations": 30,
+  "donations": 113,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1607,7 +1607,7 @@
   "exp": 233,
   "trophies": 0,
   "donations": 93,
-  "received": 0,
+  "received": 124,
   "warPreference": "in",
   "heroes": [
    {
@@ -1722,7 +1722,7 @@
   "role": "member",
   "th": 19,
   "exp": 250,
-  "trophies": 417,
+  "trophies": 443,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -1878,7 +1878,7 @@
   "role": "member",
   "th": 18,
   "exp": 225,
-  "trophies": 174,
+  "trophies": 185,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -2386,7 +2386,7 @@
   "th": 18,
   "exp": 205,
   "trophies": 32,
-  "donations": 24,
+  "donations": 89,
   "received": 0,
   "warPreference": "out",
   "heroes": [
@@ -3516,9 +3516,9 @@
   "role": "member",
   "th": 15,
   "exp": 116,
-  "trophies": 80,
+  "trophies": 120,
   "donations": 59,
-  "received": 0,
+  "received": 83,
   "warPreference": "in",
   "heroes": [
    {
