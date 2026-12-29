@@ -125,7 +125,7 @@
   "exp": 251,
   "trophies": 0,
   "donations": 0,
-  "received": 281,
+  "received": 374,
   "warPreference": "in",
   "heroes": [
    {
@@ -435,7 +435,7 @@
   "role": "admin",
   "th": 19,
   "exp": 252,
-  "trophies": 45,
+  "trophies": 75,
   "donations": 231,
   "received": 60,
   "warPreference": "in",
@@ -669,7 +669,7 @@
   "role": "member",
   "th": 19,
   "exp": 232,
-  "trophies": 26,
+  "trophies": 66,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -749,7 +749,7 @@
   "exp": 222,
   "trophies": 0,
   "donations": 93,
-  "received": 0,
+  "received": 92,
   "warPreference": "in",
   "heroes": [
    {
@@ -981,7 +981,7 @@
   "role": "admin",
   "th": 19,
   "exp": 230,
-  "trophies": 83,
+  "trophies": 100,
   "donations": 88,
   "received": 279,
   "warPreference": "in",
@@ -1215,7 +1215,7 @@
   "role": "admin",
   "th": 19,
   "exp": 225,
-  "trophies": 39,
+  "trophies": 48,
   "donations": 279,
   "received": 0,
   "warPreference": "in",
@@ -1410,7 +1410,7 @@
   "role": "admin",
   "th": 19,
   "exp": 242,
-  "trophies": 355,
+  "trophies": 396,
   "donations": 31,
   "received": 0,
   "warPreference": "in",
@@ -1460,7 +1460,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 99
+    "level": 100
    },
    {
     "name": "Grand Warden",
@@ -1489,7 +1489,7 @@
   "th": 19,
   "exp": 253,
   "trophies": 22,
-  "donations": 0,
+  "donations": 92,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1527,7 +1527,7 @@
   "role": "admin",
   "th": 19,
   "exp": 277,
-  "trophies": 61,
+  "trophies": 83,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -1606,7 +1606,7 @@
   "th": 19,
   "exp": 233,
   "trophies": 0,
-  "donations": 0,
+  "donations": 93,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1722,7 +1722,7 @@
   "role": "admin",
   "th": 19,
   "exp": 250,
-  "trophies": 66,
+  "trophies": 264,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -3161,8 +3161,8 @@
  {
   "tag": "#GV8CGG2GU",
   "name": "shdow",
-  "clanTag": "#2JQUQ2CPL",
-  "role": "admin",
+  "clanTag": "#2RVVU0PQR",
+  "role": "member",
   "th": 16,
   "exp": 149,
   "trophies": 0,
@@ -3195,7 +3195,7 @@
     "level": 14
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-29T10:00:24.358Z"
  },
  {
   "tag": "#GVP29YP8L",
