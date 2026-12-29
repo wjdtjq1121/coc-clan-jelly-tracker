@@ -279,7 +279,7 @@
   "role": "member",
   "th": 19,
   "exp": 233,
-  "trophies": 513,
+  "trophies": 553,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -357,7 +357,7 @@
   "role": "member",
   "th": 19,
   "exp": 244,
-  "trophies": 422,
+  "trophies": 436,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -786,7 +786,7 @@
   "role": "member",
   "th": 19,
   "exp": 161,
-  "trophies": 10,
+  "trophies": 27,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -1372,7 +1372,7 @@
   "th": 19,
   "exp": 242,
   "trophies": 632,
-  "donations": 0,
+  "donations": 57,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1802,7 +1802,7 @@
   "exp": 234,
   "trophies": 47,
   "donations": 85,
-  "received": 0,
+  "received": 55,
   "warPreference": "in",
   "heroes": [
    {
@@ -2426,7 +2426,7 @@
   "exp": 241,
   "trophies": 178,
   "donations": 0,
-  "received": 87,
+  "received": 89,
   "warPreference": "in",
   "heroes": [
    {
@@ -3317,13 +3317,13 @@
  {
   "tag": "#298J0QYQY",
   "name": "토고",
-  "clanTag": "#2G0Q00Y8Y",
+  "clanTag": "#2RVVU0PQR",
   "role": "member",
   "th": 16,
   "exp": 175,
-  "trophies": 33,
+  "trophies": 45,
   "donations": 0,
-  "received": 78,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -3351,7 +3351,7 @@
     "level": 9
    }
   ],
-  "firstSeen": "2026-12-29T13:20:24.616Z"
+  "firstSeen": "2026-12-29T22:30:21.348Z"
  },
  {
   "tag": "#2QGLLJ202",

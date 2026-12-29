@@ -1941,5 +1941,14 @@
   "name": "wooksama",
   "clanTag": "#2JQUQ2CPL",
   "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2026-12-29T22:30:21.348Z",
+  "tag": "#298J0QYQY",
+  "name": "토고",
+  "clanTag": "#2RVVU0PQR",
+  "from": "#2G0Q00Y8Y",
+  "th": 16
  }
 ]
