@@ -1897,5 +1897,23 @@
   "clanTag": "#2RVVU0PQR",
   "from": "#2JQUQ2CPL",
   "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2026-12-29T16:20:22.486Z",
+  "tag": "#YCGCUUC9U",
+  "name": "Daniel",
+  "clanTag": "#2JQUQ2CPL",
+  "from": "#2R8G098CP",
+  "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2026-12-29T16:20:22.486Z",
+  "tag": "#8RRVY8UY0",
+  "name": "Alexandre",
+  "clanTag": "#2JQUQ2CPL",
+  "from": "#2R8G098CP",
+  "th": 19
  }
 ]
