@@ -1950,5 +1950,30 @@
   "clanTag": "#2RVVU0PQR",
   "from": "#2G0Q00Y8Y",
   "th": 16
+ },
+ {
+  "type": "move",
+  "at": "2026-12-29T23:40:22.966Z",
+  "tag": "#20U9800YC",
+  "name": "온타임피트니스",
+  "clanTag": "#2R8G098CP",
+  "from": "#2JQUQ2CPL",
+  "th": 18
+ },
+ {
+  "type": "join",
+  "at": "2026-12-29T23:40:22.966Z",
+  "tag": "#L99YG0CQ",
+  "name": "wooksama",
+  "clanTag": "#2R8G098CP",
+  "th": 19
+ },
+ {
+  "type": "leave",
+  "at": "2026-12-29T23:40:22.966Z",
+  "tag": "#QPV2QLJUV",
+  "name": "gunwxx",
+  "clanTag": "#2JQUQ2CPL",
+  "th": 17
  }
 ]
