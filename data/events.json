@@ -1852,5 +1852,41 @@
   "clanTag": "#2G0Q00Y8Y",
   "from": "#2R8G098CP",
   "th": 16
+ },
+ {
+  "type": "move",
+  "at": "2026-12-29T14:20:19.933Z",
+  "tag": "#QUCYCCQ00",
+  "name": "권기백",
+  "clanTag": "#2JQUQ2CPL",
+  "from": "#2GRCVJQ2C",
+  "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2026-12-29T14:20:19.933Z",
+  "tag": "#9J2JQUGP",
+  "name": "졸렬BoY",
+  "clanTag": "#2RVVU0PQR",
+  "from": "#2JQUQ2CPL",
+  "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2026-12-29T14:20:19.933Z",
+  "tag": "#2G9GJVPR",
+  "name": "ORLFA LEE",
+  "clanTag": "#2RVVU0PQR",
+  "from": "#2JQUQ2CPL",
+  "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2026-12-29T14:20:19.933Z",
+  "tag": "#R282YVGRJ",
+  "name": "또히낭군",
+  "clanTag": "#2RVVU0PQR",
+  "from": "#2G0Q00Y8Y",
+  "th": 15
  }
 ]
