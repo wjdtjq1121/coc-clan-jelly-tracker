@@ -1374,5 +1374,48 @@
   "name": "jason",
   "clanTag": "#2R8G098CP",
   "th": 18
+ },
+ {
+  "type": "join",
+  "at": "2026-12-29T03:00:21.605Z",
+  "tag": "#VUYJCQG9",
+  "name": "대륙간탄도미사일",
+  "clanTag": "#2RVVU0PQR",
+  "th": 19
+ },
+ {
+  "type": "join",
+  "at": "2026-12-29T03:00:21.605Z",
+  "tag": "#GYPV2PLU8",
+  "name": "선이가해줌!!!",
+  "clanTag": "#2RVVU0PQR",
+  "th": 17
+ },
+ {
+  "type": "move",
+  "at": "2026-12-29T03:00:21.605Z",
+  "tag": "#R00GY200C",
+  "name": "⁰¹선이♡",
+  "clanTag": "#2G9LQG029",
+  "from": "#2R8G098CP",
+  "th": 6
+ },
+ {
+  "type": "move",
+  "at": "2026-12-29T03:00:21.605Z",
+  "tag": "#GJQ009P98",
+  "name": "대표님!",
+  "clanTag": "#2G9LQG029",
+  "from": "#2JQUQ2CPL",
+  "th": 8
+ },
+ {
+  "type": "move",
+  "at": "2026-12-29T03:00:21.605Z",
+  "tag": "#GQ99CCGVR",
+  "name": "선이마자!!",
+  "clanTag": "#2G9LQG029",
+  "from": "#2GRCVJQ2C",
+  "th": 7
  }
 ]
