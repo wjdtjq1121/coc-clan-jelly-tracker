@@ -1451,5 +1451,95 @@
   "clanTag": "#2R8G098CP",
   "from": "#2JQUQ2CPL",
   "th": 18
+ },
+ {
+  "type": "move",
+  "at": "2026-12-29T06:00:35.700Z",
+  "tag": "#28CQJL8U0",
+  "name": "MOSFET",
+  "clanTag": "#2GRCVJQ2C",
+  "from": "#2JQUQ2CPL",
+  "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2026-12-29T06:00:35.700Z",
+  "tag": "#9J2JQUGP",
+  "name": "졸렬BoY",
+  "clanTag": "#2G0Q00Y8Y",
+  "from": "#2JQUQ2CPL",
+  "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2026-12-29T06:00:35.700Z",
+  "tag": "#VRJ2G20V",
+  "name": "츠바오",
+  "clanTag": "#2G0Q00Y8Y",
+  "from": "#2GRCVJQ2C",
+  "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2026-12-29T06:00:35.700Z",
+  "tag": "#UG9R2098",
+  "name": "은지최고",
+  "clanTag": "#2G0Q00Y8Y",
+  "from": "#2JQUQ2CPL",
+  "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2026-12-29T06:00:35.700Z",
+  "tag": "#GUR2GUJ8C",
+  "name": "킴바오",
+  "clanTag": "#2G0Q00Y8Y",
+  "from": "#2JQUQ2CPL",
+  "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2026-12-29T06:00:35.700Z",
+  "tag": "#GJY2YY9VJ",
+  "name": "찰쓰",
+  "clanTag": "#2G0Q00Y8Y",
+  "from": "#2GRCVJQ2C",
+  "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2026-12-29T06:00:35.700Z",
+  "tag": "#CGV0YL22",
+  "name": "Bisu",
+  "clanTag": "#2G0Q00Y8Y",
+  "from": "#2JQUQ2CPL",
+  "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2026-12-29T06:00:35.700Z",
+  "tag": "#GYGG2L0GR",
+  "name": "런던",
+  "clanTag": "#2G0Q00Y8Y",
+  "from": "#2JQUQ2CPL",
+  "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2026-12-29T06:00:35.700Z",
+  "tag": "#R00RC802P",
+  "name": "뚱바오",
+  "clanTag": "#2G0Q00Y8Y",
+  "from": "#2JQUQ2CPL",
+  "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2026-12-29T06:00:35.700Z",
+  "tag": "#R0U29JUUY",
+  "name": "런던지원계정",
+  "clanTag": "#2G0Q00Y8Y",
+  "from": "#2JQUQ2CPL",
+  "th": 19
  }
 ]
