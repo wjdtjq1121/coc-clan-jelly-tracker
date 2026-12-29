@@ -80,13 +80,13 @@
  {
   "tag": "#GYLPLCC9",
   "name": "bins",
-  "clanTag": "#2GRCVJQ2C",
-  "role": "admin",
+  "clanTag": "#2JQUQ2CPL",
+  "role": "member",
   "th": 19,
   "exp": 254,
   "trophies": 115,
-  "donations": 87,
-  "received": 180,
+  "donations": 0,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -114,7 +114,7 @@
     "level": 26
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-29T12:20:21.986Z"
  },
  {
   "tag": "#CGV0YL22",
@@ -242,7 +242,7 @@
   "exp": 218,
   "trophies": 38,
   "donations": 0,
-  "received": 60,
+  "received": 154,
   "warPreference": "in",
   "heroes": [
    {
@@ -353,11 +353,11 @@
  {
   "tag": "#QJCL88YCC",
   "name": "kfc",
-  "clanTag": "#2JQUQ2CPL",
-  "role": "admin",
+  "clanTag": "#2R8G098CP",
+  "role": "member",
   "th": 19,
   "exp": 244,
-  "trophies": 163,
+  "trophies": 401,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -387,13 +387,13 @@
     "level": 29
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-29T12:20:21.986Z"
  },
  {
   "tag": "#QVPPVV090",
   "name": "koc",
-  "clanTag": "#2GRCVJQ2C",
-  "role": "admin",
+  "clanTag": "#2JQUQ2CPL",
+  "role": "member",
   "th": 19,
   "exp": 235,
   "trophies": 49,
@@ -426,7 +426,7 @@
     "level": 30
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-29T12:20:21.986Z"
  },
  {
   "tag": "#QYUV29Y",
@@ -1020,7 +1020,7 @@
   "role": "member",
   "th": 19,
   "exp": 230,
-  "trophies": 163,
+  "trophies": 182,
   "donations": 93,
   "received": 128,
   "warPreference": "in",
@@ -1256,7 +1256,7 @@
   "exp": 234,
   "trophies": 18,
   "donations": 0,
-  "received": 0,
+  "received": 19,
   "warPreference": "in",
   "heroes": [
    {
@@ -1406,12 +1406,12 @@
  {
   "tag": "#QV9U9Q08V",
   "name": "장밀크",
-  "clanTag": "#2R8G098CP",
-  "role": "admin",
+  "clanTag": "#2RVVU0PQR",
+  "role": "member",
   "th": 19,
   "exp": 242,
-  "trophies": 419,
-  "donations": 31,
+  "trophies": 521,
+  "donations": 0,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1440,7 +1440,7 @@
     "level": 29
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-29T12:20:21.986Z"
  },
  {
   "tag": "#GUGQ2U908",
@@ -1484,12 +1484,12 @@
  {
   "tag": "#9J2JQUGP",
   "name": "졸렬BoY",
-  "clanTag": "#2G0Q00Y8Y",
+  "clanTag": "#2JQUQ2CPL",
   "role": "member",
   "th": 19,
   "exp": 253,
   "trophies": 22,
-  "donations": 176,
+  "donations": 0,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1518,46 +1518,7 @@
     "level": 27
    }
   ],
-  "firstSeen": "2026-12-29T06:00:35.700Z"
- },
- {
-  "tag": "#UJRJC0P2",
-  "name": "찐찐대장님",
-  "clanTag": "#2R8G098CP",
-  "role": "admin",
-  "th": 19,
-  "exp": 277,
-  "trophies": 83,
-  "donations": 0,
-  "received": 0,
-  "warPreference": "in",
-  "heroes": [
-   {
-    "name": "Barbarian King",
-    "level": 110
-   },
-   {
-    "name": "Archer Queen",
-    "level": 115
-   },
-   {
-    "name": "Grand Warden",
-    "level": 90
-   },
-   {
-    "name": "Royal Champion",
-    "level": 57
-   },
-   {
-    "name": "Minion Prince",
-    "level": 100
-   },
-   {
-    "name": "Dragon Duke",
-    "level": 30
-   }
-  ],
-  "firstSeen": null
+  "firstSeen": "2026-12-29T12:20:21.986Z"
  },
  {
   "tag": "#GJY2YY9VJ",
@@ -1638,6 +1599,45 @@
   "firstSeen": "2026-12-29T06:00:35.700Z"
  },
  {
+  "tag": "#Q8922PC0J",
+  "name": "츤데레 아재",
+  "clanTag": "#2R8G098CP",
+  "role": "member",
+  "th": 19,
+  "exp": 238,
+  "trophies": 0,
+  "donations": 0,
+  "received": 0,
+  "warPreference": "in",
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 110
+   },
+   {
+    "name": "Archer Queen",
+    "level": 110
+   },
+   {
+    "name": "Grand Warden",
+    "level": 88
+   },
+   {
+    "name": "Royal Champion",
+    "level": 56
+   },
+   {
+    "name": "Minion Prince",
+    "level": 95
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 28
+   }
+  ],
+  "firstSeen": "2026-12-29T12:20:21.986Z"
+ },
+ {
   "tag": "#GUR2GUJ8C",
   "name": "킴바오",
   "clanTag": "#2G0Q00Y8Y",
@@ -1679,11 +1679,11 @@
  {
   "tag": "#QP80YRR9",
   "name": "파이리리자몽",
-  "clanTag": "#2GRCVJQ2C",
-  "role": "admin",
+  "clanTag": "#2G0Q00Y8Y",
+  "role": "member",
   "th": 19,
   "exp": 250,
-  "trophies": 264,
+  "trophies": 417,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -1713,16 +1713,16 @@
     "level": 28
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-29T12:20:21.986Z"
  },
  {
   "tag": "#YYVU280R",
   "name": "홍이1호",
-  "clanTag": "#2R8G098CP",
-  "role": "admin",
+  "clanTag": "#2JQUQ2CPL",
+  "role": "member",
   "th": 19,
   "exp": 270,
-  "trophies": 0,
+  "trophies": 18,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -1752,13 +1752,13 @@
     "level": 27
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-29T12:20:21.986Z"
  },
  {
   "tag": "#2CQUVY00V",
   "name": "홍이2호",
-  "clanTag": "#2R8G098CP",
-  "role": "admin",
+  "clanTag": "#2JQUQ2CPL",
+  "role": "member",
   "th": 19,
   "exp": 248,
   "trophies": 0,
@@ -1791,18 +1791,18 @@
     "level": 25
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-29T12:20:21.986Z"
  },
  {
   "tag": "#LLUYVQ08P",
   "name": "CubanaDouble",
-  "clanTag": "#2JQUQ2CPL",
-  "role": "admin",
+  "clanTag": "#2RVVU0PQR",
+  "role": "member",
   "th": 18,
   "exp": 234,
   "trophies": 24,
-  "donations": 317,
-  "received": 171,
+  "donations": 0,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -1830,7 +1830,7 @@
     "level": 21
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-29T12:20:21.986Z"
  },
  {
   "tag": "#RL8CQRVU",
@@ -2498,8 +2498,8 @@
  {
   "tag": "#8PGU29YR2",
   "name": "홍이3호",
-  "clanTag": "#2R8G098CP",
-  "role": "admin",
+  "clanTag": "#2RVVU0PQR",
+  "role": "member",
   "th": 18,
   "exp": 234,
   "trophies": 0,
@@ -2532,17 +2532,17 @@
     "level": 21
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-29T12:20:21.986Z"
  },
  {
   "tag": "#PP809RCVV",
   "name": "홍이4호",
-  "clanTag": "#2R8G098CP",
-  "role": "admin",
+  "clanTag": "#2RVVU0PQR",
+  "role": "member",
   "th": 18,
   "exp": 224,
   "trophies": 0,
-  "donations": 2,
+  "donations": 0,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -2571,18 +2571,18 @@
     "level": 20
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-29T12:20:21.986Z"
  },
  {
   "tag": "#289GCV8U",
   "name": "효도 잇세이",
-  "clanTag": "#2JQUQ2CPL",
-  "role": "admin",
+  "clanTag": "#2RVVU0PQR",
+  "role": "member",
   "th": 18,
   "exp": 237,
   "trophies": 0,
-  "donations": 85,
-  "received": 263,
+  "donations": 0,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -2610,7 +2610,7 @@
     "level": 21
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-29T12:20:21.986Z"
  },
  {
   "tag": "#R990Y2LLQ",
@@ -2892,7 +2892,7 @@
   "role": "admin",
   "th": 17,
   "exp": 216,
-  "trophies": 25,
+  "trophies": 212,
   "donations": 0,
   "received": 0,
   "warPreference": "out",
@@ -2919,7 +2919,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 18
+    "level": 19
    }
   ],
   "firstSeen": null
@@ -3005,8 +3005,8 @@
  {
   "tag": "#QUPUUGR8J",
   "name": "홍이5호",
-  "clanTag": "#2R8G098CP",
-  "role": "admin",
+  "clanTag": "#2RVVU0PQR",
+  "role": "member",
   "th": 17,
   "exp": 170,
   "trophies": 0,
@@ -3039,7 +3039,7 @@
     "level": 17
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-29T12:20:21.986Z"
  },
  {
   "tag": "#QP229GYL2",
@@ -3083,11 +3083,11 @@
  {
   "tag": "#8YR99RVU",
   "name": "MeltingACE",
-  "clanTag": "#2JQUQ2CPL",
-  "role": "admin",
+  "clanTag": "#2RVVU0PQR",
+  "role": "member",
   "th": 16,
   "exp": 206,
-  "trophies": 118,
+  "trophies": 158,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -3117,7 +3117,7 @@
     "level": 15
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-29T12:20:21.986Z"
  },
  {
   "tag": "#GV8CGG2GU",
