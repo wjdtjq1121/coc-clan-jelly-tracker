@@ -1442,5 +1442,14 @@
   "name": "- ` 천마 바라기 ´ -",
   "clanTag": "#2RVVU0PQR",
   "th": 16
+ },
+ {
+  "type": "move",
+  "at": "2026-12-29T05:00:33.414Z",
+  "tag": "#QJ8GYCU9P",
+  "name": "범두",
+  "clanTag": "#2R8G098CP",
+  "from": "#2JQUQ2CPL",
+  "th": 18
  }
 ]

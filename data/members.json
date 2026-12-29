@@ -86,7 +86,7 @@
   "exp": 254,
   "trophies": 35,
   "donations": 87,
-  "received": 120,
+  "received": 180,
   "warPreference": "in",
   "heroes": [
    {
@@ -124,8 +124,8 @@
   "th": 19,
   "exp": 251,
   "trophies": 0,
-  "donations": 140,
-  "received": 746,
+  "donations": 257,
+  "received": 869,
   "warPreference": "in",
   "heroes": [
    {
@@ -476,7 +476,7 @@
   "exp": 232,
   "trophies": 40,
   "donations": 322,
-  "received": 0,
+  "received": 64,
   "warPreference": "in",
   "heroes": [
    {
@@ -514,7 +514,7 @@
   "th": 19,
   "exp": 224,
   "trophies": 28,
-  "donations": 0,
+  "donations": 70,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1020,7 +1020,7 @@
   "role": "admin",
   "th": 19,
   "exp": 230,
-  "trophies": 68,
+  "trophies": 95,
   "donations": 79,
   "received": 180,
   "warPreference": "in",
@@ -1164,7 +1164,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 27
+    "level": 28
    }
   ],
   "firstSeen": null
@@ -1215,7 +1215,7 @@
   "role": "admin",
   "th": 19,
   "exp": 225,
-  "trophies": 11,
+  "trophies": 22,
   "donations": 279,
   "received": 0,
   "warPreference": "in",
@@ -1332,9 +1332,9 @@
   "role": "member",
   "th": 19,
   "exp": 222,
-  "trophies": 49,
+  "trophies": 89,
   "donations": 0,
-  "received": 64,
+  "received": 65,
   "warPreference": "in",
   "heroes": [
    {
@@ -1371,7 +1371,7 @@
   "role": "admin",
   "th": 19,
   "exp": 251,
-  "trophies": 83,
+  "trophies": 133,
   "donations": 128,
   "received": 332,
   "warPreference": "in",
@@ -1410,7 +1410,7 @@
   "role": "admin",
   "th": 19,
   "exp": 242,
-  "trophies": 17,
+  "trophies": 66,
   "donations": 31,
   "received": 0,
   "warPreference": "in",
@@ -1527,7 +1527,7 @@
   "role": "admin",
   "th": 19,
   "exp": 277,
-  "trophies": 31,
+  "trophies": 61,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -1722,7 +1722,7 @@
   "role": "admin",
   "th": 19,
   "exp": 250,
-  "trophies": 55,
+  "trophies": 66,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -2074,7 +2074,7 @@
   "th": 18,
   "exp": 223,
   "trophies": 0,
-  "donations": 36,
+  "donations": 96,
   "received": 0,
   "warPreference": "out",
   "heroes": [
@@ -2225,13 +2225,13 @@
  {
   "tag": "#QJ8GYCU9P",
   "name": "범두",
-  "clanTag": "#2JQUQ2CPL",
-  "role": "admin",
+  "clanTag": "#2R8G098CP",
+  "role": "member",
   "th": 18,
   "exp": 206,
-  "trophies": 0,
+  "trophies": 40,
   "donations": 0,
-  "received": 89,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -2259,7 +2259,7 @@
     "level": 25
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-29T05:00:33.414Z"
  },
  {
   "tag": "#YYUCPLPLJ",
@@ -2581,7 +2581,7 @@
   "th": 18,
   "exp": 224,
   "trophies": 0,
-  "donations": 0,
+  "donations": 2,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -3360,7 +3360,7 @@
   "role": "member",
   "th": 16,
   "exp": 175,
-  "trophies": 8,
+  "trophies": 33,
   "donations": 12,
   "received": 82,
   "warPreference": "in",
@@ -3841,7 +3841,7 @@
   "exp": 95,
   "trophies": 0,
   "donations": 0,
-  "received": 0,
+  "received": 2,
   "warPreference": "in",
   "heroes": [
    {
