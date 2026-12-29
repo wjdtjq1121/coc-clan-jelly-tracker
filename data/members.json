@@ -84,7 +84,7 @@
   "role": "member",
   "th": 19,
   "exp": 254,
-  "trophies": 115,
+  "trophies": 124,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -124,7 +124,7 @@
   "th": 19,
   "exp": 251,
   "trophies": 0,
-  "donations": 22,
+  "donations": 100,
   "received": 467,
   "warPreference": "in",
   "heroes": [
@@ -357,7 +357,7 @@
   "role": "member",
   "th": 19,
   "exp": 244,
-  "trophies": 401,
+  "trophies": 422,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -396,7 +396,7 @@
   "role": "member",
   "th": 19,
   "exp": 235,
-  "trophies": 49,
+  "trophies": 86,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -942,7 +942,7 @@
   "role": "member",
   "th": 19,
   "exp": 243,
-  "trophies": 58,
+  "trophies": 83,
   "donations": 0,
   "received": 0,
   "warPreference": "out",
@@ -1215,7 +1215,7 @@
   "role": "admin",
   "th": 19,
   "exp": 225,
-  "trophies": 48,
+  "trophies": 60,
   "donations": 279,
   "received": 0,
   "warPreference": "in",
@@ -1256,7 +1256,7 @@
   "exp": 234,
   "trophies": 18,
   "donations": 0,
-  "received": 19,
+  "received": 59,
   "warPreference": "in",
   "heroes": [
    {
@@ -1371,7 +1371,7 @@
   "role": "member",
   "th": 19,
   "exp": 251,
-  "trophies": 133,
+  "trophies": 153,
   "donations": 188,
   "received": 0,
   "warPreference": "in",
@@ -1410,7 +1410,7 @@
   "role": "member",
   "th": 19,
   "exp": 242,
-  "trophies": 521,
+  "trophies": 621,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -1488,8 +1488,8 @@
   "role": "member",
   "th": 19,
   "exp": 253,
-  "trophies": 22,
-  "donations": 0,
+  "trophies": 49,
+  "donations": 40,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1519,6 +1519,45 @@
    }
   ],
   "firstSeen": "2026-12-29T12:20:21.986Z"
+ },
+ {
+  "tag": "#UJRJC0P2",
+  "name": "찐찐대장님",
+  "clanTag": "#2GRCVJQ2C",
+  "role": "member",
+  "th": 19,
+  "exp": 277,
+  "trophies": 83,
+  "donations": 0,
+  "received": 0,
+  "warPreference": "in",
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 110
+   },
+   {
+    "name": "Archer Queen",
+    "level": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 57
+   },
+   {
+    "name": "Minion Prince",
+    "level": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 30
+   }
+  ],
+  "firstSeen": "2026-12-29T13:20:24.616Z"
  },
  {
   "tag": "#GJY2YY9VJ",
@@ -1801,7 +1840,7 @@
   "th": 18,
   "exp": 234,
   "trophies": 24,
-  "donations": 0,
+  "donations": 55,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -2580,9 +2619,9 @@
   "role": "member",
   "th": 18,
   "exp": 237,
-  "trophies": 0,
+  "trophies": 27,
   "donations": 0,
-  "received": 0,
+  "received": 55,
   "warPreference": "in",
   "heroes": [
    {
@@ -2931,7 +2970,7 @@
   "role": "admin",
   "th": 17,
   "exp": 214,
-  "trophies": 456,
+  "trophies": 469,
   "donations": 77,
   "received": 0,
   "warPreference": "in",
@@ -3317,13 +3356,13 @@
  {
   "tag": "#298J0QYQY",
   "name": "토고",
-  "clanTag": "#2R8G098CP",
+  "clanTag": "#2G0Q00Y8Y",
   "role": "member",
   "th": 16,
   "exp": 175,
   "trophies": 33,
-  "donations": 12,
-  "received": 82,
+  "donations": 0,
+  "received": 78,
   "warPreference": "in",
   "heroes": [
    {
@@ -3351,7 +3390,7 @@
     "level": 9
    }
   ],
-  "firstSeen": "2026-12-23T23:30:21.974Z"
+  "firstSeen": "2026-12-29T13:20:24.616Z"
  },
  {
   "tag": "#2QGLLJ202",
