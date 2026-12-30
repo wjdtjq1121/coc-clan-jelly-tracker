@@ -124,7 +124,7 @@
   "th": 19,
   "exp": 251,
   "trophies": 0,
-  "donations": 100,
+  "donations": 152,
   "received": 559,
   "warPreference": "in",
   "heroes": [
@@ -1020,9 +1020,9 @@
   "role": "member",
   "th": 19,
   "exp": 230,
-  "trophies": 245,
+  "trophies": 285,
   "donations": 187,
-  "received": 221,
+  "received": 273,
   "warPreference": "in",
   "heroes": [
    {
@@ -1371,7 +1371,7 @@
   "role": "member",
   "th": 19,
   "exp": 251,
-  "trophies": 417,
+  "trophies": 428,
   "donations": 312,
   "received": 0,
   "warPreference": "in",
@@ -1488,7 +1488,7 @@
   "role": "member",
   "th": 19,
   "exp": 253,
-  "trophies": 58,
+  "trophies": 66,
   "donations": 279,
   "received": 0,
   "warPreference": "in",
@@ -1831,6 +1831,45 @@
    }
   ],
   "firstSeen": "2026-12-29T12:20:21.986Z"
+ },
+ {
+  "tag": "#Y00JUU289",
+  "name": "Cheneee",
+  "clanTag": "#2JQUQ2CPL",
+  "role": "admin",
+  "th": 18,
+  "exp": 212,
+  "trophies": 0,
+  "donations": 0,
+  "received": 0,
+  "warPreference": "out",
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 100
+   },
+   {
+    "name": "Archer Queen",
+    "level": 100
+   },
+   {
+    "name": "Grand Warden",
+    "level": 75
+   },
+   {
+    "name": "Royal Champion",
+    "level": 50
+   },
+   {
+    "name": "Minion Prince",
+    "level": 90
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 20
+   }
+  ],
+  "firstSeen": null
  },
  {
   "tag": "#LLUYVQ08P",
@@ -2691,45 +2730,6 @@
   "firstSeen": "2026-12-29T11:20:19.798Z"
  },
  {
-  "tag": "#Y00JUU289",
-  "name": "Cheneee",
-  "clanTag": "#2JQUQ2CPL",
-  "role": "admin",
-  "th": 17,
-  "exp": 212,
-  "trophies": 0,
-  "donations": 0,
-  "received": 0,
-  "warPreference": "out",
-  "heroes": [
-   {
-    "name": "Barbarian King",
-    "level": 100
-   },
-   {
-    "name": "Archer Queen",
-    "level": 100
-   },
-   {
-    "name": "Grand Warden",
-    "level": 75
-   },
-   {
-    "name": "Royal Champion",
-    "level": 50
-   },
-   {
-    "name": "Minion Prince",
-    "level": 90
-   },
-   {
-    "name": "Dragon Duke",
-    "level": 20
-   }
-  ],
-  "firstSeen": null
- },
- {
   "tag": "#8UYPCY09V",
   "name": "KOREA-수빈",
   "clanTag": "#2G0Q00Y8Y",
@@ -3320,7 +3320,7 @@
   "clanTag": "#2RVVU0PQR",
   "role": "member",
   "th": 16,
-  "exp": 175,
+  "exp": 176,
   "trophies": 479,
   "donations": 0,
   "received": 0,
@@ -3869,7 +3869,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 19
+    "level": 20
    },
    {
     "name": "Minion Prince",
