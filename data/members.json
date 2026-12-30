@@ -474,9 +474,9 @@
   "role": "member",
   "th": 19,
   "exp": 232,
-  "trophies": 195,
+  "trophies": 235,
   "donations": 145,
-  "received": 0,
+  "received": 64,
   "warPreference": "in",
   "heroes": [
    {
@@ -942,8 +942,8 @@
   "role": "member",
   "th": 19,
   "exp": 243,
-  "trophies": 91,
-  "donations": 0,
+  "trophies": 131,
+  "donations": 64,
   "received": 124,
   "warPreference": "out",
   "heroes": [
