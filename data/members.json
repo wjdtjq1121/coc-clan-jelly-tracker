@@ -524,7 +524,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 70
+    "level": 71
    },
    {
     "name": "Grand Warden",
@@ -669,7 +669,7 @@
   "role": "admin",
   "th": 19,
   "exp": 232,
-  "trophies": 112,
+  "trophies": 128,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -1956,7 +1956,7 @@
   "role": "admin",
   "th": 18,
   "exp": 231,
-  "trophies": 257,
+  "trophies": 270,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -3087,7 +3087,7 @@
   "role": "admin",
   "th": 16,
   "exp": 206,
-  "trophies": 188,
+  "trophies": 199,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
