@@ -41,8 +41,8 @@
  {
   "tag": "#22J8Y09VL",
   "name": "Alexio",
-  "clanTag": "#2R8G098CP",
-  "role": "admin",
+  "clanTag": "#2RVVU0PQR",
+  "role": "member",
   "th": 19,
   "exp": 237,
   "trophies": 0,
@@ -75,7 +75,7 @@
     "level": 26
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-30T05:30:22.367Z"
  },
  {
   "tag": "#GYLPLCC9",
@@ -158,8 +158,8 @@
  {
   "tag": "#YCGCUUC9U",
   "name": "Daniel",
-  "clanTag": "#2JQUQ2CPL",
-  "role": "admin",
+  "clanTag": "#2R8G098CP",
+  "role": "member",
   "th": 19,
   "exp": 219,
   "trophies": 0,
@@ -192,7 +192,7 @@
     "level": 25
    }
   ],
-  "firstSeen": "2026-12-29T16:20:22.486Z"
+  "firstSeen": "2026-12-30T05:30:22.367Z"
  },
  {
   "tag": "#UVL2GJ89",
@@ -279,9 +279,9 @@
   "role": "member",
   "th": 19,
   "exp": 233,
-  "trophies": 579,
+  "trophies": 696,
   "donations": 0,
-  "received": 0,
+  "received": 320,
   "warPreference": "in",
   "heroes": [
    {
@@ -708,7 +708,7 @@
   "role": "admin",
   "th": 19,
   "exp": 224,
-  "trophies": 49,
+  "trophies": 64,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -748,7 +748,7 @@
   "th": 19,
   "exp": 222,
   "trophies": 0,
-  "donations": 93,
+  "donations": 157,
   "received": 92,
   "warPreference": "in",
   "heroes": [
@@ -1215,7 +1215,7 @@
   "role": "admin",
   "th": 19,
   "exp": 225,
-  "trophies": 75,
+  "trophies": 83,
   "donations": 279,
   "received": 0,
   "warPreference": "in",
@@ -1489,7 +1489,7 @@
   "th": 19,
   "exp": 253,
   "trophies": 58,
-  "donations": 64,
+  "donations": 192,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1503,7 +1503,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 88
+    "level": 89
    },
    {
     "name": "Royal Champion",
@@ -1722,9 +1722,9 @@
   "role": "member",
   "th": 19,
   "exp": 250,
-  "trophies": 610,
+  "trophies": 690,
   "donations": 0,
-  "received": 64,
+  "received": 192,
   "warPreference": "in",
   "heroes": [
    {
@@ -1879,7 +1879,7 @@
   "th": 18,
   "exp": 225,
   "trophies": 210,
-  "donations": 0,
+  "donations": 256,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -2373,10 +2373,49 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 20
+    "level": 21
    }
   ],
   "firstSeen": "2026-12-29T23:40:22.966Z"
+ },
+ {
+  "tag": "#2PGRLGQUJ",
+  "name": "이승편",
+  "clanTag": "#2R8G098CP",
+  "role": "member",
+  "th": 18,
+  "exp": 206,
+  "trophies": 162,
+  "donations": 0,
+  "received": 0,
+  "warPreference": "out",
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 71
+   },
+   {
+    "name": "Archer Queen",
+    "level": 86
+   },
+   {
+    "name": "Grand Warden",
+    "level": 76
+   },
+   {
+    "name": "Royal Champion",
+    "level": 44
+   },
+   {
+    "name": "Minion Prince",
+    "level": 65
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 24
+   }
+  ],
+  "firstSeen": "2026-12-30T05:30:22.367Z"
  },
  {
   "tag": "#QYJ2QPLL8",
@@ -3282,7 +3321,7 @@
   "role": "member",
   "th": 16,
   "exp": 175,
-  "trophies": 45,
+  "trophies": 331,
   "donations": 0,
   "received": 0,
   "warPreference": "in",

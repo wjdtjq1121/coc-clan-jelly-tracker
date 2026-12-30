@@ -2028,5 +2028,31 @@
   "clanTag": "#2G0Q00Y8Y",
   "from": "#2RVVU0PQR",
   "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2026-12-30T05:30:22.367Z",
+  "tag": "#22J8Y09VL",
+  "name": "Alexio",
+  "clanTag": "#2RVVU0PQR",
+  "from": "#2R8G098CP",
+  "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2026-12-30T05:30:22.367Z",
+  "tag": "#YCGCUUC9U",
+  "name": "Daniel",
+  "clanTag": "#2R8G098CP",
+  "from": "#2JQUQ2CPL",
+  "th": 19
+ },
+ {
+  "type": "join",
+  "at": "2026-12-30T05:30:22.367Z",
+  "tag": "#2PGRLGQUJ",
+  "name": "이승편",
+  "clanTag": "#2R8G098CP",
+  "th": 18
  }
 ]
