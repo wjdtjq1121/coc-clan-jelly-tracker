@@ -201,7 +201,7 @@
   "role": "admin",
   "th": 19,
   "exp": 227,
-  "trophies": 211,
+  "trophies": 234,
   "donations": 5,
   "received": 0,
   "warPreference": "in",
@@ -279,7 +279,7 @@
   "role": "member",
   "th": 19,
   "exp": 233,
-  "trophies": 696,
+  "trophies": 706,
   "donations": 263,
   "received": 320,
   "warPreference": "in",
@@ -474,7 +474,7 @@
   "role": "member",
   "th": 19,
   "exp": 232,
-  "trophies": 115,
+  "trophies": 155,
   "donations": 55,
   "received": 0,
   "warPreference": "in",
@@ -669,7 +669,7 @@
   "role": "member",
   "th": 19,
   "exp": 232,
-  "trophies": 94,
+  "trophies": 112,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -1256,7 +1256,7 @@
   "exp": 234,
   "trophies": 52,
   "donations": 0,
-  "received": 57,
+  "received": 59,
   "warPreference": "in",
   "heroes": [
    {
@@ -1371,7 +1371,7 @@
   "role": "member",
   "th": 19,
   "exp": 251,
-  "trophies": 270,
+  "trophies": 417,
   "donations": 312,
   "received": 0,
   "warPreference": "in",
@@ -1840,7 +1840,7 @@
   "th": 18,
   "exp": 234,
   "trophies": 75,
-  "donations": 85,
+  "donations": 204,
   "received": 55,
   "warPreference": "in",
   "heroes": [
@@ -2504,7 +2504,7 @@
   "exp": 161,
   "trophies": 0,
   "donations": 0,
-  "received": 0,
+  "received": 119,
   "warPreference": "in",
   "heroes": [
    {
@@ -2620,8 +2620,8 @@
   "th": 18,
   "exp": 237,
   "trophies": 27,
-  "donations": 0,
-  "received": 55,
+  "donations": 2,
+  "received": 174,
   "warPreference": "in",
   "heroes": [
    {
@@ -2659,7 +2659,7 @@
   "th": 18,
   "exp": 162,
   "trophies": 0,
-  "donations": 2,
+  "donations": 121,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -3434,8 +3434,8 @@
  {
   "tag": "#GUUJCUV28",
   "name": "또히공주",
-  "clanTag": "#2JQUQ2CPL",
-  "role": "admin",
+  "clanTag": "#2RVVU0PQR",
+  "role": "member",
   "th": 15,
   "exp": 132,
   "trophies": 0,
@@ -3453,11 +3453,11 @@
    },
    {
     "name": "Grand Warden",
-    "level": 50
+    "level": 52
    },
    {
     "name": "Royal Champion",
-    "level": 38
+    "level": 39
    },
    {
     "name": "Minion Prince",
@@ -3468,7 +3468,7 @@
     "level": 10
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-30T07:30:22.052Z"
  },
  {
   "tag": "#R282YVGRJ",
