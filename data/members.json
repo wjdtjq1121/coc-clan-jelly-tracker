@@ -84,7 +84,7 @@
   "role": "admin",
   "th": 19,
   "exp": 254,
-  "trophies": 140,
+  "trophies": 180,
   "donations": 1,
   "received": 0,
   "warPreference": "in",
@@ -279,7 +279,7 @@
   "role": "member",
   "th": 19,
   "exp": 233,
-  "trophies": 553,
+  "trophies": 579,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -431,13 +431,13 @@
  {
   "tag": "#QYUV29Y",
   "name": "leejieun",
-  "clanTag": "#2JQUQ2CPL",
-  "role": "admin",
+  "clanTag": "#2GRCVJQ2C",
+  "role": "member",
   "th": 19,
   "exp": 252,
-  "trophies": 121,
-  "donations": 231,
-  "received": 60,
+  "trophies": 140,
+  "donations": 0,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -465,7 +465,7 @@
     "level": 30
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-30T01:43:53.893Z"
  },
  {
   "tag": "#28CQJL8U0",
@@ -1020,7 +1020,7 @@
   "role": "member",
   "th": 19,
   "exp": 230,
-  "trophies": 231,
+  "trophies": 245,
   "donations": 187,
   "received": 221,
   "warPreference": "in",
@@ -1256,7 +1256,7 @@
   "exp": 234,
   "trophies": 52,
   "donations": 0,
-  "received": 0,
+  "received": 2,
   "warPreference": "in",
   "heroes": [
    {
@@ -1456,7 +1456,7 @@
   "heroes": [
    {
     "name": "Barbarian King",
-    "level": 99
+    "level": 100
    },
    {
     "name": "Archer Queen",
@@ -1722,7 +1722,7 @@
   "role": "member",
   "th": 19,
   "exp": 250,
-  "trophies": 489,
+  "trophies": 501,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -3477,8 +3477,8 @@
   "role": "member",
   "th": 15,
   "exp": 116,
-  "trophies": 160,
-  "donations": 59,
+  "trophies": 200,
+  "donations": 61,
   "received": 248,
   "warPreference": "in",
   "heroes": [
