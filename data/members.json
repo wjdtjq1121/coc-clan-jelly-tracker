@@ -630,7 +630,7 @@
   "role": "admin",
   "th": 19,
   "exp": 209,
-  "trophies": 29,
+  "trophies": 46,
   "donations": 96,
   "received": 0,
   "warPreference": "out",
@@ -1020,7 +1020,7 @@
   "role": "admin",
   "th": 19,
   "exp": 230,
-  "trophies": 293,
+  "trophies": 313,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -3188,7 +3188,7 @@
    },
    {
     "name": "Minion Prince",
-    "level": 29
+    "level": 30
    },
    {
     "name": "Dragon Duke",
