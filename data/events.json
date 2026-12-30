@@ -2063,5 +2063,50 @@
   "clanTag": "#2RVVU0PQR",
   "from": "#2JQUQ2CPL",
   "th": 15
+ },
+ {
+  "type": "move",
+  "at": "2026-12-30T10:40:21.543Z",
+  "tag": "#QP80YRR9",
+  "name": "파이리리자몽",
+  "clanTag": "#2GRCVJQ2C",
+  "from": "#2G0Q00Y8Y",
+  "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2026-12-30T10:40:21.543Z",
+  "tag": "#CGV0YL22",
+  "name": "Bisu",
+  "clanTag": "#2GRCVJQ2C",
+  "from": "#2G0Q00Y8Y",
+  "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2026-12-30T10:40:21.543Z",
+  "tag": "#82QQY2UCL",
+  "name": "가시나무새",
+  "clanTag": "#2GRCVJQ2C",
+  "from": "#2G0Q00Y8Y",
+  "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2026-12-30T10:40:21.543Z",
+  "tag": "#22J8Y09VL",
+  "name": "Alexio",
+  "clanTag": "#2R8G098CP",
+  "from": "#2RVVU0PQR",
+  "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2026-12-30T10:40:21.543Z",
+  "tag": "#8RRVY8UY0",
+  "name": "Alexandre",
+  "clanTag": "#2R8G098CP",
+  "from": "#2JQUQ2CPL",
+  "th": 19
  }
 ]

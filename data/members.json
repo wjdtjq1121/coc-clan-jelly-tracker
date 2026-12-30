@@ -2,10 +2,10 @@
  {
   "tag": "#8RRVY8UY0",
   "name": "Alexandre",
-  "clanTag": "#2JQUQ2CPL",
-  "role": "admin",
+  "clanTag": "#2R8G098CP",
+  "role": "member",
   "th": 19,
-  "exp": 241,
+  "exp": 242,
   "trophies": 0,
   "donations": 0,
   "received": 0,
@@ -36,12 +36,12 @@
     "level": 26
    }
   ],
-  "firstSeen": "2026-12-29T16:20:22.486Z"
+  "firstSeen": "2026-12-30T10:40:21.543Z"
  },
  {
   "tag": "#22J8Y09VL",
   "name": "Alexio",
-  "clanTag": "#2RVVU0PQR",
+  "clanTag": "#2R8G098CP",
   "role": "member",
   "th": 19,
   "exp": 237,
@@ -75,7 +75,7 @@
     "level": 26
    }
   ],
-  "firstSeen": "2026-12-30T05:30:22.367Z"
+  "firstSeen": "2026-12-30T10:40:21.543Z"
  },
  {
   "tag": "#GYLPLCC9",
@@ -119,13 +119,13 @@
  {
   "tag": "#CGV0YL22",
   "name": "Bisu",
-  "clanTag": "#2G0Q00Y8Y",
+  "clanTag": "#2GRCVJQ2C",
   "role": "member",
   "th": 19,
   "exp": 251,
   "trophies": 0,
-  "donations": 152,
-  "received": 559,
+  "donations": 0,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -153,7 +153,7 @@
     "level": 26
    }
   ],
-  "firstSeen": "2026-12-29T06:00:35.700Z"
+  "firstSeen": "2026-12-30T10:40:21.543Z"
  },
  {
   "tag": "#YCGCUUC9U",
@@ -241,7 +241,7 @@
   "th": 19,
   "exp": 218,
   "trophies": 65,
-  "donations": 40,
+  "donations": 85,
   "received": 304,
   "warPreference": "in",
   "heroes": [
@@ -407,7 +407,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 114
+    "level": 115
    },
    {
     "name": "Grand Warden",
@@ -415,7 +415,7 @@
    },
    {
     "name": "Royal Champion",
-    "level": 59
+    "level": 60
    },
    {
     "name": "Minion Prince",
@@ -631,7 +631,7 @@
   "th": 19,
   "exp": 209,
   "trophies": 29,
-  "donations": 0,
+  "donations": 4,
   "received": 0,
   "warPreference": "out",
   "heroes": [
@@ -743,13 +743,13 @@
  {
   "tag": "#82QQY2UCL",
   "name": "가시나무새",
-  "clanTag": "#2G0Q00Y8Y",
+  "clanTag": "#2GRCVJQ2C",
   "role": "member",
   "th": 19,
   "exp": 222,
   "trophies": 0,
-  "donations": 157,
-  "received": 92,
+  "donations": 0,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -777,7 +777,7 @@
     "level": 29
    }
   ],
-  "firstSeen": "2026-12-29T07:59:02.835Z"
+  "firstSeen": "2026-12-30T10:40:21.543Z"
  },
  {
   "tag": "#PLQ9008LP",
@@ -944,7 +944,7 @@
   "exp": 243,
   "trophies": 131,
   "donations": 64,
-  "received": 124,
+  "received": 173,
   "warPreference": "out",
   "heroes": [
    {
@@ -1022,7 +1022,7 @@
   "exp": 230,
   "trophies": 285,
   "donations": 187,
-  "received": 310,
+  "received": 315,
   "warPreference": "in",
   "heroes": [
    {
@@ -1254,9 +1254,9 @@
   "role": "member",
   "th": 19,
   "exp": 234,
-  "trophies": 52,
+  "trophies": 78,
   "donations": 0,
-  "received": 59,
+  "received": 61,
   "warPreference": "in",
   "heroes": [
    {
@@ -1489,7 +1489,7 @@
   "th": 19,
   "exp": 253,
   "trophies": 66,
-  "donations": 279,
+  "donations": 458,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1718,13 +1718,13 @@
  {
   "tag": "#QP80YRR9",
   "name": "파이리리자몽",
-  "clanTag": "#2G0Q00Y8Y",
+  "clanTag": "#2GRCVJQ2C",
   "role": "member",
   "th": 19,
   "exp": 250,
   "trophies": 690,
   "donations": 0,
-  "received": 192,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -1752,7 +1752,7 @@
     "level": 28
    }
   ],
-  "firstSeen": "2026-12-29T12:20:21.986Z"
+  "firstSeen": "2026-12-30T10:40:21.543Z"
  },
  {
   "tag": "#YYVU280R",
@@ -2463,7 +2463,7 @@
   "role": "member",
   "th": 18,
   "exp": 187,
-  "trophies": 246,
+  "trophies": 264,
   "donations": 0,
   "received": 89,
   "warPreference": "in",
@@ -3126,7 +3126,7 @@
   "role": "member",
   "th": 16,
   "exp": 149,
-  "trophies": 9,
+  "trophies": 49,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -3478,8 +3478,8 @@
   "th": 15,
   "exp": 116,
   "trophies": 467,
-  "donations": 61,
-  "received": 492,
+  "donations": 2,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -4039,7 +4039,7 @@
   "name": "쥬디",
   "clanTag": "#2GRCVJQ2C",
   "role": "leader",
-  "th": 5,
+  "th": 6,
   "exp": 9,
   "trophies": 0,
   "donations": 0,
