@@ -279,7 +279,7 @@
   "role": "member",
   "th": 19,
   "exp": 233,
-  "trophies": 706,
+  "trophies": 732,
   "donations": 263,
   "received": 320,
   "warPreference": "in",
@@ -396,7 +396,7 @@
   "role": "admin",
   "th": 19,
   "exp": 235,
-  "trophies": 103,
+  "trophies": 133,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -513,8 +513,8 @@
   "role": "member",
   "th": 19,
   "exp": 224,
-  "trophies": 28,
-  "donations": 0,
+  "trophies": 43,
+  "donations": 55,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -748,7 +748,7 @@
   "th": 19,
   "exp": 222,
   "trophies": 0,
-  "donations": 124,
+  "donations": 214,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -942,9 +942,9 @@
   "role": "member",
   "th": 19,
   "exp": 243,
-  "trophies": 131,
+  "trophies": 150,
   "donations": 64,
-  "received": 173,
+  "received": 263,
   "warPreference": "out",
   "heroes": [
    {
@@ -1022,7 +1022,7 @@
   "exp": 230,
   "trophies": 285,
   "donations": 187,
-  "received": 315,
+  "received": 365,
   "warPreference": "in",
   "heroes": [
    {
@@ -1256,7 +1256,7 @@
   "exp": 234,
   "trophies": 78,
   "donations": 0,
-  "received": 61,
+  "received": 116,
   "warPreference": "in",
   "heroes": [
    {
@@ -1527,7 +1527,7 @@
   "role": "member",
   "th": 19,
   "exp": 277,
-  "trophies": 97,
+  "trophies": 124,
   "donations": 19,
   "received": 0,
   "warPreference": "in",
@@ -1567,8 +1567,8 @@
   "th": 19,
   "exp": 206,
   "trophies": 0,
-  "donations": 307,
-  "received": 218,
+  "donations": 401,
+  "received": 310,
   "warPreference": "in",
   "heroes": [
    {
@@ -1606,8 +1606,8 @@
   "th": 19,
   "exp": 233,
   "trophies": 0,
-  "donations": 339,
-  "received": 248,
+  "donations": 389,
+  "received": 342,
   "warPreference": "in",
   "heroes": [
    {
@@ -1684,7 +1684,7 @@
   "th": 19,
   "exp": 166,
   "trophies": 0,
-  "donations": 37,
+  "donations": 129,
   "received": 122,
   "warPreference": "in",
   "heroes": [
@@ -2268,7 +2268,7 @@
   "role": "admin",
   "th": 18,
   "exp": 206,
-  "trophies": 68,
+  "trophies": 108,
   "donations": 35,
   "received": 0,
   "warPreference": "in",
@@ -2502,7 +2502,7 @@
   "role": "member",
   "th": 18,
   "exp": 241,
-  "trophies": 178,
+  "trophies": 194,
   "donations": 0,
   "received": 89,
   "warPreference": "in",
@@ -2658,7 +2658,7 @@
   "role": "member",
   "th": 18,
   "exp": 237,
-  "trophies": 44,
+  "trophies": 84,
   "donations": 2,
   "received": 174,
   "warPreference": "in",
