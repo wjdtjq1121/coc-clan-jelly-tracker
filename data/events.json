@@ -2001,5 +2001,23 @@
   "name": "이승편",
   "clanTag": "#2GRCVJQ2C",
   "th": 18
+ },
+ {
+  "type": "move",
+  "at": "2026-12-30T03:26:00.379Z",
+  "tag": "#9J2JQUGP",
+  "name": "졸렬BoY",
+  "clanTag": "#2RVVU0PQR",
+  "from": "#2G0Q00Y8Y",
+  "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2026-12-30T03:26:00.379Z",
+  "tag": "#YVRQQQGJV",
+  "name": "강생구",
+  "clanTag": "#2RVVU0PQR",
+  "from": "#2JQUQ2CPL",
+  "th": 18
  }
 ]

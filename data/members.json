@@ -944,7 +944,7 @@
   "exp": 243,
   "trophies": 91,
   "donations": 0,
-  "received": 105,
+  "received": 124,
   "warPreference": "out",
   "heroes": [
    {
@@ -1256,7 +1256,7 @@
   "exp": 234,
   "trophies": 52,
   "donations": 0,
-  "received": 17,
+  "received": 57,
   "warPreference": "in",
   "heroes": [
    {
@@ -1371,7 +1371,7 @@
   "role": "member",
   "th": 19,
   "exp": 251,
-  "trophies": 164,
+  "trophies": 191,
   "donations": 312,
   "received": 0,
   "warPreference": "in",
@@ -1484,12 +1484,12 @@
  {
   "tag": "#9J2JQUGP",
   "name": "졸렬BoY",
-  "clanTag": "#2G0Q00Y8Y",
+  "clanTag": "#2RVVU0PQR",
   "role": "member",
   "th": 19,
   "exp": 253,
   "trophies": 58,
-  "donations": 93,
+  "donations": 122,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1518,7 +1518,7 @@
     "level": 27
    }
   ],
-  "firstSeen": "2026-12-30T00:39:29.128Z"
+  "firstSeen": "2026-12-30T03:26:00.379Z"
  },
  {
   "tag": "#UJRJC0P2",
@@ -1528,7 +1528,7 @@
   "th": 19,
   "exp": 277,
   "trophies": 97,
-  "donations": 0,
+  "donations": 19,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1645,7 +1645,7 @@
   "th": 19,
   "exp": 238,
   "trophies": 0,
-  "donations": 0,
+  "donations": 83,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1667,7 +1667,7 @@
    },
    {
     "name": "Minion Prince",
-    "level": 95
+    "level": 96
    },
    {
     "name": "Dragon Duke",
@@ -1878,7 +1878,7 @@
   "role": "member",
   "th": 18,
   "exp": 225,
-  "trophies": 185,
+  "trophies": 210,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -2186,13 +2186,13 @@
  {
   "tag": "#YVRQQQGJV",
   "name": "강생구",
-  "clanTag": "#2JQUQ2CPL",
-  "role": "admin",
+  "clanTag": "#2RVVU0PQR",
+  "role": "member",
   "th": 18,
   "exp": 230,
   "trophies": 0,
-  "donations": 150,
-  "received": 142,
+  "donations": 0,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -2220,7 +2220,7 @@
     "level": 25
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-30T03:26:00.379Z"
  },
  {
   "tag": "#QJ8GYCU9P",
@@ -2229,7 +2229,7 @@
   "role": "admin",
   "th": 18,
   "exp": 206,
-  "trophies": 52,
+  "trophies": 68,
   "donations": 35,
   "received": 0,
   "warPreference": "in",
@@ -2892,7 +2892,7 @@
   "role": "admin",
   "th": 17,
   "exp": 214,
-  "trophies": 480,
+  "trophies": 490,
   "donations": 77,
   "received": 0,
   "warPreference": "in",
@@ -3323,7 +3323,7 @@
   "exp": 195,
   "trophies": 43,
   "donations": 0,
-  "received": 0,
+  "received": 83,
   "warPreference": "out",
   "heroes": [
    {
@@ -3438,9 +3438,9 @@
   "role": "member",
   "th": 15,
   "exp": 116,
-  "trophies": 200,
+  "trophies": 347,
   "donations": 61,
-  "received": 248,
+  "received": 330,
   "warPreference": "in",
   "heroes": [
    {
