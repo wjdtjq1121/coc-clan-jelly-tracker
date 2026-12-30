@@ -84,9 +84,9 @@
   "role": "admin",
   "th": 19,
   "exp": 254,
-  "trophies": 180,
+  "trophies": 220,
   "donations": 1,
-  "received": 0,
+  "received": 64,
   "warPreference": "in",
   "heroes": [
    {
@@ -242,7 +242,7 @@
   "exp": 218,
   "trophies": 65,
   "donations": 40,
-  "received": 154,
+  "received": 214,
   "warPreference": "in",
   "heroes": [
    {
@@ -474,7 +474,7 @@
   "role": "member",
   "th": 19,
   "exp": 232,
-  "trophies": 106,
+  "trophies": 115,
   "donations": 55,
   "received": 0,
   "warPreference": "in",
@@ -981,7 +981,7 @@
   "role": "admin",
   "th": 19,
   "exp": 230,
-  "trophies": 165,
+  "trophies": 191,
   "donations": 88,
   "received": 279,
   "warPreference": "in",
@@ -1060,7 +1060,7 @@
   "th": 19,
   "exp": 229,
   "trophies": 0,
-  "donations": 0,
+  "donations": 15,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1256,7 +1256,7 @@
   "exp": 234,
   "trophies": 52,
   "donations": 0,
-  "received": 2,
+  "received": 17,
   "warPreference": "in",
   "heroes": [
    {
@@ -2191,7 +2191,7 @@
   "th": 18,
   "exp": 230,
   "trophies": 0,
-  "donations": 86,
+  "donations": 150,
   "received": 142,
   "warPreference": "in",
   "heroes": [
@@ -2307,7 +2307,7 @@
   "role": "member",
   "th": 18,
   "exp": 135,
-  "trophies": 0,
+  "trophies": 10,
   "donations": 22,
   "received": 0,
   "warPreference": "in",
@@ -2377,45 +2377,6 @@
    }
   ],
   "firstSeen": "2026-12-29T23:40:22.966Z"
- },
- {
-  "tag": "#2PGRLGQUJ",
-  "name": "이승편",
-  "clanTag": "#2GRCVJQ2C",
-  "role": "admin",
-  "th": 18,
-  "exp": 205,
-  "trophies": 82,
-  "donations": 89,
-  "received": 0,
-  "warPreference": "out",
-  "heroes": [
-   {
-    "name": "Barbarian King",
-    "level": 71
-   },
-   {
-    "name": "Archer Queen",
-    "level": 86
-   },
-   {
-    "name": "Grand Warden",
-    "level": 76
-   },
-   {
-    "name": "Royal Champion",
-    "level": 44
-   },
-   {
-    "name": "Minion Prince",
-    "level": 65
-   },
-   {
-    "name": "Dragon Duke",
-    "level": 24
-   }
-  ],
-  "firstSeen": null
  },
  {
   "tag": "#QYJ2QPLL8",
