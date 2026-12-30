@@ -318,7 +318,7 @@
   "role": "member",
   "th": 19,
   "exp": 175,
-  "trophies": 45,
+  "trophies": 55,
   "donations": 0,
   "received": 0,
   "warPreference": "out",
@@ -903,7 +903,7 @@
   "role": "admin",
   "th": 19,
   "exp": 220,
-  "trophies": 25,
+  "trophies": 40,
   "donations": 124,
   "received": 0,
   "warPreference": "in",
@@ -1139,7 +1139,7 @@
   "exp": 158,
   "trophies": 26,
   "donations": 0,
-  "received": 0,
+  "received": 217,
   "warPreference": "in",
   "heroes": [
    {
@@ -1293,8 +1293,8 @@
   "role": "admin",
   "th": 19,
   "exp": 215,
-  "trophies": 0,
-  "donations": 55,
+  "trophies": 80,
+  "donations": 118,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1332,9 +1332,9 @@
   "role": "admin",
   "th": 19,
   "exp": 223,
-  "trophies": 255,
+  "trophies": 275,
   "donations": 24,
-  "received": 194,
+  "received": 257,
   "warPreference": "in",
   "heroes": [
    {
@@ -1372,7 +1372,7 @@
   "th": 19,
   "exp": 251,
   "trophies": 164,
-  "donations": 188,
+  "donations": 312,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1484,12 +1484,12 @@
  {
   "tag": "#9J2JQUGP",
   "name": "졸렬BoY",
-  "clanTag": "#2RVVU0PQR",
+  "clanTag": "#2G0Q00Y8Y",
   "role": "member",
   "th": 19,
   "exp": 253,
-  "trophies": 49,
-  "donations": 335,
+  "trophies": 58,
+  "donations": 93,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1518,7 +1518,7 @@
     "level": 27
    }
   ],
-  "firstSeen": "2026-12-29T14:20:19.933Z"
+  "firstSeen": "2026-12-30T00:39:29.128Z"
  },
  {
   "tag": "#UJRJC0P2",
@@ -1573,7 +1573,7 @@
   "heroes": [
    {
     "name": "Barbarian King",
-    "level": 102
+    "level": 103
    },
    {
     "name": "Archer Queen",
@@ -3126,7 +3126,7 @@
   "role": "member",
   "th": 16,
   "exp": 149,
-  "trophies": 0,
+  "trophies": 9,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
