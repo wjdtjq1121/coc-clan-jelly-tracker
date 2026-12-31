@@ -618,9 +618,9 @@
     "name": "God bless you⚡️",
     "th": 19,
     "pos": 3,
-    "attacks": 0,
-    "stars": 0,
-    "three": 0
+    "attacks": 2,
+    "stars": 6,
+    "three": 2
    },
    {
     "tag": "#290GQU0V2",
@@ -690,8 +690,8 @@
     "name": "Good luck⭐️",
     "th": 18,
     "pos": 11,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 2,
     "three": 0
    },
    {
@@ -717,8 +717,8 @@
     "name": "공든탑",
     "th": 19,
     "pos": 14,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 2,
     "three": 0
    },
    {
@@ -726,8 +726,8 @@
     "name": "Pray for you ⭐️",
     "th": 18,
     "pos": 15,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 2,
     "three": 0
    },
    {
@@ -735,8 +735,8 @@
     "name": "공든탑v2",
     "th": 19,
     "pos": 16,
-    "attacks": 0,
-    "stars": 0,
+    "attacks": 2,
+    "stars": 2,
     "three": 0
    },
    {
@@ -1670,26 +1670,6 @@
    ]
   }
  },
- "#2G9LQG029": {
-  "state": "notInWar",
-  "last": {
-   "state": "warEnded",
-   "missing": true,
-   "type": "regular",
-   "teamSize": 10,
-   "attacksPerMember": 2,
-   "endTime": "2024-12-09T11:24:56.000Z",
-   "stars": 30,
-   "destruction": 100,
-   "attacksUsed": 16,
-   "opponent": {
-    "tag": "#2LRJPCP2J",
-    "name": "淵澄×川流",
-    "stars": 30,
-    "destruction": 100
-   }
-  }
- },
  "#2R8G098CP": {
   "state": "warEnded",
   "type": "regular",
@@ -1994,6 +1974,26 @@
      "three": 0
     }
    ]
+  }
+ },
+ "#2G9LQG029": {
+  "state": "notInWar",
+  "last": {
+   "state": "warEnded",
+   "missing": true,
+   "type": "regular",
+   "teamSize": 10,
+   "attacksPerMember": 2,
+   "endTime": "2024-12-09T11:24:56.000Z",
+   "stars": 30,
+   "destruction": 100,
+   "attacksUsed": 16,
+   "opponent": {
+    "tag": "#2LRJPCP2J",
+    "name": "淵澄×川流",
+    "stars": 30,
+    "destruction": 100
+   }
   }
  }
 }
