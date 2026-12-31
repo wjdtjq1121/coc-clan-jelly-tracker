@@ -124,7 +124,7 @@
   "th": 19,
   "exp": 251,
   "trophies": 0,
-  "donations": 62,
+  "donations": 67,
   "received": 216,
   "warPreference": "in",
   "heroes": [
@@ -944,7 +944,7 @@
   "exp": 243,
   "trophies": 188,
   "donations": 64,
-  "received": 263,
+  "received": 268,
   "warPreference": "out",
   "heroes": [
    {
@@ -1020,7 +1020,7 @@
   "role": "admin",
   "th": 19,
   "exp": 230,
-  "trophies": 313,
+  "trophies": 327,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -1176,7 +1176,7 @@
   "role": "member",
   "th": 19,
   "exp": 138,
-  "trophies": 8,
+  "trophies": 34,
   "donations": 0,
   "received": 60,
   "warPreference": "in",
@@ -1484,12 +1484,12 @@
  {
   "tag": "#9J2JQUGP",
   "name": "졸렬BoY",
-  "clanTag": "#2G0Q00Y8Y",
+  "clanTag": "#2GRCVJQ2C",
   "role": "member",
   "th": 19,
   "exp": 253,
   "trophies": 222,
-  "donations": 458,
+  "donations": 0,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1518,7 +1518,7 @@
     "level": 27
    }
   ],
-  "firstSeen": "2026-12-30T04:30:25.965Z"
+  "firstSeen": "2026-12-31T00:58:45.528Z"
  },
  {
   "tag": "#UJRJC0P2",
@@ -1606,7 +1606,7 @@
   "th": 19,
   "exp": 233,
   "trophies": 0,
-  "donations": 558,
+  "donations": 652,
   "received": 342,
   "warPreference": "in",
   "heroes": [
@@ -1710,7 +1710,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 27
+    "level": 28
    }
   ],
   "firstSeen": "2026-12-29T06:00:35.700Z"
@@ -1878,7 +1878,7 @@
   "role": "admin",
   "th": 18,
   "exp": 234,
-  "trophies": 102,
+  "trophies": 122,
   "donations": 204,
   "received": 55,
   "warPreference": "in",
@@ -2463,8 +2463,8 @@
   "role": "admin",
   "th": 18,
   "exp": 187,
-  "trophies": 400,
-  "donations": 0,
+  "trophies": 440,
+  "donations": 83,
   "received": 267,
   "warPreference": "in",
   "heroes": [
@@ -2504,7 +2504,7 @@
   "exp": 241,
   "trophies": 218,
   "donations": 178,
-  "received": 93,
+  "received": 176,
   "warPreference": "in",
   "heroes": [
    {
