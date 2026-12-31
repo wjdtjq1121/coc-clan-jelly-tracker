@@ -275,13 +275,13 @@
  {
   "tag": "#2QVRQU0GQ",
   "name": "God bless you⚡️",
-  "clanTag": "#2G0Q00Y8Y",
+  "clanTag": "#2GRCVJQ2C",
   "role": "member",
   "th": 19,
   "exp": 233,
   "trophies": 865,
-  "donations": 723,
-  "received": 448,
+  "donations": 0,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -309,7 +309,7 @@
     "level": 30
    }
   ],
-  "firstSeen": "2026-12-29T11:20:19.798Z"
+  "firstSeen": "2026-12-31T23:40:14.946Z"
  },
  {
   "tag": "#G8LGR2YCJ",
@@ -358,7 +358,7 @@
   "th": 19,
   "exp": 244,
   "trophies": 501,
-  "donations": 2,
+  "donations": 91,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -376,7 +376,7 @@
    },
    {
     "name": "Royal Champion",
-    "level": 58
+    "level": 60
    },
    {
     "name": "Minion Prince",
@@ -1137,7 +1137,7 @@
   "role": "member",
   "th": 19,
   "exp": 159,
-  "trophies": 139,
+  "trophies": 149,
   "donations": 31,
   "received": 527,
   "warPreference": "in",
@@ -1411,7 +1411,7 @@
   "th": 19,
   "exp": 242,
   "trophies": 760,
-  "donations": 201,
+  "donations": 233,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1488,7 +1488,7 @@
   "role": "member",
   "th": 19,
   "exp": 253,
-  "trophies": 772,
+  "trophies": 801,
   "donations": 314,
   "received": 898,
   "warPreference": "in",
@@ -1913,13 +1913,13 @@
  {
   "tag": "#RL8CQRVU",
   "name": "Good luck⭐️",
-  "clanTag": "#2G0Q00Y8Y",
+  "clanTag": "#2R8G098CP",
   "role": "member",
   "th": 18,
   "exp": 225,
-  "trophies": 544,
-  "donations": 431,
-  "received": 806,
+  "trophies": 763,
+  "donations": 178,
+  "received": 136,
   "warPreference": "in",
   "heroes": [
    {
@@ -1947,7 +1947,7 @@
     "level": 25
    }
   ],
-  "firstSeen": "2026-12-29T11:20:19.798Z"
+  "firstSeen": "2026-12-31T23:40:14.946Z"
  },
  {
   "tag": "#9YP9LY00L",
@@ -2069,13 +2069,13 @@
  {
   "tag": "#2L28PLUYQ",
   "name": "Pray for you ⭐️",
-  "clanTag": "#2G0Q00Y8Y",
+  "clanTag": "#2R8G098CP",
   "role": "member",
   "th": 18,
   "exp": 176,
-  "trophies": 344,
-  "donations": 134,
-  "received": 399,
+  "trophies": 514,
+  "donations": 49,
+  "received": 267,
   "warPreference": "in",
   "heroes": [
    {
@@ -2103,7 +2103,7 @@
     "level": 25
    }
   ],
-  "firstSeen": "2026-12-29T11:20:19.798Z"
+  "firstSeen": "2026-12-31T23:40:14.946Z"
  },
  {
   "tag": "#8PQ2C020C",
@@ -2384,9 +2384,9 @@
   "clanTag": "#2R8G098CP",
   "role": "admin",
   "th": 18,
-  "exp": 201,
+  "exp": 202,
   "trophies": 732,
-  "donations": 239,
+  "donations": 326,
   "received": 117,
   "warPreference": "in",
   "heroes": [
@@ -2504,7 +2504,7 @@
   "exp": 241,
   "trophies": 356,
   "donations": 178,
-  "received": 265,
+  "received": 297,
   "warPreference": "in",
   "heroes": [
    {
