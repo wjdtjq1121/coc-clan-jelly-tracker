@@ -2,12 +2,12 @@
  {
   "tag": "#8RRVY8UY0",
   "name": "Alexandre",
-  "clanTag": "#2R8G098CP",
+  "clanTag": "#2JQUQ2CPL",
   "role": "member",
   "th": 19,
   "exp": 242,
   "trophies": 0,
-  "donations": 89,
+  "donations": 0,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -36,17 +36,17 @@
     "level": 26
    }
   ],
-  "firstSeen": "2026-12-30T10:40:21.543Z"
+  "firstSeen": "2026-12-31T01:58:16.368Z"
  },
  {
   "tag": "#22J8Y09VL",
   "name": "Alexio",
-  "clanTag": "#2R8G098CP",
-  "role": "admin",
+  "clanTag": "#2RVVU0PQR",
+  "role": "member",
   "th": 19,
   "exp": 237,
   "trophies": 0,
-  "donations": 12,
+  "donations": 0,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -75,7 +75,7 @@
     "level": 26
    }
   ],
-  "firstSeen": "2026-12-30T10:40:21.543Z"
+  "firstSeen": "2026-12-31T01:58:16.368Z"
  },
  {
   "tag": "#GYLPLCC9",
@@ -83,8 +83,8 @@
   "clanTag": "#2JQUQ2CPL",
   "role": "admin",
   "th": 19,
-  "exp": 254,
-  "trophies": 294,
+  "exp": 255,
+  "trophies": 414,
   "donations": 65,
   "received": 194,
   "warPreference": "in",
@@ -125,7 +125,7 @@
   "exp": 251,
   "trophies": 0,
   "donations": 67,
-  "received": 216,
+  "received": 308,
   "warPreference": "in",
   "heroes": [
    {
@@ -436,7 +436,7 @@
   "th": 19,
   "exp": 252,
   "trophies": 177,
-  "donations": 0,
+  "donations": 181,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -475,7 +475,7 @@
   "th": 19,
   "exp": 232,
   "trophies": 235,
-  "donations": 145,
+  "donations": 239,
   "received": 64,
   "warPreference": "in",
   "heroes": [
@@ -708,7 +708,7 @@
   "role": "admin",
   "th": 19,
   "exp": 224,
-  "trophies": 76,
+  "trophies": 88,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -944,7 +944,7 @@
   "exp": 243,
   "trophies": 188,
   "donations": 64,
-  "received": 268,
+  "received": 357,
   "warPreference": "out",
   "heroes": [
    {
@@ -1060,7 +1060,7 @@
   "th": 19,
   "exp": 229,
   "trophies": 0,
-  "donations": 17,
+  "donations": 106,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1152,7 +1152,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 74
+    "level": 75
    },
    {
     "name": "Royal Champion",
@@ -1293,7 +1293,7 @@
   "role": "admin",
   "th": 19,
   "exp": 215,
-  "trophies": 113,
+  "trophies": 125,
   "donations": 182,
   "received": 0,
   "warPreference": "in",
@@ -1308,7 +1308,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 89
+    "level": 90
    },
    {
     "name": "Royal Champion",
@@ -1484,11 +1484,11 @@
  {
   "tag": "#9J2JQUGP",
   "name": "졸렬BoY",
-  "clanTag": "#2GRCVJQ2C",
+  "clanTag": "#2G0Q00Y8Y",
   "role": "member",
   "th": 19,
   "exp": 253,
-  "trophies": 222,
+  "trophies": 361,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -1518,7 +1518,7 @@
     "level": 27
    }
   ],
-  "firstSeen": "2026-12-31T00:58:45.528Z"
+  "firstSeen": "2026-12-31T01:58:16.368Z"
  },
  {
   "tag": "#UJRJC0P2",
@@ -1722,7 +1722,7 @@
   "role": "admin",
   "th": 19,
   "exp": 250,
-  "trophies": 725,
+  "trophies": 900,
   "donations": 0,
   "received": 64,
   "warPreference": "in",
@@ -2387,7 +2387,7 @@
   "exp": 201,
   "trophies": 732,
   "donations": 174,
-  "received": 0,
+  "received": 115,
   "warPreference": "in",
   "heroes": [
    {
@@ -2424,8 +2424,8 @@
   "role": "admin",
   "th": 18,
   "exp": 206,
-  "trophies": 162,
-  "donations": 10,
+  "trophies": 282,
+  "donations": 125,
   "received": 0,
   "warPreference": "out",
   "heroes": [
@@ -2435,7 +2435,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 86
+    "level": 87
    },
    {
     "name": "Grand Warden",
@@ -2465,7 +2465,7 @@
   "exp": 187,
   "trophies": 440,
   "donations": 83,
-  "received": 267,
+  "received": 356,
   "warPreference": "in",
   "heroes": [
    {
@@ -3473,12 +3473,12 @@
  {
   "tag": "#R282YVGRJ",
   "name": "또히낭군",
-  "clanTag": "#2RVVU0PQR",
-  "role": "admin",
+  "clanTag": "#2G0Q00Y8Y",
+  "role": "member",
   "th": 15,
   "exp": 116,
   "trophies": 467,
-  "donations": 6,
+  "donations": 0,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -3507,7 +3507,7 @@
     "level": 10
    }
   ],
-  "firstSeen": "2026-12-29T14:20:19.933Z"
+  "firstSeen": "2026-12-31T01:58:16.368Z"
  },
  {
   "tag": "#QRUPGYU0R",

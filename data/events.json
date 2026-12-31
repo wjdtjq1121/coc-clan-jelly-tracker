@@ -2135,5 +2135,41 @@
   "clanTag": "#2GRCVJQ2C",
   "from": "#2G0Q00Y8Y",
   "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2026-12-31T01:58:16.368Z",
+  "tag": "#8RRVY8UY0",
+  "name": "Alexandre",
+  "clanTag": "#2JQUQ2CPL",
+  "from": "#2R8G098CP",
+  "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2026-12-31T01:58:16.368Z",
+  "tag": "#9J2JQUGP",
+  "name": "졸렬BoY",
+  "clanTag": "#2G0Q00Y8Y",
+  "from": "#2GRCVJQ2C",
+  "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2026-12-31T01:58:16.368Z",
+  "tag": "#R282YVGRJ",
+  "name": "또히낭군",
+  "clanTag": "#2G0Q00Y8Y",
+  "from": "#2RVVU0PQR",
+  "th": 15
+ },
+ {
+  "type": "move",
+  "at": "2026-12-31T01:58:16.368Z",
+  "tag": "#22J8Y09VL",
+  "name": "Alexio",
+  "clanTag": "#2RVVU0PQR",
+  "from": "#2R8G098CP",
+  "th": 19
  }
 ]
