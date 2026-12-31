@@ -124,8 +124,8 @@
   "th": 19,
   "exp": 251,
   "trophies": 0,
-  "donations": 246,
-  "received": 1233,
+  "donations": 310,
+  "received": 1356,
   "warPreference": "in",
   "heroes": [
    {
@@ -475,7 +475,7 @@
   "th": 19,
   "exp": 232,
   "trophies": 395,
-  "donations": 757,
+  "donations": 849,
   "received": 128,
   "warPreference": "in",
   "heroes": [
@@ -552,7 +552,7 @@
   "role": "admin",
   "th": 19,
   "exp": 199,
-  "trophies": 38,
+  "trophies": 67,
   "donations": 0,
   "received": 0,
   "warPreference": "out",
@@ -748,7 +748,7 @@
   "th": 19,
   "exp": 222,
   "trophies": 0,
-  "donations": 596,
+  "donations": 825,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1137,9 +1137,9 @@
   "role": "member",
   "th": 19,
   "exp": 159,
-  "trophies": 34,
-  "donations": 0,
-  "received": 247,
+  "trophies": 139,
+  "donations": 31,
+  "received": 527,
   "warPreference": "in",
   "heroes": [
    {
@@ -1160,11 +1160,11 @@
    },
    {
     "name": "Minion Prince",
-    "level": 81
+    "level": 82
    },
    {
     "name": "Dragon Duke",
-    "level": 28
+    "level": 29
    }
   ],
   "firstSeen": "2026-12-31T11:05:58.381Z"
@@ -1176,7 +1176,7 @@
   "role": "member",
   "th": 19,
   "exp": 138,
-  "trophies": 34,
+  "trophies": 234,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -1217,7 +1217,7 @@
   "exp": 225,
   "trophies": 255,
   "donations": 371,
-  "received": 188,
+  "received": 281,
   "warPreference": "in",
   "heroes": [
    {
@@ -1449,9 +1449,9 @@
   "role": "admin",
   "th": 19,
   "exp": 144,
-  "trophies": 0,
+  "trophies": 40,
   "donations": 0,
-  "received": 88,
+  "received": 206,
   "warPreference": "in",
   "heroes": [
    {
@@ -1488,9 +1488,9 @@
   "role": "member",
   "th": 19,
   "exp": 253,
-  "trophies": 618,
-  "donations": 220,
-  "received": 522,
+  "trophies": 744,
+  "donations": 284,
+  "received": 774,
   "warPreference": "in",
   "heroes": [
    {
@@ -1606,7 +1606,7 @@
   "th": 19,
   "exp": 233,
   "trophies": 0,
-  "donations": 218,
+  "donations": 481,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1722,9 +1722,9 @@
   "role": "admin",
   "th": 19,
   "exp": 250,
-  "trophies": 1036,
-  "donations": 188,
-  "received": 256,
+  "trophies": 1076,
+  "donations": 375,
+  "received": 320,
   "warPreference": "in",
   "heroes": [
    {
