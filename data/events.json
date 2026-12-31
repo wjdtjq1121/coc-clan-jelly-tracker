@@ -2331,5 +2331,23 @@
   "clanTag": "#2RVVU0PQR",
   "from": "#2G0Q00Y8Y",
   "th": 15
+ },
+ {
+  "type": "move",
+  "at": "2026-12-31T11:46:54.485Z",
+  "tag": "#R8GQ88UQ9",
+  "name": "혼남",
+  "clanTag": "#2RVVU0PQR",
+  "from": "#2G0Q00Y8Y",
+  "th": 18
+ },
+ {
+  "type": "move",
+  "at": "2026-12-31T11:46:54.485Z",
+  "tag": "#R990Y2LLQ",
+  "name": "흔남",
+  "clanTag": "#2R8G098CP",
+  "from": "#2G0Q00Y8Y",
+  "th": 18
  }
 ]

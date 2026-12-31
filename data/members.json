@@ -125,7 +125,7 @@
   "exp": 251,
   "trophies": 0,
   "donations": 67,
-  "received": 678,
+  "received": 863,
   "warPreference": "in",
   "heroes": [
    {
@@ -237,7 +237,7 @@
   "tag": "#LGLVG9GUR",
   "name": "GangGang223",
   "clanTag": "#2R8G098CP",
-  "role": "member",
+  "role": "admin",
   "th": 19,
   "exp": 218,
   "trophies": 100,
@@ -474,8 +474,8 @@
   "role": "admin",
   "th": 19,
   "exp": 232,
-  "trophies": 355,
-  "donations": 665,
+  "trophies": 395,
+  "donations": 757,
   "received": 128,
   "warPreference": "in",
   "heroes": [
@@ -708,7 +708,7 @@
   "role": "admin",
   "th": 19,
   "exp": 224,
-  "trophies": 88,
+  "trophies": 113,
   "donations": 118,
   "received": 2,
   "warPreference": "in",
@@ -905,7 +905,7 @@
   "exp": 220,
   "trophies": 629,
   "donations": 148,
-  "received": 0,
+  "received": 15,
   "warPreference": "in",
   "heroes": [
    {
@@ -1332,9 +1332,9 @@
   "role": "admin",
   "th": 19,
   "exp": 223,
-  "trophies": 320,
+  "trophies": 378,
   "donations": 88,
-  "received": 322,
+  "received": 450,
   "warPreference": "in",
   "heroes": [
    {
@@ -1606,7 +1606,7 @@
   "th": 19,
   "exp": 233,
   "trophies": 0,
-  "donations": 0,
+  "donations": 93,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1762,7 +1762,7 @@
   "th": 19,
   "exp": 270,
   "trophies": 43,
-  "donations": 0,
+  "donations": 143,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1788,7 +1788,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 27
+    "level": 30
    }
   ],
   "firstSeen": "2026-12-29T12:20:21.986Z"
@@ -2307,7 +2307,7 @@
   "role": "admin",
   "th": 18,
   "exp": 201,
-  "trophies": 174,
+  "trophies": 197,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -2537,13 +2537,13 @@
  {
   "tag": "#R8GQ88UQ9",
   "name": "혼남",
-  "clanTag": "#2G0Q00Y8Y",
+  "clanTag": "#2RVVU0PQR",
   "role": "member",
   "th": 18,
   "exp": 161,
   "trophies": 0,
-  "donations": 40,
-  "received": 238,
+  "donations": 0,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -2571,7 +2571,7 @@
     "level": 15
    }
   ],
-  "firstSeen": "2026-12-29T11:20:19.798Z"
+  "firstSeen": "2026-12-31T11:46:54.485Z"
  },
  {
   "tag": "#8PGU29YR2",
@@ -2693,12 +2693,12 @@
  {
   "tag": "#R990Y2LLQ",
   "name": "흔남",
-  "clanTag": "#2G0Q00Y8Y",
-  "role": "member",
+  "clanTag": "#2R8G098CP",
+  "role": "admin",
   "th": 18,
-  "exp": 162,
+  "exp": 163,
   "trophies": 0,
-  "donations": 240,
+  "donations": 0,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -2727,7 +2727,7 @@
     "level": 13
    }
   ],
-  "firstSeen": "2026-12-29T11:20:19.798Z"
+  "firstSeen": "2026-12-31T11:46:54.485Z"
  },
  {
   "tag": "#8UYPCY09V",
