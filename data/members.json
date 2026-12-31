@@ -80,13 +80,13 @@
  {
   "tag": "#GYLPLCC9",
   "name": "bins",
-  "clanTag": "#2JQUQ2CPL",
-  "role": "admin",
+  "clanTag": "#2RVVU0PQR",
+  "role": "member",
   "th": 19,
   "exp": 255,
   "trophies": 454,
-  "donations": 65,
-  "received": 322,
+  "donations": 0,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -114,7 +114,7 @@
     "level": 26
    }
   ],
-  "firstSeen": "2026-12-29T12:20:21.986Z"
+  "firstSeen": "2026-12-31T05:26:26.704Z"
  },
  {
   "tag": "#CGV0YL22",
@@ -201,7 +201,7 @@
   "role": "member",
   "th": 19,
   "exp": 227,
-  "trophies": 298,
+  "trophies": 326,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -762,7 +762,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 86
+    "level": 87
    },
    {
     "name": "Royal Champion",
@@ -903,7 +903,7 @@
   "role": "admin",
   "th": 19,
   "exp": 220,
-  "trophies": 607,
+  "trophies": 615,
   "donations": 126,
   "received": 0,
   "warPreference": "in",
@@ -1490,7 +1490,7 @@
   "exp": 253,
   "trophies": 441,
   "donations": 130,
-  "received": 94,
+  "received": 178,
   "warPreference": "in",
   "heroes": [
    {
@@ -1722,7 +1722,7 @@
   "role": "admin",
   "th": 19,
   "exp": 250,
-  "trophies": 900,
+  "trophies": 910,
   "donations": 0,
   "received": 64,
   "warPreference": "in",
@@ -2347,7 +2347,7 @@
   "th": 18,
   "exp": 135,
   "trophies": 10,
-  "donations": 22,
+  "donations": 106,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -3356,13 +3356,13 @@
  {
   "tag": "#2QGLLJ202",
   "name": "bins_2",
-  "clanTag": "#2R8G098CP",
-  "role": "admin",
+  "clanTag": "#2RVVU0PQR",
+  "role": "member",
   "th": 15,
   "exp": 195,
   "trophies": 73,
   "donations": 0,
-  "received": 83,
+  "received": 0,
   "warPreference": "out",
   "heroes": [
    {
@@ -3390,7 +3390,7 @@
     "level": 10
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-31T05:26:26.704Z"
  },
  {
   "tag": "#G9CVRJRVL",

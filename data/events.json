@@ -2198,5 +2198,23 @@
   "clanTag": "#2RVVU0PQR",
   "from": "#2JQUQ2CPL",
   "th": 16
+ },
+ {
+  "type": "move",
+  "at": "2026-12-31T05:26:26.704Z",
+  "tag": "#GYLPLCC9",
+  "name": "bins",
+  "clanTag": "#2RVVU0PQR",
+  "from": "#2JQUQ2CPL",
+  "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2026-12-31T05:26:26.704Z",
+  "tag": "#2QGLLJ202",
+  "name": "bins_2",
+  "clanTag": "#2RVVU0PQR",
+  "from": "#2R8G098CP",
+  "th": 15
  }
 ]
