@@ -78,45 +78,6 @@
   "firstSeen": "2026-12-31T01:58:16.368Z"
  },
  {
-  "tag": "#GYLPLCC9",
-  "name": "bins",
-  "clanTag": "#2RVVU0PQR",
-  "role": "member",
-  "th": 19,
-  "exp": 255,
-  "trophies": 462,
-  "donations": 0,
-  "received": 0,
-  "warPreference": "in",
-  "heroes": [
-   {
-    "name": "Barbarian King",
-    "level": 110
-   },
-   {
-    "name": "Archer Queen",
-    "level": 110
-   },
-   {
-    "name": "Grand Warden",
-    "level": 89
-   },
-   {
-    "name": "Royal Champion",
-    "level": 55
-   },
-   {
-    "name": "Minion Prince",
-    "level": 94
-   },
-   {
-    "name": "Dragon Duke",
-    "level": 26
-   }
-  ],
-  "firstSeen": "2026-12-31T05:26:26.704Z"
- },
- {
   "tag": "#CGV0YL22",
   "name": "Bisu",
   "clanTag": "#2GRCVJQ2C",
@@ -125,7 +86,7 @@
   "exp": 251,
   "trophies": 0,
   "donations": 67,
-  "received": 401,
+  "received": 586,
   "warPreference": "in",
   "heroes": [
    {
@@ -241,7 +202,7 @@
   "th": 19,
   "exp": 218,
   "trophies": 100,
-  "donations": 85,
+  "donations": 178,
   "received": 304,
   "warPreference": "in",
   "heroes": [
@@ -436,7 +397,7 @@
   "th": 19,
   "exp": 252,
   "trophies": 177,
-  "donations": 245,
+  "donations": 337,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1099,7 +1060,7 @@
   "th": 19,
   "exp": 140,
   "trophies": 0,
-  "donations": 215,
+  "donations": 255,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1178,7 +1139,7 @@
   "exp": 138,
   "trophies": 34,
   "donations": 0,
-  "received": 245,
+  "received": 305,
   "warPreference": "in",
   "heroes": [
    {
@@ -1527,7 +1488,7 @@
   "role": "member",
   "th": 19,
   "exp": 277,
-  "trophies": 124,
+  "trophies": 147,
   "donations": 112,
   "received": 0,
   "warPreference": "in",
@@ -1567,7 +1528,7 @@
   "th": 19,
   "exp": 206,
   "trophies": 0,
-  "donations": 401,
+  "donations": 421,
   "received": 310,
   "warPreference": "in",
   "heroes": [
@@ -2268,9 +2229,9 @@
   "role": "admin",
   "th": 18,
   "exp": 206,
-  "trophies": 218,
+  "trophies": 247,
   "donations": 37,
-  "received": 296,
+  "received": 373,
   "warPreference": "in",
   "heroes": [
    {
@@ -2425,7 +2386,7 @@
   "th": 18,
   "exp": 206,
   "trophies": 302,
-  "donations": 125,
+  "donations": 155,
   "received": 0,
   "warPreference": "out",
   "heroes": [
@@ -2932,7 +2893,7 @@
   "th": 17,
   "exp": 214,
   "trophies": 506,
-  "donations": 77,
+  "donations": 124,
   "received": 0,
   "warPreference": "in",
   "heroes": [
