@@ -86,7 +86,7 @@
   "exp": 255,
   "trophies": 454,
   "donations": 65,
-  "received": 258,
+  "received": 322,
   "warPreference": "in",
   "heroes": [
    {
@@ -197,12 +197,12 @@
  {
   "tag": "#UVL2GJ89",
   "name": "Dok2 Gonzo",
-  "clanTag": "#2JQUQ2CPL",
-  "role": "admin",
+  "clanTag": "#2RVVU0PQR",
+  "role": "member",
   "th": 19,
   "exp": 227,
   "trophies": 298,
-  "donations": 69,
+  "donations": 0,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -231,7 +231,7 @@
     "level": 23
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-31T03:15:54.259Z"
  },
  {
   "tag": "#LGLVG9GUR",
@@ -320,7 +320,7 @@
   "exp": 175,
   "trophies": 85,
   "donations": 92,
-  "received": 15,
+  "received": 60,
   "warPreference": "in",
   "heroes": [
    {
@@ -1372,7 +1372,7 @@
   "th": 19,
   "exp": 251,
   "trophies": 699,
-  "donations": 0,
+  "donations": 64,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1489,7 +1489,7 @@
   "th": 19,
   "exp": 253,
   "trophies": 361,
-  "donations": 0,
+  "donations": 45,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -2463,7 +2463,7 @@
   "role": "admin",
   "th": 18,
   "exp": 187,
-  "trophies": 440,
+  "trophies": 480,
   "donations": 83,
   "received": 356,
   "warPreference": "in",
@@ -3087,7 +3087,7 @@
   "role": "admin",
   "th": 16,
   "exp": 206,
-  "trophies": 199,
+  "trophies": 299,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
