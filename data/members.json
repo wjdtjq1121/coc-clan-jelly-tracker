@@ -125,7 +125,7 @@
   "exp": 251,
   "trophies": 0,
   "donations": 67,
-  "received": 586,
+  "received": 678,
   "warPreference": "in",
   "heroes": [
    {
@@ -475,7 +475,7 @@
   "th": 19,
   "exp": 232,
   "trophies": 355,
-  "donations": 521,
+  "donations": 665,
   "received": 128,
   "warPreference": "in",
   "heroes": [
@@ -552,7 +552,7 @@
   "role": "admin",
   "th": 19,
   "exp": 199,
-  "trophies": 9,
+  "trophies": 38,
   "donations": 0,
   "received": 0,
   "warPreference": "out",
@@ -630,7 +630,7 @@
   "role": "admin",
   "th": 19,
   "exp": 209,
-  "trophies": 56,
+  "trophies": 71,
   "donations": 96,
   "received": 0,
   "warPreference": "out",
@@ -904,7 +904,7 @@
   "th": 19,
   "exp": 220,
   "trophies": 629,
-  "donations": 126,
+  "donations": 148,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1022,7 +1022,7 @@
   "exp": 230,
   "trophies": 663,
   "donations": 60,
-  "received": 106,
+  "received": 128,
   "warPreference": "in",
   "heroes": [
    {
@@ -1094,12 +1094,12 @@
  {
   "tag": "#R00RC802P",
   "name": "뚱바오",
-  "clanTag": "#2G0Q00Y8Y",
+  "clanTag": "#2JQUQ2CPL",
   "role": "member",
   "th": 19,
   "exp": 140,
   "trophies": 0,
-  "donations": 255,
+  "donations": 0,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1128,18 +1128,18 @@
     "level": 26
    }
   ],
-  "firstSeen": "2026-12-29T06:00:35.700Z"
+  "firstSeen": "2026-12-31T11:05:58.381Z"
  },
  {
   "tag": "#GYGG2L0GR",
   "name": "런던",
-  "clanTag": "#2G0Q00Y8Y",
+  "clanTag": "#2GRCVJQ2C",
   "role": "member",
   "th": 19,
   "exp": 159,
   "trophies": 34,
-  "donations": 103,
-  "received": 217,
+  "donations": 0,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -1167,18 +1167,18 @@
     "level": 28
    }
   ],
-  "firstSeen": "2026-12-29T06:00:35.700Z"
+  "firstSeen": "2026-12-31T11:05:58.381Z"
  },
  {
   "tag": "#R0U29JUUY",
   "name": "런던지원계정",
-  "clanTag": "#2G0Q00Y8Y",
+  "clanTag": "#2JQUQ2CPL",
   "role": "member",
   "th": 19,
   "exp": 138,
   "trophies": 34,
-  "donations": 1,
-  "received": 305,
+  "donations": 0,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -1206,7 +1206,7 @@
     "level": 25
    }
   ],
-  "firstSeen": "2026-12-29T06:00:35.700Z"
+  "firstSeen": "2026-12-31T11:05:58.381Z"
  },
  {
   "tag": "#GPV9Q9PVP",
@@ -1484,13 +1484,13 @@
  {
   "tag": "#9J2JQUGP",
   "name": "졸렬BoY",
-  "clanTag": "#2G0Q00Y8Y",
+  "clanTag": "#2GRCVJQ2C",
   "role": "member",
   "th": 19,
   "exp": 253,
   "trophies": 472,
-  "donations": 130,
-  "received": 230,
+  "donations": 0,
+  "received": 52,
   "warPreference": "in",
   "heroes": [
    {
@@ -1518,7 +1518,7 @@
     "level": 27
    }
   ],
-  "firstSeen": "2026-12-31T01:58:16.368Z"
+  "firstSeen": "2026-12-31T11:05:58.381Z"
  },
  {
   "tag": "#UJRJC0P2",
@@ -1562,13 +1562,13 @@
  {
   "tag": "#GJY2YY9VJ",
   "name": "찰쓰",
-  "clanTag": "#2G0Q00Y8Y",
+  "clanTag": "#2GRCVJQ2C",
   "role": "member",
   "th": 19,
   "exp": 206,
   "trophies": 0,
-  "donations": 421,
-  "received": 310,
+  "donations": 0,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -1596,18 +1596,18 @@
     "level": 26
    }
   ],
-  "firstSeen": "2026-12-29T06:00:35.700Z"
+  "firstSeen": "2026-12-31T11:05:58.381Z"
  },
  {
   "tag": "#VRJ2G20V",
   "name": "츠바오",
-  "clanTag": "#2G0Q00Y8Y",
+  "clanTag": "#2GRCVJQ2C",
   "role": "member",
   "th": 19,
   "exp": 233,
   "trophies": 0,
-  "donations": 652,
-  "received": 342,
+  "donations": 0,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -1635,7 +1635,7 @@
     "level": 26
    }
   ],
-  "firstSeen": "2026-12-29T06:00:35.700Z"
+  "firstSeen": "2026-12-31T11:05:58.381Z"
  },
  {
   "tag": "#Q8922PC0J",
@@ -1679,13 +1679,13 @@
  {
   "tag": "#GUR2GUJ8C",
   "name": "킴바오",
-  "clanTag": "#2G0Q00Y8Y",
+  "clanTag": "#2JQUQ2CPL",
   "role": "member",
   "th": 19,
   "exp": 166,
   "trophies": 0,
-  "donations": 174,
-  "received": 305,
+  "donations": 0,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -1713,7 +1713,7 @@
     "level": 28
    }
   ],
-  "firstSeen": "2026-12-29T06:00:35.700Z"
+  "firstSeen": "2026-12-31T11:05:58.381Z"
  },
  {
   "tag": "#QP80YRR9",
@@ -2073,7 +2073,7 @@
   "role": "member",
   "th": 18,
   "exp": 176,
-  "trophies": 238,
+  "trophies": 264,
   "donations": 119,
   "received": 310,
   "warPreference": "in",
@@ -2814,14 +2814,14 @@
   "role": "admin",
   "th": 17,
   "exp": 162,
-  "trophies": 149,
+  "trophies": 159,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
   "heroes": [
    {
     "name": "Barbarian King",
-    "level": 78
+    "level": 79
    },
    {
     "name": "Archer Queen",
@@ -3473,12 +3473,12 @@
  {
   "tag": "#R282YVGRJ",
   "name": "또히낭군",
-  "clanTag": "#2G0Q00Y8Y",
+  "clanTag": "#2RVVU0PQR",
   "role": "member",
   "th": 15,
   "exp": 116,
   "trophies": 467,
-  "donations": 1,
+  "donations": 0,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -3507,7 +3507,7 @@
     "level": 10
    }
   ],
-  "firstSeen": "2026-12-31T01:58:16.368Z"
+  "firstSeen": "2026-12-31T11:05:58.381Z"
  },
  {
   "tag": "#QRUPGYU0R",
@@ -4040,7 +4040,7 @@
   "clanTag": "#2GRCVJQ2C",
   "role": "leader",
   "th": 6,
-  "exp": 10,
+  "exp": 11,
   "trophies": 0,
   "donations": 0,
   "received": 0,
