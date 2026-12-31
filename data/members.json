@@ -1488,7 +1488,7 @@
   "role": "member",
   "th": 19,
   "exp": 253,
-  "trophies": 361,
+  "trophies": 401,
   "donations": 45,
   "received": 0,
   "warPreference": "in",
@@ -3087,7 +3087,7 @@
   "role": "admin",
   "th": 16,
   "exp": 206,
-  "trophies": 299,
+  "trophies": 396,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -3278,10 +3278,10 @@
  {
   "tag": "#R2U82RRC2",
   "name": "이름",
-  "clanTag": "#2R8G098CP",
-  "role": "admin",
+  "clanTag": "#2RVVU0PQR",
+  "role": "member",
   "th": 16,
-  "exp": 135,
+  "exp": 136,
   "trophies": 0,
   "donations": 0,
   "received": 0,
@@ -3312,7 +3312,7 @@
     "level": 7
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-31T03:37:47.867Z"
  },
  {
   "tag": "#298J0QYQY",
