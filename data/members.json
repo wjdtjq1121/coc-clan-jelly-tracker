@@ -3,7 +3,7 @@
   "tag": "#8RRVY8UY0",
   "name": "Alexandre",
   "clanTag": "#2JQUQ2CPL",
-  "role": "member",
+  "role": "admin",
   "th": 19,
   "exp": 242,
   "trophies": 0,
@@ -76,6 +76,45 @@
    }
   ],
   "firstSeen": "2026-12-31T01:58:16.368Z"
+ },
+ {
+  "tag": "#GYLPLCC9",
+  "name": "bins",
+  "clanTag": "#2JQUQ2CPL",
+  "role": "admin",
+  "th": 19,
+  "exp": 255,
+  "trophies": 494,
+  "donations": 0,
+  "received": 0,
+  "warPreference": "in",
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 110
+   },
+   {
+    "name": "Archer Queen",
+    "level": 110
+   },
+   {
+    "name": "Grand Warden",
+    "level": 89
+   },
+   {
+    "name": "Royal Champion",
+    "level": 55
+   },
+   {
+    "name": "Minion Prince",
+    "level": 94
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 26
+   }
+  ],
+  "firstSeen": "2026-12-31T07:39:32.377Z"
  },
  {
   "tag": "#CGV0YL22",
@@ -216,7 +255,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 61
+    "level": 62
    },
    {
     "name": "Royal Champion",
@@ -1021,7 +1060,7 @@
   "th": 19,
   "exp": 229,
   "trophies": 0,
-  "donations": 106,
+  "donations": 195,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1293,7 +1332,7 @@
   "role": "admin",
   "th": 19,
   "exp": 223,
-  "trophies": 308,
+  "trophies": 320,
   "donations": 24,
   "received": 322,
   "warPreference": "in",
@@ -2424,9 +2463,9 @@
   "role": "admin",
   "th": 18,
   "exp": 187,
-  "trophies": 480,
+  "trophies": 520,
   "donations": 83,
-  "received": 445,
+  "received": 534,
   "warPreference": "in",
   "heroes": [
    {
@@ -2927,8 +2966,8 @@
  {
   "tag": "#99Q289QJ8",
   "name": "한국의반란",
-  "clanTag": "#2JQUQ2CPL",
-  "role": "admin",
+  "clanTag": "#2RVVU0PQR",
+  "role": "member",
   "th": 17,
   "exp": 190,
   "trophies": 91,
@@ -2961,7 +3000,7 @@
     "level": 20
    }
   ],
-  "firstSeen": null
+  "firstSeen": "2026-12-31T07:39:32.377Z"
  },
  {
   "tag": "#QUPUUGR8J",

@@ -2224,5 +2224,22 @@
   "name": "bins",
   "clanTag": "#2RVVU0PQR",
   "th": 19
+ },
+ {
+  "type": "join",
+  "at": "2026-12-31T07:39:32.377Z",
+  "tag": "#GYLPLCC9",
+  "name": "bins",
+  "clanTag": "#2JQUQ2CPL",
+  "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2026-12-31T07:39:32.377Z",
+  "tag": "#99Q289QJ8",
+  "name": "한국의반란",
+  "clanTag": "#2RVVU0PQR",
+  "from": "#2JQUQ2CPL",
+  "th": 17
  }
 ]
