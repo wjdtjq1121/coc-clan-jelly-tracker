@@ -475,7 +475,7 @@
   "th": 19,
   "exp": 232,
   "trophies": 235,
-  "donations": 239,
+  "donations": 303,
   "received": 128,
   "warPreference": "in",
   "heroes": [
@@ -1138,7 +1138,7 @@
   "th": 19,
   "exp": 159,
   "trophies": 34,
-  "donations": 93,
+  "donations": 103,
   "received": 217,
   "warPreference": "in",
   "heroes": [
@@ -1490,7 +1490,7 @@
   "exp": 253,
   "trophies": 441,
   "donations": 130,
-  "received": 178,
+  "received": 188,
   "warPreference": "in",
   "heroes": [
    {
@@ -1724,7 +1724,7 @@
   "exp": 250,
   "trophies": 910,
   "donations": 0,
-  "received": 64,
+  "received": 128,
   "warPreference": "in",
   "heroes": [
    {
@@ -1880,7 +1880,7 @@
   "exp": 234,
   "trophies": 122,
   "donations": 204,
-  "received": 55,
+  "received": 144,
   "warPreference": "in",
   "heroes": [
    {
@@ -1905,7 +1905,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 21
+    "level": 22
    }
   ],
   "firstSeen": "2026-12-29T12:20:21.986Z"
@@ -2659,7 +2659,7 @@
   "th": 18,
   "exp": 237,
   "trophies": 113,
-  "donations": 2,
+  "donations": 91,
   "received": 174,
   "warPreference": "in",
   "heroes": [
