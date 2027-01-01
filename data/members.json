@@ -276,7 +276,7 @@
   "tag": "#2QVRQU0GQ",
   "name": "God bless you⚡️",
   "clanTag": "#2GRCVJQ2C",
-  "role": "member",
+  "role": "admin",
   "th": 19,
   "exp": 233,
   "trophies": 905,
@@ -314,13 +314,13 @@
  {
   "tag": "#G8LGR2YCJ",
   "name": "Hamza3",
-  "clanTag": "#2G0Q00Y8Y",
+  "clanTag": "#2JQUQ2CPL",
   "role": "member",
   "th": 19,
   "exp": 175,
   "trophies": 102,
-  "donations": 92,
-  "received": 60,
+  "donations": 0,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -348,7 +348,7 @@
     "level": 26
    }
   ],
-  "firstSeen": "2026-12-29T11:20:19.798Z"
+  "firstSeen": "2027-01-01T03:42:26.712Z"
  },
  {
   "tag": "#QJCL88YCC",
@@ -587,13 +587,13 @@
  {
   "tag": "#Q9YCRCPQY",
   "name": "Reyad10",
-  "clanTag": "#2G0Q00Y8Y",
+  "clanTag": "#2JQUQ2CPL",
   "role": "member",
   "th": 19,
   "exp": 188,
   "trophies": 0,
   "donations": 0,
-  "received": 92,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -621,7 +621,7 @@
     "level": 25
    }
   ],
-  "firstSeen": "2026-12-29T11:20:19.798Z"
+  "firstSeen": "2027-01-01T03:42:26.712Z"
  },
  {
   "tag": "#LQY0R2P88",
@@ -821,12 +821,12 @@
  {
   "tag": "#GRPCV0JVL",
   "name": "공든탑",
-  "clanTag": "#2G0Q00Y8Y",
-  "role": "member",
+  "clanTag": "#2GRCVJQ2C",
+  "role": "coLeader",
   "th": 19,
   "exp": 161,
   "trophies": 27,
-  "donations": 199,
+  "donations": 0,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -855,7 +855,7 @@
     "level": 29
    }
   ],
-  "firstSeen": "2026-12-29T11:20:19.798Z"
+  "firstSeen": "2027-01-01T03:42:26.712Z"
  },
  {
   "tag": "#GJUQCQ2J8",
@@ -863,7 +863,7 @@
   "clanTag": "#2G0Q00Y8Y",
   "role": "member",
   "th": 19,
-  "exp": 153,
+  "exp": 154,
   "trophies": 26,
   "donations": 116,
   "received": 0,
@@ -1134,7 +1134,7 @@
   "tag": "#GYGG2L0GR",
   "name": "런던",
   "clanTag": "#2GRCVJQ2C",
-  "role": "member",
+  "role": "coLeader",
   "th": 19,
   "exp": 159,
   "trophies": 149,
@@ -1485,7 +1485,7 @@
   "tag": "#9J2JQUGP",
   "name": "졸렬BoY",
   "clanTag": "#2GRCVJQ2C",
-  "role": "member",
+  "role": "coLeader",
   "th": 19,
   "exp": 253,
   "trophies": 841,
@@ -1524,7 +1524,7 @@
   "tag": "#UJRJC0P2",
   "name": "찐찐대장님",
   "clanTag": "#2GRCVJQ2C",
-  "role": "member",
+  "role": "admin",
   "th": 19,
   "exp": 277,
   "trophies": 164,
@@ -1563,7 +1563,7 @@
   "tag": "#GJY2YY9VJ",
   "name": "찰쓰",
   "clanTag": "#2GRCVJQ2C",
-  "role": "member",
+  "role": "admin",
   "th": 19,
   "exp": 206,
   "trophies": 0,
@@ -1602,7 +1602,7 @@
   "tag": "#VRJ2G20V",
   "name": "츠바오",
   "clanTag": "#2GRCVJQ2C",
-  "role": "member",
+  "role": "coLeader",
   "th": 19,
   "exp": 233,
   "trophies": 0,
@@ -1680,7 +1680,7 @@
   "tag": "#GUR2GUJ8C",
   "name": "킴바오",
   "clanTag": "#2JQUQ2CPL",
-  "role": "admin",
+  "role": "coLeader",
   "th": 19,
   "exp": 166,
   "trophies": 0,
@@ -3161,12 +3161,12 @@
  {
   "tag": "#GVP29YP8L",
   "name": "공든탑v3",
-  "clanTag": "#2G0Q00Y8Y",
+  "clanTag": "#2RVVU0PQR",
   "role": "member",
   "th": 16,
   "exp": 88,
   "trophies": 0,
-  "donations": 15,
+  "donations": 0,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -3195,7 +3195,7 @@
     "level": 12
    }
   ],
-  "firstSeen": "2026-12-29T11:20:19.798Z"
+  "firstSeen": "2027-01-01T03:42:26.712Z"
  },
  {
   "tag": "#9QQ9VUPVG",
@@ -3321,7 +3321,7 @@
   "role": "admin",
   "th": 16,
   "exp": 176,
-  "trophies": 487,
+  "trophies": 514,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
