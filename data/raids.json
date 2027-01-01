@@ -6,6 +6,62 @@
   "members": [],
   "last": null
  },
+ "#2JL02Y00L": {
+  "state": "ended",
+  "startTime": "2026-12-25T07:00:00.000Z",
+  "endTime": "2026-12-28T07:00:00.000Z",
+  "members": [
+   {
+    "tag": "#2GPVGJ8GQ",
+    "name": "ミ GYOSU 彡",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#80Y2G0C09",
+    "name": "ミ DEALS 彡",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#L9U80VVQ",
+    "name": "ミ SANTA 彡",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#LPUVG8UCQ",
+    "name": "ミ PURGE 彡",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#9PCCCGVQY",
+    "name": "ミ BLACK 彡",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#Q98GQYYYC",
+    "name": "ミ JUDGE 彡",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#R8Y29YYJU",
+    "name": "ミ DEPOT 彡",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#LVQGUYGCP",
+    "name": "ミ RULER 彡",
+    "attacks": 6,
+    "limit": 6
+   }
+  ],
+  "last": null
+ },
  "#2GRCVJQ2C": {
   "state": "ended",
   "startTime": "2026-12-25T07:00:00.000Z",
@@ -245,62 +301,6 @@
    {
     "tag": "#PP809RCVV",
     "name": "홍이4호",
-    "attacks": 6,
-    "limit": 6
-   }
-  ],
-  "last": null
- },
- "#2JL02Y00L": {
-  "state": "ended",
-  "startTime": "2026-12-25T07:00:00.000Z",
-  "endTime": "2026-12-28T07:00:00.000Z",
-  "members": [
-   {
-    "tag": "#2GPVGJ8GQ",
-    "name": "ミ GYOSU 彡",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#80Y2G0C09",
-    "name": "ミ DEALS 彡",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#L9U80VVQ",
-    "name": "ミ SANTA 彡",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#LPUVG8UCQ",
-    "name": "ミ PURGE 彡",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#9PCCCGVQY",
-    "name": "ミ BLACK 彡",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#Q98GQYYYC",
-    "name": "ミ JUDGE 彡",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#R8Y29YYJU",
-    "name": "ミ DEPOT 彡",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#LVQGUYGCP",
-    "name": "ミ RULER 彡",
     "attacks": 6,
     "limit": 6
    }
