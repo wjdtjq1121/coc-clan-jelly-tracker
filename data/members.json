@@ -474,7 +474,7 @@
   "role": "admin",
   "th": 19,
   "exp": 232,
-  "trophies": 772,
+  "trophies": 786,
   "donations": 1039,
   "received": 128,
   "warPreference": "in",
@@ -981,7 +981,7 @@
   "role": "admin",
   "th": 19,
   "exp": 230,
-  "trophies": 709,
+  "trophies": 1286,
   "donations": 831,
   "received": 619,
   "warPreference": "in",
@@ -1893,7 +1893,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 61
+    "level": 62
    },
    {
     "name": "Royal Champion",
