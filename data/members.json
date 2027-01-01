@@ -85,7 +85,7 @@
   "th": 19,
   "exp": 255,
   "trophies": 613,
-  "donations": 0,
+  "donations": 64,
   "received": 124,
   "warPreference": "in",
   "heroes": [
@@ -240,7 +240,7 @@
   "role": "admin",
   "th": 19,
   "exp": 218,
-  "trophies": 100,
+  "trophies": 130,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -279,9 +279,9 @@
   "role": "member",
   "th": 19,
   "exp": 233,
-  "trophies": 865,
-  "donations": 0,
-  "received": 0,
+  "trophies": 905,
+  "donations": 80,
+  "received": 64,
   "warPreference": "in",
   "heroes": [
    {
@@ -358,7 +358,7 @@
   "th": 19,
   "exp": 244,
   "trophies": 501,
-  "donations": 91,
+  "donations": 180,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -396,7 +396,7 @@
   "role": "admin",
   "th": 19,
   "exp": 235,
-  "trophies": 261,
+  "trophies": 635,
   "donations": 42,
   "received": 0,
   "warPreference": "in",
@@ -942,9 +942,9 @@
   "role": "admin",
   "th": 19,
   "exp": 243,
-  "trophies": 241,
+  "trophies": 272,
   "donations": 76,
-  "received": 447,
+  "received": 537,
   "warPreference": "out",
   "heroes": [
    {
@@ -1332,9 +1332,9 @@
   "role": "admin",
   "th": 19,
   "exp": 223,
-  "trophies": 378,
+  "trophies": 399,
   "donations": 88,
-  "received": 450,
+  "received": 514,
   "warPreference": "in",
   "heroes": [
    {
@@ -1489,8 +1489,8 @@
   "th": 19,
   "exp": 253,
   "trophies": 841,
-  "donations": 404,
-  "received": 1004,
+  "donations": 508,
+  "received": 1034,
   "warPreference": "in",
   "heroes": [
    {
@@ -1918,7 +1918,7 @@
   "th": 18,
   "exp": 225,
   "trophies": 763,
-  "donations": 178,
+  "donations": 533,
   "received": 136,
   "warPreference": "in",
   "heroes": [
@@ -2073,9 +2073,9 @@
   "role": "admin",
   "th": 18,
   "exp": 176,
-  "trophies": 514,
+  "trophies": 697,
   "donations": 49,
-  "received": 267,
+  "received": 711,
   "warPreference": "in",
   "heroes": [
    {
@@ -2307,7 +2307,7 @@
   "role": "admin",
   "th": 18,
   "exp": 201,
-  "trophies": 237,
+  "trophies": 253,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -4073,7 +4073,7 @@
   "clanTag": "#2G0Q00Y8Y",
   "role": "coLeader",
   "th": 3,
-  "exp": 8,
+  "exp": 9,
   "trophies": 0,
   "donations": 0,
   "received": 0,
