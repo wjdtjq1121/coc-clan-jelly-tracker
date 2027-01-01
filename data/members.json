@@ -60,7 +60,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 86
+    "level": 88
    },
    {
     "name": "Royal Champion",
@@ -124,8 +124,8 @@
   "th": 19,
   "exp": 251,
   "trophies": 0,
-  "donations": 494,
-  "received": 1448,
+  "donations": 0,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -242,7 +242,7 @@
   "exp": 218,
   "trophies": 130,
   "donations": 0,
-  "received": 0,
+  "received": 64,
   "warPreference": "in",
   "heroes": [
    {
@@ -396,7 +396,7 @@
   "role": "admin",
   "th": 19,
   "exp": 235,
-  "trophies": 635,
+  "trophies": 647,
   "donations": 42,
   "received": 0,
   "warPreference": "in",
@@ -475,7 +475,7 @@
   "th": 19,
   "exp": 232,
   "trophies": 755,
-  "donations": 1035,
+  "donations": 1039,
   "received": 128,
   "warPreference": "in",
   "heroes": [
@@ -944,7 +944,7 @@
   "exp": 243,
   "trophies": 300,
   "donations": 76,
-  "received": 631,
+  "received": 635,
   "warPreference": "out",
   "heroes": [
    {
@@ -1021,7 +1021,7 @@
   "th": 19,
   "exp": 230,
   "trophies": 673,
-  "donations": 60,
+  "donations": 149,
   "received": 128,
   "warPreference": "in",
   "heroes": [
@@ -1125,7 +1125,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 26
+    "level": 27
    }
   ],
   "firstSeen": "2026-12-31T11:05:58.381Z"
@@ -1490,7 +1490,7 @@
   "exp": 253,
   "trophies": 881,
   "donations": 641,
-  "received": 1086,
+  "received": 1180,
   "warPreference": "in",
   "heroes": [
    {
@@ -1606,7 +1606,7 @@
   "th": 19,
   "exp": 233,
   "trophies": 0,
-  "donations": 481,
+  "donations": 575,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1802,7 +1802,7 @@
   "exp": 248,
   "trophies": 0,
   "donations": 0,
-  "received": 0,
+  "received": 89,
   "warPreference": "in",
   "heroes": [
    {
@@ -2244,7 +2244,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 82
+    "level": 83
    },
    {
     "name": "Royal Champion",
@@ -2425,7 +2425,7 @@
   "th": 18,
   "exp": 206,
   "trophies": 414,
-  "donations": 168,
+  "donations": 232,
   "received": 0,
   "warPreference": "out",
   "heroes": [
@@ -2451,7 +2451,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 24
+    "level": 25
    }
   ],
   "firstSeen": "2026-12-30T05:30:22.367Z"
@@ -2993,7 +2993,7 @@
    },
    {
     "name": "Minion Prince",
-    "level": 74
+    "level": 75
    },
    {
     "name": "Dragon Duke",
@@ -4024,7 +4024,7 @@
   "clanTag": "#2RVVU0PQR",
   "role": "coLeader",
   "th": 3,
-  "exp": 4,
+  "exp": 5,
   "trophies": 0,
   "donations": 0,
   "received": 0,

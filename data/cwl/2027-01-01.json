@@ -1,0 +1,540 @@
+{
+ "season": "2027-01-01",
+ "clans": {
+  "#2GRCVJQ2C": {
+   "league": "Champion League III",
+   "state": "preparation",
+   "group": [
+    {
+     "tag": "#2GV08V2JP",
+     "name": "Khmer Kulen"
+    },
+    {
+     "tag": "#8QC0V90J",
+     "name": "Aforados"
+    },
+    {
+     "tag": "#28R8G0GRR",
+     "name": "YOğuN BaKIm"
+    },
+    {
+     "tag": "#2QCGY0C9U",
+     "name": "✯PERSIAN⚡STARS✯"
+    },
+    {
+     "tag": "#8CLUVLC2",
+     "name": "ae la gia dinh"
+    },
+    {
+     "tag": "#2Y02R0YRU",
+     "name": "Сайлансы"
+    },
+    {
+     "tag": "#2PQLC0RVL",
+     "name": "Thần Long"
+    },
+    {
+     "tag": "#2GRCVJQ2C",
+     "name": "Team SunnySide"
+    }
+   ],
+   "wars": [
+    {
+     "round": 1,
+     "warTag": "#8RRYC2CP9",
+     "state": "preparation",
+     "teamSize": 15,
+     "endTime": "2027-01-03T08:28:52.000Z",
+     "result": null,
+     "stars": 0,
+     "destruction": 0,
+     "opponent": {
+      "tag": "#2PQLC0RVL",
+      "name": "Thần Long",
+      "stars": 0,
+      "destruction": 0
+     },
+     "members": [
+      {
+       "tag": "#QYUV29Y",
+       "name": "leejieun",
+       "th": 19,
+       "pos": 1,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#QP80YRR9",
+       "name": "파이리리자몽",
+       "th": 19,
+       "pos": 2,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#VRJ2G20V",
+       "name": "츠바오",
+       "th": 19,
+       "pos": 3,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#G82YJC9UR",
+       "name": "남풍",
+       "th": 19,
+       "pos": 4,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#GPV9Q9PVP",
+       "name": "바람",
+       "th": 19,
+       "pos": 5,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#9J2JQUGP",
+       "name": "졸렬BoY",
+       "th": 19,
+       "pos": 6,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#2QVRQU0GQ",
+       "name": "God bless you⚡️",
+       "th": 19,
+       "pos": 7,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#28CQJL8U0",
+       "name": "MOSFET",
+       "th": 19,
+       "pos": 8,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#GJY2YY9VJ",
+       "name": "찰쓰",
+       "th": 19,
+       "pos": 9,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#UJRJC0P2",
+       "name": "찐찐대장님",
+       "th": 19,
+       "pos": 10,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#CGV0YL22",
+       "name": "Bisu",
+       "th": 19,
+       "pos": 11,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#82QQY2UCL",
+       "name": "가시나무새",
+       "th": 19,
+       "pos": 12,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#2PPUPVQJ9",
+       "name": "김형수",
+       "th": 19,
+       "pos": 13,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#GYGG2L0GR",
+       "name": "런던",
+       "th": 19,
+       "pos": 14,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#GRPCV0JVL",
+       "name": "공든탑",
+       "th": 19,
+       "pos": 17,
+       "attack": null,
+       "defenseStars": 0
+      }
+     ]
+    }
+   ]
+  },
+  "#2JQUQ2CPL": {
+   "league": "Champion League III",
+   "state": "preparation",
+   "group": [
+    {
+     "tag": "#2LQ2GJGJU",
+     "name": "꽃하마 : 3기"
+    },
+    {
+     "tag": "#2R0G9PUY9",
+     "name": "Undefeated Clan"
+    },
+    {
+     "tag": "#2JQUQ2CPL",
+     "name": "하리보"
+    },
+    {
+     "tag": "#C89RY908",
+     "name": "Skull crushers"
+    },
+    {
+     "tag": "#2YRJ9CRCR",
+     "name": "重新启动"
+    },
+    {
+     "tag": "#UJLQR2Q",
+     "name": "THAI BINH CLAN"
+    },
+    {
+     "tag": "#2QJY29C92",
+     "name": "100%"
+    },
+    {
+     "tag": "#2R88888GY",
+     "name": "云梦泽"
+    }
+   ],
+   "wars": [
+    {
+     "round": 1,
+     "warTag": "#8L2GGURVG",
+     "state": "preparation",
+     "teamSize": 15,
+     "endTime": "2027-01-03T08:11:22.000Z",
+     "result": null,
+     "stars": 0,
+     "destruction": 0,
+     "opponent": {
+      "tag": "#2R88888GY",
+      "name": "云梦泽",
+      "stars": 0,
+      "destruction": 0
+     },
+     "members": [
+      {
+       "tag": "#L290QYR2Q",
+       "name": "우라공",
+       "th": 19,
+       "pos": 1,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#290GQU0V2",
+       "name": "니니니",
+       "th": 19,
+       "pos": 2,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#QVPPVV090",
+       "name": "koc",
+       "th": 19,
+       "pos": 3,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#GYLPLCC9",
+       "name": "bins",
+       "th": 19,
+       "pos": 4,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#UG9R2098",
+       "name": "은지최고",
+       "th": 19,
+       "pos": 6,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#QUCYCCQ00",
+       "name": "권기백",
+       "th": 19,
+       "pos": 7,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#YYVU280R",
+       "name": "홍이1호",
+       "th": 19,
+       "pos": 8,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#2CQUVY00V",
+       "name": "홍이2호",
+       "th": 19,
+       "pos": 9,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#GUR2GUJ8C",
+       "name": "킴바오",
+       "th": 19,
+       "pos": 10,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#8RRVY8UY0",
+       "name": "Alexandre",
+       "th": 19,
+       "pos": 11,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#G8LGR2YCJ",
+       "name": "Hamza3",
+       "th": 19,
+       "pos": 12,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#Q9YCRCPQY",
+       "name": "Reyad10",
+       "th": 19,
+       "pos": 13,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#PLQ9008LP",
+       "name": "가시나무새2",
+       "th": 19,
+       "pos": 15,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#R00RC802P",
+       "name": "뚱바오",
+       "th": 19,
+       "pos": 16,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#R0U29JUUY",
+       "name": "런던지원계정",
+       "th": 19,
+       "pos": 17,
+       "attack": null,
+       "defenseStars": 0
+      }
+     ]
+    }
+   ]
+  },
+  "#2R8G098CP": {
+   "league": "Master League I",
+   "state": "preparation",
+   "group": [
+    {
+     "tag": "#2CPRQPQ0C",
+     "name": "The GodFather"
+    },
+    {
+     "tag": "#902022PG",
+     "name": "devil45"
+    },
+    {
+     "tag": "#RQCL9UJV",
+     "name": "ae phu my bd"
+    },
+    {
+     "tag": "#2Q29RU880",
+     "name": "DorockXL"
+    },
+    {
+     "tag": "#29L92222V",
+     "name": "In That Case"
+    },
+    {
+     "tag": "#2R8G098CP",
+     "name": "마이구미"
+    },
+    {
+     "tag": "#RJUVQ9UP",
+     "name": "TEAM OF FEZZ."
+    },
+    {
+     "tag": "#2R2LLU0LL",
+     "name": "INDIAN CLAN"
+    }
+   ],
+   "wars": [
+    {
+     "round": 1,
+     "warTag": "#8JCRQGQ82",
+     "state": "preparation",
+     "teamSize": 15,
+     "endTime": "2027-01-03T08:09:05.000Z",
+     "result": null,
+     "stars": 0,
+     "destruction": 0,
+     "opponent": {
+      "tag": "#902022PG",
+      "name": "devil45",
+      "stars": 0,
+      "destruction": 0
+     },
+     "members": [
+      {
+       "tag": "#Q8922PC0J",
+       "name": "츤데레 아재",
+       "th": 19,
+       "pos": 1,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#QJCL88YCC",
+       "name": "kfc",
+       "th": 19,
+       "pos": 2,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#LGLVG9GUR",
+       "name": "GangGang223",
+       "th": 19,
+       "pos": 3,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#L99YG0CQ",
+       "name": "wooksama",
+       "th": 19,
+       "pos": 4,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#RL8CQRVU",
+       "name": "Good luck⭐️",
+       "th": 18,
+       "pos": 5,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#9YP9LY00L",
+       "name": "jason",
+       "th": 18,
+       "pos": 6,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#QJ8GYCU9P",
+       "name": "범두",
+       "th": 18,
+       "pos": 7,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#YCGCUUC9U",
+       "name": "Daniel",
+       "th": 19,
+       "pos": 8,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#2PGRLGQUJ",
+       "name": "이승편",
+       "th": 18,
+       "pos": 9,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#20U9800YC",
+       "name": "온타임피트니스",
+       "th": 18,
+       "pos": 10,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#2L28PLUYQ",
+       "name": "Pray for you ⭐️",
+       "th": 18,
+       "pos": 11,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#GJUQCQ2J8",
+       "name": "공든탑v2",
+       "th": 19,
+       "pos": 12,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#R990Y2LLQ",
+       "name": "흔남",
+       "th": 18,
+       "pos": 14,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#GJQY0CJU9",
+       "name": "승진",
+       "th": 18,
+       "pos": 16,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#GUGQ2U908",
+       "name": "제피로스",
+       "th": 19,
+       "pos": 17,
+       "attack": null,
+       "defenseStars": 0
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "updatedAt": "2027-01-01T08:40:14.008Z"
+}
