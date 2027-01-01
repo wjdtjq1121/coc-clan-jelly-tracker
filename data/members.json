@@ -124,7 +124,7 @@
   "th": 19,
   "exp": 251,
   "trophies": 0,
-  "donations": 0,
+  "donations": 64,
   "received": 92,
   "warPreference": "in",
   "heroes": [
@@ -279,7 +279,7 @@
   "role": "admin",
   "th": 19,
   "exp": 233,
-  "trophies": 1087,
+  "trophies": 1096,
   "donations": 180,
   "received": 256,
   "warPreference": "in",
@@ -1020,7 +1020,7 @@
   "role": "admin",
   "th": 19,
   "exp": 230,
-  "trophies": 753,
+  "trophies": 771,
   "donations": 212,
   "received": 192,
   "warPreference": "in",
@@ -1133,13 +1133,13 @@
  {
   "tag": "#GYGG2L0GR",
   "name": "런던",
-  "clanTag": "#2GRCVJQ2C",
-  "role": "coLeader",
+  "clanTag": "#2G0Q00Y8Y",
+  "role": "member",
   "th": 19,
   "exp": 159,
   "trophies": 149,
-  "donations": 31,
-  "received": 619,
+  "donations": 0,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -1167,7 +1167,7 @@
     "level": 29
    }
   ],
-  "firstSeen": "2026-12-31T11:05:58.381Z"
+  "firstSeen": "2027-01-01T10:40:19.495Z"
  },
  {
   "tag": "#R0U29JUUY",
@@ -1332,7 +1332,7 @@
   "role": "admin",
   "th": 19,
   "exp": 223,
-  "trophies": 474,
+  "trophies": 500,
   "donations": 152,
   "received": 641,
   "warPreference": "in",
@@ -1484,13 +1484,13 @@
  {
   "tag": "#9J2JQUGP",
   "name": "졸렬BoY",
-  "clanTag": "#2G0Q00Y8Y",
+  "clanTag": "#2GRCVJQ2C",
   "role": "member",
   "th": 19,
   "exp": 253,
   "trophies": 881,
-  "donations": 80,
-  "received": 42,
+  "donations": 0,
+  "received": 64,
   "warPreference": "in",
   "heroes": [
    {
@@ -1518,7 +1518,7 @@
     "level": 28
    }
   ],
-  "firstSeen": "2027-01-01T09:40:24.988Z"
+  "firstSeen": "2027-01-01T10:40:19.495Z"
  },
  {
   "tag": "#UJRJC0P2",
@@ -1546,7 +1546,7 @@
    },
    {
     "name": "Royal Champion",
-    "level": 57
+    "level": 58
    },
    {
     "name": "Minion Prince",
@@ -1880,7 +1880,7 @@
   "exp": 234,
   "trophies": 144,
   "donations": 323,
-  "received": 263,
+  "received": 352,
   "warPreference": "in",
   "heroes": [
    {
@@ -1893,7 +1893,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 60
+    "level": 61
    },
    {
     "name": "Royal Champion",
@@ -1956,7 +1956,7 @@
   "role": "admin",
   "th": 18,
   "exp": 231,
-  "trophies": 467,
+  "trophies": 547,
   "donations": 32,
   "received": 0,
   "warPreference": "in",
@@ -2543,7 +2543,7 @@
   "exp": 162,
   "trophies": 0,
   "donations": 40,
-  "received": 119,
+  "received": 357,
   "warPreference": "in",
   "heroes": [
    {
@@ -2698,7 +2698,7 @@
   "th": 18,
   "exp": 163,
   "trophies": 0,
-  "donations": 119,
+  "donations": 357,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -2971,7 +2971,7 @@
   "th": 17,
   "exp": 190,
   "trophies": 275,
-  "donations": 0,
+  "donations": 89,
   "received": 87,
   "warPreference": "in",
   "heroes": [
@@ -3126,7 +3126,7 @@
   "role": "admin",
   "th": 16,
   "exp": 149,
-  "trophies": 294,
+  "trophies": 463,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -3204,7 +3204,7 @@
   "role": "admin",
   "th": 16,
   "exp": 183,
-  "trophies": 311,
+  "trophies": 381,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -3473,13 +3473,13 @@
  {
   "tag": "#R282YVGRJ",
   "name": "또히낭군",
-  "clanTag": "#2G0Q00Y8Y",
+  "clanTag": "#2RVVU0PQR",
   "role": "member",
   "th": 15,
   "exp": 116,
   "trophies": 467,
-  "donations": 2,
-  "received": 80,
+  "donations": 0,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -3507,7 +3507,7 @@
     "level": 10
    }
   ],
-  "firstSeen": "2027-01-01T09:40:24.988Z"
+  "firstSeen": "2027-01-01T10:40:19.495Z"
  },
  {
   "tag": "#QRUPGYU0R",
