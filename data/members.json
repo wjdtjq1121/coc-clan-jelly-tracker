@@ -746,7 +746,7 @@
   "clanTag": "#2GRCVJQ2C",
   "role": "admin",
   "th": 19,
-  "exp": 222,
+  "exp": 223,
   "trophies": 0,
   "donations": 971,
   "received": 0,
@@ -1191,7 +1191,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 71
+    "level": 72
    },
    {
     "name": "Royal Champion",
@@ -1203,7 +1203,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 25
+    "level": 26
    }
   ],
   "firstSeen": "2026-12-31T11:05:58.381Z"
@@ -1722,7 +1722,7 @@
   "role": "admin",
   "th": 19,
   "exp": 250,
-  "trophies": 1076,
+  "trophies": 1116,
   "donations": 375,
   "received": 320,
   "warPreference": "in",
@@ -2529,7 +2529,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 21
+    "level": 22
    }
   ],
   "firstSeen": "2026-12-29T17:30:22.181Z"
@@ -3126,7 +3126,7 @@
   "role": "admin",
   "th": 16,
   "exp": 149,
-  "trophies": 90,
+  "trophies": 294,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -3137,7 +3137,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 90
+    "level": 91
    },
    {
     "name": "Grand Warden",
@@ -3153,7 +3153,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 14
+    "level": 15
    }
   ],
   "firstSeen": "2026-12-29T10:00:24.358Z"
