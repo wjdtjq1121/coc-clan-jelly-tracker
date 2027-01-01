@@ -2474,5 +2474,50 @@
   "clanTag": "#2R8G098CP",
   "from": "#2GRCVJQ2C",
   "th": 18
+ },
+ {
+  "type": "move",
+  "at": "2027-01-01T09:40:24.988Z",
+  "tag": "#R0U29JUUY",
+  "name": "런던지원계정",
+  "clanTag": "#2GRCVJQ2C",
+  "from": "#2JQUQ2CPL",
+  "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2027-01-01T09:40:24.988Z",
+  "tag": "#9J2JQUGP",
+  "name": "졸렬BoY",
+  "clanTag": "#2G0Q00Y8Y",
+  "from": "#2GRCVJQ2C",
+  "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2027-01-01T09:40:24.988Z",
+  "tag": "#R990Y2LLQ",
+  "name": "흔남",
+  "clanTag": "#2G0Q00Y8Y",
+  "from": "#2R8G098CP",
+  "th": 18
+ },
+ {
+  "type": "move",
+  "at": "2027-01-01T09:40:24.988Z",
+  "tag": "#R8GQ88UQ9",
+  "name": "혼남",
+  "clanTag": "#2G0Q00Y8Y",
+  "from": "#2RVVU0PQR",
+  "th": 18
+ },
+ {
+  "type": "move",
+  "at": "2027-01-01T09:40:24.988Z",
+  "tag": "#R282YVGRJ",
+  "name": "또히낭군",
+  "clanTag": "#2G0Q00Y8Y",
+  "from": "#2RVVU0PQR",
+  "th": 15
  }
 ]

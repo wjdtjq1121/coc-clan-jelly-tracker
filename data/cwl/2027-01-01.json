@@ -534,7 +534,305 @@
      ]
     }
    ]
+  },
+  "#2RVVU0PQR": {
+   "league": "Master League II",
+   "state": "preparation",
+   "group": [
+    {
+     "tag": "#9PR8PGR9",
+     "name": "마음의 소리"
+    },
+    {
+     "tag": "#2CUU2L88P",
+     "name": "Red Zone 4"
+    },
+    {
+     "tag": "#2GYLL02Q9",
+     "name": "my clan"
+    },
+    {
+     "tag": "#2RVV90CLC",
+     "name": "❤Khánh Vy❤"
+    },
+    {
+     "tag": "#8PPUYU8Q",
+     "name": "NAIJA AVENGERS"
+    },
+    {
+     "tag": "#PRPC0CLU",
+     "name": "서울 직장인 놀이터"
+    },
+    {
+     "tag": "#2QJ2J2LR0",
+     "name": "ae baclieu 94"
+    },
+    {
+     "tag": "#2RVVU0PQR",
+     "name": "왕꿈틀이"
+    }
+   ],
+   "wars": [
+    {
+     "round": 1,
+     "warTag": "#8GY2VLJ9Q",
+     "state": "preparation",
+     "teamSize": 30,
+     "endTime": "2027-01-03T08:54:13.000Z",
+     "result": null,
+     "stars": 0,
+     "destruction": 0,
+     "opponent": {
+      "tag": "#2CUU2L88P",
+      "name": "Red Zone 4",
+      "stars": 0,
+      "destruction": 0
+     },
+     "members": [
+      {
+       "tag": "#QV9U9Q08V",
+       "name": "장밀크",
+       "th": 19,
+       "pos": 1,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#PCPC8PU8",
+       "name": "에드가",
+       "th": 19,
+       "pos": 2,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#URCG9QV",
+       "name": "용봉구리",
+       "th": 19,
+       "pos": 3,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#UVL2GJ89",
+       "name": "Dok2 Gonzo",
+       "th": 19,
+       "pos": 4,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#9UVR9U2GJ",
+       "name": "WIZ*ONE",
+       "th": 19,
+       "pos": 5,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#2G9GJVPR",
+       "name": "ORLFA LEE",
+       "th": 19,
+       "pos": 6,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#VUYJCQG9",
+       "name": "대륙간탄도미사일",
+       "th": 19,
+       "pos": 7,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#LLUYVQ08P",
+       "name": "CubanaDouble",
+       "th": 18,
+       "pos": 8,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#289GCV8U",
+       "name": "효도 잇세이",
+       "th": 18,
+       "pos": 9,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#YVRQQQGJV",
+       "name": "강생구",
+       "th": 18,
+       "pos": 10,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#8PGU29YR2",
+       "name": "홍이3호",
+       "th": 18,
+       "pos": 11,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#22JLYJ2GV",
+       "name": "크하하하라",
+       "th": 18,
+       "pos": 12,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#22J8Y09VL",
+       "name": "Alexio",
+       "th": 19,
+       "pos": 13,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#YYUCPLPLJ",
+       "name": "불도넛",
+       "th": 18,
+       "pos": 14,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#QYJ2QPLL8",
+       "name": "출발천씨팀",
+       "th": 18,
+       "pos": 15,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#PP809RCVV",
+       "name": "홍이4호",
+       "th": 18,
+       "pos": 16,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#2PPU8UV2U",
+       "name": "재민",
+       "th": 17,
+       "pos": 17,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#99Q289QJ8",
+       "name": "한국의반란",
+       "th": 17,
+       "pos": 18,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#GYPV2PLU8",
+       "name": "선이가해줌!!!",
+       "th": 17,
+       "pos": 19,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#R8GQ88UQ9",
+       "name": "혼남",
+       "th": 18,
+       "pos": 20,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#QUPUUGR8J",
+       "name": "홍이5호",
+       "th": 17,
+       "pos": 21,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#8YR99RVU",
+       "name": "MeltingACE",
+       "th": 16,
+       "pos": 22,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#GV8CGG2GU",
+       "name": "shdow",
+       "th": 16,
+       "pos": 24,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#R2U82RRC2",
+       "name": "이름",
+       "th": 16,
+       "pos": 25,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#9QQ9VUPVG",
+       "name": "대두송해",
+       "th": 16,
+       "pos": 26,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#2QGLLJ202",
+       "name": "bins_2",
+       "th": 15,
+       "pos": 27,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#298J0QYQY",
+       "name": "토고",
+       "th": 16,
+       "pos": 28,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#GUUJCUV28",
+       "name": "또히공주",
+       "th": 15,
+       "pos": 29,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#R282YVGRJ",
+       "name": "또히낭군",
+       "th": 15,
+       "pos": 30,
+       "attack": null,
+       "defenseStars": 0
+      },
+      {
+       "tag": "#GVP29YP8L",
+       "name": "공든탑v3",
+       "th": 16,
+       "pos": 31,
+       "attack": null,
+       "defenseStars": 0
+      }
+     ]
+    }
+   ]
   }
  },
- "updatedAt": "2027-01-01T08:40:14.008Z"
+ "updatedAt": "2027-01-01T09:40:24.988Z"
 }

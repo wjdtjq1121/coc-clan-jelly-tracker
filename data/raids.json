@@ -66,7 +66,14 @@
   "state": "ongoing",
   "startTime": "2027-01-01T07:00:00.000Z",
   "endTime": "2027-01-04T07:00:00.000Z",
-  "members": [],
+  "members": [
+   {
+    "tag": "#CGV0YL22",
+    "name": "Bisu",
+    "attacks": 6,
+    "limit": 6
+   }
+  ],
   "last": {
    "state": "ended",
    "startTime": "2026-12-25T07:00:00.000Z",
@@ -82,8 +89,8 @@
    {
     "tag": "#290GQU0V2",
     "name": "니니니",
-    "attacks": 1,
-    "limit": 5
+    "attacks": 6,
+    "limit": 6
    }
   ],
   "last": {
@@ -107,13 +114,6 @@
   "members": [],
   "last": null
  },
- "#2G9LQG029": {
-  "state": "ended",
-  "startTime": "2026-12-25T07:00:00.000Z",
-  "endTime": "2026-12-28T07:00:00.000Z",
-  "members": [],
-  "last": null
- },
  "#2R8G098CP": {
   "state": "ongoing",
   "startTime": "2027-01-01T07:00:00.000Z",
@@ -125,5 +125,12 @@
    "endTime": "2026-12-28T07:00:00.000Z",
    "members": []
   }
+ },
+ "#2G9LQG029": {
+  "state": "ended",
+  "startTime": "2026-12-25T07:00:00.000Z",
+  "endTime": "2026-12-28T07:00:00.000Z",
+  "members": [],
+  "last": null
  }
 }
