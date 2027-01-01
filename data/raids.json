@@ -6,49 +6,6 @@
   "members": [],
   "last": null
  },
- "#2GRCVJQ2C": {
-  "state": "ongoing",
-  "startTime": "2027-01-01T07:00:00.000Z",
-  "endTime": "2027-01-04T07:00:00.000Z",
-  "members": [
-   {
-    "tag": "#R0U29JUUY",
-    "name": "런던지원계정",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#CGV0YL22",
-    "name": "Bisu",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#9J2JQUGP",
-    "name": "졸렬BoY",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#R282YVGRJ",
-    "name": "또히낭군",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#GYGG2L0GR",
-    "name": "런던",
-    "attacks": 6,
-    "limit": 6
-   }
-  ],
-  "last": {
-   "state": "ended",
-   "startTime": "2026-12-25T07:00:00.000Z",
-   "endTime": "2026-12-28T07:00:00.000Z",
-   "members": []
-  }
- },
  "#2JL02Y00L": {
   "state": "ended",
   "startTime": "2026-12-25T07:00:00.000Z",
@@ -105,45 +62,6 @@
   ],
   "last": null
  },
- "#2R8G098CP": {
-  "state": "ongoing",
-  "startTime": "2027-01-01T07:00:00.000Z",
-  "endTime": "2027-01-04T07:00:00.000Z",
-  "members": [
-   {
-    "tag": "#Q8922PC0J",
-    "name": "츤데레 아재",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#VRQ88VV2",
-    "name": "피순대",
-    "attacks": 2,
-    "limit": 5
-   }
-  ],
-  "last": {
-   "state": "ended",
-   "startTime": "2026-12-25T07:00:00.000Z",
-   "endTime": "2026-12-28T07:00:00.000Z",
-   "members": []
-  }
- },
- "#9JP888QL": {
-  "state": "ended",
-  "startTime": "2026-12-11T07:00:00.000Z",
-  "endTime": "2026-12-14T07:00:00.000Z",
-  "members": [],
-  "last": null
- },
- "#2G9LQG029": {
-  "state": "ended",
-  "startTime": "2026-12-25T07:00:00.000Z",
-  "endTime": "2026-12-28T07:00:00.000Z",
-  "members": [],
-  "last": null
- },
  "#2JQUQ2CPL": {
   "state": "ongoing",
   "startTime": "2027-01-01T07:00:00.000Z",
@@ -175,10 +93,98 @@
    "members": []
   }
  },
+ "#2GRCVJQ2C": {
+  "state": "ongoing",
+  "startTime": "2027-01-01T07:00:00.000Z",
+  "endTime": "2027-01-04T07:00:00.000Z",
+  "members": [
+   {
+    "tag": "#2PPUPVQJ9",
+    "name": "김형수",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#R0U29JUUY",
+    "name": "런던지원계정",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#CGV0YL22",
+    "name": "Bisu",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#9J2JQUGP",
+    "name": "졸렬BoY",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#R282YVGRJ",
+    "name": "또히낭군",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GYGG2L0GR",
+    "name": "런던",
+    "attacks": 6,
+    "limit": 6
+   }
+  ],
+  "last": {
+   "state": "ended",
+   "startTime": "2026-12-25T07:00:00.000Z",
+   "endTime": "2026-12-28T07:00:00.000Z",
+   "members": []
+  }
+ },
+ "#9JP888QL": {
+  "state": "ended",
+  "startTime": "2026-12-11T07:00:00.000Z",
+  "endTime": "2026-12-14T07:00:00.000Z",
+  "members": [],
+  "last": null
+ },
  "#2RVVU0PQR": {
   "state": "ended",
   "startTime": "2026-12-04T07:00:00.000Z",
   "endTime": "2026-12-07T07:00:00.000Z",
+  "members": [],
+  "last": null
+ },
+ "#2R8G098CP": {
+  "state": "ongoing",
+  "startTime": "2027-01-01T07:00:00.000Z",
+  "endTime": "2027-01-04T07:00:00.000Z",
+  "members": [
+   {
+    "tag": "#Q8922PC0J",
+    "name": "츤데레 아재",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#VRQ88VV2",
+    "name": "피순대",
+    "attacks": 6,
+    "limit": 6
+   }
+  ],
+  "last": {
+   "state": "ended",
+   "startTime": "2026-12-25T07:00:00.000Z",
+   "endTime": "2026-12-28T07:00:00.000Z",
+   "members": []
+  }
+ },
+ "#2G9LQG029": {
+  "state": "ended",
+  "startTime": "2026-12-25T07:00:00.000Z",
+  "endTime": "2026-12-28T07:00:00.000Z",
   "members": [],
   "last": null
  }

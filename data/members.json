@@ -86,7 +86,7 @@
   "exp": 255,
   "trophies": 693,
   "donations": 64,
-  "received": 252,
+  "received": 316,
   "warPreference": "in",
   "heroes": [
    {
@@ -125,7 +125,7 @@
   "exp": 251,
   "trophies": 0,
   "donations": 180,
-  "received": 307,
+  "received": 400,
   "warPreference": "in",
   "heroes": [
    {
@@ -281,7 +281,7 @@
   "exp": 233,
   "trophies": 1096,
   "donations": 0,
-  "received": 63,
+  "received": 127,
   "warPreference": "in",
   "heroes": [
    {
@@ -942,9 +942,9 @@
   "role": "admin",
   "th": 19,
   "exp": 243,
-  "trophies": 300,
+  "trophies": 340,
   "donations": 76,
-  "received": 635,
+  "received": 725,
   "warPreference": "out",
   "heroes": [
    {
@@ -1489,7 +1489,7 @@
   "th": 19,
   "exp": 253,
   "trophies": 1106,
-  "donations": 93,
+  "donations": 340,
   "received": 324,
   "warPreference": "in",
   "heroes": [
@@ -1684,7 +1684,7 @@
   "th": 19,
   "exp": 166,
   "trophies": 0,
-  "donations": 0,
+  "donations": 64,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1815,7 +1815,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 87
+    "level": 90
    },
    {
     "name": "Royal Champion",
@@ -1827,7 +1827,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 25
+    "level": 26
    }
   ],
   "firstSeen": "2026-12-29T12:20:21.986Z"
@@ -1878,7 +1878,7 @@
   "role": "admin",
   "th": 18,
   "exp": 234,
-  "trophies": 144,
+  "trophies": 175,
   "donations": 323,
   "received": 352,
   "warPreference": "in",
@@ -1919,7 +1919,7 @@
   "exp": 225,
   "trophies": 789,
   "donations": 0,
-  "received": 0,
+  "received": 87,
   "warPreference": "in",
   "heroes": [
    {
@@ -2425,7 +2425,7 @@
   "th": 18,
   "exp": 206,
   "trophies": 414,
-  "donations": 232,
+  "donations": 262,
   "received": 0,
   "warPreference": "out",
   "heroes": [
@@ -2893,7 +2893,7 @@
   "th": 17,
   "exp": 214,
   "trophies": 524,
-  "donations": 161,
+  "donations": 218,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -3999,7 +3999,7 @@
   "clanTag": "#2G0Q00Y8Y",
   "role": "coLeader",
   "th": 3,
-  "exp": 9,
+  "exp": 10,
   "trophies": 0,
   "donations": 0,
   "received": 0,
