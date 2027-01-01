@@ -84,7 +84,7 @@
   "role": "admin",
   "th": 19,
   "exp": 255,
-  "trophies": 613,
+  "trophies": 653,
   "donations": 64,
   "received": 124,
   "warPreference": "in",
@@ -99,7 +99,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 89
+    "level": 90
    },
    {
     "name": "Royal Champion",
@@ -125,7 +125,7 @@
   "exp": 251,
   "trophies": 0,
   "donations": 494,
-  "received": 1356,
+  "received": 1448,
   "warPreference": "in",
   "heroes": [
    {
@@ -279,9 +279,9 @@
   "role": "admin",
   "th": 19,
   "exp": 233,
-  "trophies": 950,
+  "trophies": 1007,
   "donations": 125,
-  "received": 127,
+  "received": 192,
   "warPreference": "in",
   "heroes": [
    {
@@ -419,7 +419,7 @@
    },
    {
     "name": "Minion Prince",
-    "level": 99
+    "level": 100
    },
    {
     "name": "Dragon Duke",
@@ -552,7 +552,7 @@
   "role": "admin",
   "th": 19,
   "exp": 199,
-  "trophies": 93,
+  "trophies": 120,
   "donations": 0,
   "received": 0,
   "warPreference": "out",
@@ -1176,7 +1176,7 @@
   "role": "admin",
   "th": 19,
   "exp": 138,
-  "trophies": 514,
+  "trophies": 554,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -1445,13 +1445,13 @@
  {
   "tag": "#GUGQ2U908",
   "name": "제피로스",
-  "clanTag": "#2GRCVJQ2C",
-  "role": "admin",
+  "clanTag": "#2R8G098CP",
+  "role": "member",
   "th": 19,
   "exp": 144,
   "trophies": 709,
   "donations": 0,
-  "received": 941,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -1479,7 +1479,7 @@
     "level": 30
    }
   ],
-  "firstSeen": "2026-12-12T02:22:42.976Z"
+  "firstSeen": "2027-01-01T06:30:16.513Z"
  },
  {
   "tag": "#9J2JQUGP",
@@ -1489,7 +1489,7 @@
   "th": 19,
   "exp": 253,
   "trophies": 841,
-  "donations": 508,
+  "donations": 601,
   "received": 1086,
   "warPreference": "in",
   "heroes": [
@@ -1913,13 +1913,13 @@
  {
   "tag": "#RL8CQRVU",
   "name": "Good luck⭐️",
-  "clanTag": "#2R8G098CP",
-  "role": "admin",
+  "clanTag": "#2GRCVJQ2C",
+  "role": "member",
   "th": 18,
   "exp": 225,
   "trophies": 763,
-  "donations": 533,
-  "received": 136,
+  "donations": 64,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -1947,7 +1947,7 @@
     "level": 25
    }
   ],
-  "firstSeen": "2026-12-31T23:40:14.946Z"
+  "firstSeen": "2027-01-01T06:30:16.513Z"
  },
  {
   "tag": "#9YP9LY00L",
@@ -3008,7 +3008,7 @@
   "clanTag": "#2RVVU0PQR",
   "role": "admin",
   "th": 17,
-  "exp": 170,
+  "exp": 171,
   "trophies": 0,
   "donations": 0,
   "received": 0,

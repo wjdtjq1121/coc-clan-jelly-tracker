@@ -2447,5 +2447,23 @@
   "name": "실력자",
   "clanTag": "#2RVVU0PQR",
   "th": 14
+ },
+ {
+  "type": "move",
+  "at": "2027-01-01T06:30:16.513Z",
+  "tag": "#RL8CQRVU",
+  "name": "Good luck⭐️",
+  "clanTag": "#2GRCVJQ2C",
+  "from": "#2R8G098CP",
+  "th": 18
+ },
+ {
+  "type": "move",
+  "at": "2027-01-01T06:30:16.513Z",
+  "tag": "#GUGQ2U908",
+  "name": "제피로스",
+  "clanTag": "#2R8G098CP",
+  "from": "#2GRCVJQ2C",
+  "th": 19
  }
 ]
