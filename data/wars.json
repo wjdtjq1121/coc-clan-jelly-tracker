@@ -1,8 +1,4 @@
 {
- "#2JL02Y00L": {
-  "state": "private",
-  "last": null
- },
  "#2GRCVJQ2C": {
   "state": "notInWar",
   "last": {
@@ -248,6 +244,10 @@
     }
    ]
   }
+ },
+ "#2JL02Y00L": {
+  "state": "private",
+  "last": null
  },
  "#2JQUQ2CPL": {
   "state": "notInWar",
@@ -983,10 +983,6 @@
    "partial": true
   }
  },
- "#2RVVU0PQR": {
-  "state": "notInWar",
-  "last": null
- },
  "#9JP888QL": {
   "state": "notInWar",
   "last": {
@@ -1328,26 +1324,6 @@
    ]
   }
  },
- "#2G9LQG029": {
-  "state": "notInWar",
-  "last": {
-   "state": "warEnded",
-   "missing": true,
-   "type": "regular",
-   "teamSize": 10,
-   "attacksPerMember": 2,
-   "endTime": "2024-12-09T11:24:56.000Z",
-   "stars": 30,
-   "destruction": 100,
-   "attacksUsed": 16,
-   "opponent": {
-    "tag": "#2LRJPCP2J",
-    "name": "淵澄×川流",
-    "stars": 30,
-    "destruction": 100
-   }
-  }
- },
  "#2R8G098CP": {
   "state": "notInWar",
   "last": {
@@ -1502,6 +1478,30 @@
      "three": 0
     }
    ]
+  }
+ },
+ "#2RVVU0PQR": {
+  "state": "notInWar",
+  "last": null
+ },
+ "#2G9LQG029": {
+  "state": "notInWar",
+  "last": {
+   "state": "warEnded",
+   "missing": true,
+   "type": "regular",
+   "teamSize": 10,
+   "attacksPerMember": 2,
+   "endTime": "2024-12-09T11:24:56.000Z",
+   "stars": 30,
+   "destruction": 100,
+   "attacksUsed": 16,
+   "opponent": {
+    "tag": "#2LRJPCP2J",
+    "name": "淵澄×川流",
+    "stars": 30,
+    "destruction": 100
+   }
   }
  }
 }
