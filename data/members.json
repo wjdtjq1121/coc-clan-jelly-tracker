@@ -1215,7 +1215,7 @@
   "role": "admin",
   "th": 19,
   "exp": 225,
-  "trophies": 656,
+  "trophies": 771,
   "donations": 371,
   "received": 281,
   "warPreference": "in",
@@ -1410,7 +1410,7 @@
   "role": "admin",
   "th": 19,
   "exp": 242,
-  "trophies": 773,
+  "trophies": 804,
   "donations": 233,
   "received": 0,
   "warPreference": "in",
@@ -2381,8 +2381,8 @@
  {
   "tag": "#20U9800YC",
   "name": "온타임피트니스",
-  "clanTag": "#2JQUQ2CPL",
-  "role": "admin",
+  "clanTag": "#2R8G098CP",
+  "role": "member",
   "th": 18,
   "exp": 202,
   "trophies": 732,
@@ -2415,7 +2415,7 @@
     "level": 22
    }
   ],
-  "firstSeen": "2027-01-01T18:10:14.765Z"
+  "firstSeen": "2027-01-01T20:47:08.965Z"
  },
  {
   "tag": "#2PGRLGQUJ",
