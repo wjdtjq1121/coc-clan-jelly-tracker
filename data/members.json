@@ -125,7 +125,7 @@
   "exp": 251,
   "trophies": 0,
   "donations": 180,
-  "received": 277,
+  "received": 307,
   "warPreference": "in",
   "heroes": [
    {
@@ -276,12 +276,12 @@
   "tag": "#2QVRQU0GQ",
   "name": "God bless you⚡️",
   "clanTag": "#2GRCVJQ2C",
-  "role": "admin",
+  "role": "member",
   "th": 19,
   "exp": 233,
   "trophies": 1096,
-  "donations": 180,
-  "received": 256,
+  "donations": 0,
+  "received": 63,
   "warPreference": "in",
   "heroes": [
    {
@@ -748,7 +748,7 @@
   "th": 19,
   "exp": 223,
   "trophies": 0,
-  "donations": 1270,
+  "donations": 1300,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1490,7 +1490,7 @@
   "exp": 253,
   "trophies": 1106,
   "donations": 93,
-  "received": 294,
+  "received": 324,
   "warPreference": "in",
   "heroes": [
    {
@@ -1567,7 +1567,7 @@
   "th": 19,
   "exp": 206,
   "trophies": 0,
-  "donations": 0,
+  "donations": 93,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1679,8 +1679,8 @@
  {
   "tag": "#GUR2GUJ8C",
   "name": "킴바오",
-  "clanTag": "#2G0Q00Y8Y",
-  "role": "member",
+  "clanTag": "#2JQUQ2CPL",
+  "role": "admin",
   "th": 19,
   "exp": 166,
   "trophies": 0,
@@ -1713,7 +1713,7 @@
     "level": 28
    }
   ],
-  "firstSeen": "2027-01-01T11:40:27.533Z"
+  "firstSeen": "2027-01-01T13:30:16.984Z"
  },
  {
   "tag": "#QP80YRR9",
@@ -1917,7 +1917,7 @@
   "role": "admin",
   "th": 18,
   "exp": 225,
-  "trophies": 763,
+  "trophies": 789,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -2070,12 +2070,12 @@
   "tag": "#2L28PLUYQ",
   "name": "Pray for you ⭐️",
   "clanTag": "#2R8G098CP",
-  "role": "admin",
+  "role": "member",
   "th": 18,
   "exp": 176,
   "trophies": 697,
-  "donations": 49,
-  "received": 711,
+  "donations": 0,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -2892,7 +2892,7 @@
   "role": "admin",
   "th": 17,
   "exp": 214,
-  "trophies": 514,
+  "trophies": 524,
   "donations": 161,
   "received": 0,
   "warPreference": "in",
@@ -3321,7 +3321,7 @@
   "role": "admin",
   "th": 15,
   "exp": 195,
-  "trophies": 90,
+  "trophies": 101,
   "donations": 0,
   "received": 0,
   "warPreference": "out",

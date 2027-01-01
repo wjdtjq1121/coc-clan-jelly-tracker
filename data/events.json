@@ -2653,5 +2653,14 @@
   "name": "SIELL",
   "clanTag": "#2RVVU0PQR",
   "th": 17
+ },
+ {
+  "type": "move",
+  "at": "2027-01-01T13:30:16.984Z",
+  "tag": "#GUR2GUJ8C",
+  "name": "킴바오",
+  "clanTag": "#2JQUQ2CPL",
+  "from": "#2G0Q00Y8Y",
+  "th": 19
  }
 ]
