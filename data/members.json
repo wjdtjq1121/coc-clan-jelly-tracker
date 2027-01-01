@@ -276,7 +276,7 @@
   "tag": "#2QVRQU0GQ",
   "name": "God bless you⚡️",
   "clanTag": "#2GRCVJQ2C",
-  "role": "member",
+  "role": "admin",
   "th": 19,
   "exp": 233,
   "trophies": 1096,
@@ -435,7 +435,7 @@
   "role": "admin",
   "th": 19,
   "exp": 252,
-  "trophies": 199,
+  "trophies": 210,
   "donations": 523,
   "received": 0,
   "warPreference": "in",
@@ -669,8 +669,8 @@
   "role": "admin",
   "th": 19,
   "exp": 232,
-  "trophies": 156,
-  "donations": 57,
+  "trophies": 196,
+  "donations": 114,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -981,7 +981,7 @@
   "role": "admin",
   "th": 19,
   "exp": 230,
-  "trophies": 539,
+  "trophies": 709,
   "donations": 831,
   "received": 619,
   "warPreference": "in",
@@ -1255,8 +1255,8 @@
   "th": 19,
   "exp": 234,
   "trophies": 283,
-  "donations": 10,
-  "received": 118,
+  "donations": 70,
+  "received": 137,
   "warPreference": "in",
   "heroes": [
    {
@@ -1761,7 +1761,7 @@
   "role": "admin",
   "th": 19,
   "exp": 270,
-  "trophies": 67,
+  "trophies": 95,
   "donations": 207,
   "received": 0,
   "warPreference": "in",
@@ -2381,13 +2381,13 @@
  {
   "tag": "#20U9800YC",
   "name": "온타임피트니스",
-  "clanTag": "#2R8G098CP",
+  "clanTag": "#2JQUQ2CPL",
   "role": "admin",
   "th": 18,
   "exp": 202,
   "trophies": 732,
-  "donations": 326,
-  "received": 231,
+  "donations": 0,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -2415,7 +2415,7 @@
     "level": 22
    }
   ],
-  "firstSeen": "2026-12-29T23:40:22.966Z"
+  "firstSeen": "2027-01-01T18:10:14.765Z"
  },
  {
   "tag": "#2PGRLGQUJ",
@@ -2502,9 +2502,9 @@
   "role": "admin",
   "th": 18,
   "exp": 241,
-  "trophies": 356,
-  "donations": 178,
-  "received": 297,
+  "trophies": 385,
+  "donations": 197,
+  "received": 414,
   "warPreference": "in",
   "heroes": [
    {
@@ -2517,7 +2517,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 80
+    "level": 81
    },
    {
     "name": "Royal Champion",
@@ -2529,7 +2529,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 22
+    "level": 23
    }
   ],
   "firstSeen": "2026-12-29T17:30:22.181Z"
@@ -2775,7 +2775,7 @@
   "role": "admin",
   "th": 17,
   "exp": 162,
-  "trophies": 159,
+  "trophies": 178,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -2853,7 +2853,7 @@
   "role": "admin",
   "th": 17,
   "exp": 216,
-  "trophies": 275,
+  "trophies": 417,
   "donations": 87,
   "received": 58,
   "warPreference": "out",
