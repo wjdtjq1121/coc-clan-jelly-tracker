@@ -86,7 +86,7 @@
   "exp": 255,
   "trophies": 693,
   "donations": 64,
-  "received": 188,
+  "received": 252,
   "warPreference": "in",
   "heroes": [
    {
@@ -124,8 +124,8 @@
   "th": 19,
   "exp": 251,
   "trophies": 0,
-  "donations": 64,
-  "received": 92,
+  "donations": 116,
+  "received": 277,
   "warPreference": "in",
   "heroes": [
    {
@@ -552,7 +552,7 @@
   "role": "admin",
   "th": 19,
   "exp": 199,
-  "trophies": 120,
+  "trophies": 129,
   "donations": 0,
   "received": 0,
   "warPreference": "out",
@@ -708,7 +708,7 @@
   "role": "admin",
   "th": 19,
   "exp": 224,
-  "trophies": 113,
+  "trophies": 131,
   "donations": 118,
   "received": 2,
   "warPreference": "in",
@@ -748,7 +748,7 @@
   "th": 19,
   "exp": 223,
   "trophies": 0,
-  "donations": 971,
+  "donations": 1228,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1021,8 +1021,8 @@
   "th": 19,
   "exp": 230,
   "trophies": 771,
-  "donations": 212,
-  "received": 192,
+  "donations": 276,
+  "received": 230,
   "warPreference": "in",
   "heroes": [
    {
@@ -1094,8 +1094,8 @@
  {
   "tag": "#R00RC802P",
   "name": "뚱바오",
-  "clanTag": "#2JQUQ2CPL",
-  "role": "admin",
+  "clanTag": "#2G0Q00Y8Y",
+  "role": "member",
   "th": 19,
   "exp": 140,
   "trophies": 0,
@@ -1128,18 +1128,18 @@
     "level": 27
    }
   ],
-  "firstSeen": "2026-12-31T11:05:58.381Z"
+  "firstSeen": "2027-01-01T11:40:27.533Z"
  },
  {
   "tag": "#GYGG2L0GR",
   "name": "런던",
-  "clanTag": "#2G0Q00Y8Y",
+  "clanTag": "#2GRCVJQ2C",
   "role": "member",
   "th": 19,
   "exp": 159,
   "trophies": 149,
   "donations": 0,
-  "received": 0,
+  "received": 93,
   "warPreference": "in",
   "heroes": [
    {
@@ -1167,12 +1167,12 @@
     "level": 29
    }
   ],
-  "firstSeen": "2027-01-01T10:40:19.495Z"
+  "firstSeen": "2027-01-01T11:40:27.533Z"
  },
  {
   "tag": "#R0U29JUUY",
   "name": "런던지원계정",
-  "clanTag": "#2GRCVJQ2C",
+  "clanTag": "#2JQUQ2CPL",
   "role": "member",
   "th": 19,
   "exp": 138,
@@ -1206,7 +1206,7 @@
     "level": 26
    }
   ],
-  "firstSeen": "2027-01-01T09:40:24.988Z"
+  "firstSeen": "2027-01-01T11:40:27.533Z"
  },
  {
   "tag": "#GPV9Q9PVP",
@@ -1488,9 +1488,9 @@
   "role": "member",
   "th": 19,
   "exp": 253,
-  "trophies": 881,
-  "donations": 0,
-  "received": 64,
+  "trophies": 921,
+  "donations": 93,
+  "received": 188,
   "warPreference": "in",
   "heroes": [
    {
@@ -1562,12 +1562,12 @@
  {
   "tag": "#GJY2YY9VJ",
   "name": "찰쓰",
-  "clanTag": "#2GRCVJQ2C",
-  "role": "admin",
+  "clanTag": "#2G0Q00Y8Y",
+  "role": "member",
   "th": 19,
   "exp": 206,
   "trophies": 0,
-  "donations": 0,
+  "donations": 94,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1596,18 +1596,18 @@
     "level": 26
    }
   ],
-  "firstSeen": "2026-12-31T11:05:58.381Z"
+  "firstSeen": "2027-01-01T11:40:27.533Z"
  },
  {
   "tag": "#VRJ2G20V",
   "name": "츠바오",
-  "clanTag": "#2GRCVJQ2C",
-  "role": "coLeader",
+  "clanTag": "#2G0Q00Y8Y",
+  "role": "member",
   "th": 19,
   "exp": 233,
   "trophies": 0,
-  "donations": 575,
-  "received": 0,
+  "donations": 0,
+  "received": 94,
   "warPreference": "in",
   "heroes": [
    {
@@ -1635,7 +1635,7 @@
     "level": 26
    }
   ],
-  "firstSeen": "2026-12-31T11:05:58.381Z"
+  "firstSeen": "2027-01-01T11:40:27.533Z"
  },
  {
   "tag": "#Q8922PC0J",
@@ -1679,12 +1679,12 @@
  {
   "tag": "#GUR2GUJ8C",
   "name": "킴바오",
-  "clanTag": "#2JQUQ2CPL",
-  "role": "coLeader",
+  "clanTag": "#2G0Q00Y8Y",
+  "role": "member",
   "th": 19,
   "exp": 166,
   "trophies": 0,
-  "donations": 30,
+  "donations": 0,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1713,7 +1713,7 @@
     "level": 28
    }
   ],
-  "firstSeen": "2026-12-31T11:05:58.381Z"
+  "firstSeen": "2027-01-01T11:40:27.533Z"
  },
  {
   "tag": "#QP80YRR9",
@@ -1722,7 +1722,7 @@
   "role": "admin",
   "th": 19,
   "exp": 250,
-  "trophies": 1116,
+  "trophies": 1129,
   "donations": 375,
   "received": 320,
   "warPreference": "in",
@@ -2537,13 +2537,13 @@
  {
   "tag": "#R8GQ88UQ9",
   "name": "혼남",
-  "clanTag": "#2G0Q00Y8Y",
+  "clanTag": "#2RVVU0PQR",
   "role": "member",
   "th": 18,
   "exp": 162,
   "trophies": 0,
-  "donations": 40,
-  "received": 357,
+  "donations": 0,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -2571,7 +2571,7 @@
     "level": 15
    }
   ],
-  "firstSeen": "2027-01-01T09:40:24.988Z"
+  "firstSeen": "2027-01-01T11:40:27.533Z"
  },
  {
   "tag": "#8PGU29YR2",
@@ -2698,7 +2698,7 @@
   "th": 18,
   "exp": 163,
   "trophies": 0,
-  "donations": 357,
+  "donations": 476,
   "received": 0,
   "warPreference": "in",
   "heroes": [
