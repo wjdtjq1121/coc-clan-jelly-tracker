@@ -46,8 +46,8 @@
   "th": 19,
   "exp": 237,
   "trophies": 0,
-  "donations": 0,
-  "received": 0,
+  "donations": 60,
+  "received": 90,
   "warPreference": "in",
   "heroes": [
    {
@@ -281,7 +281,7 @@
   "exp": 233,
   "trophies": 1096,
   "donations": 0,
-  "received": 187,
+  "received": 247,
   "warPreference": "in",
   "heroes": [
    {
@@ -1020,7 +1020,7 @@
   "role": "admin",
   "th": 19,
   "exp": 230,
-  "trophies": 771,
+  "trophies": 790,
   "donations": 276,
   "received": 255,
   "warPreference": "in",
@@ -1255,7 +1255,7 @@
   "th": 19,
   "exp": 234,
   "trophies": 310,
-  "donations": 70,
+  "donations": 74,
   "received": 177,
   "warPreference": "in",
   "heroes": [
@@ -1723,7 +1723,7 @@
   "th": 19,
   "exp": 250,
   "trophies": 1146,
-  "donations": 375,
+  "donations": 435,
   "received": 320,
   "warPreference": "in",
   "heroes": [
@@ -1776,7 +1776,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 86
+    "level": 87
    },
    {
     "name": "Royal Champion",
@@ -1919,7 +1919,7 @@
   "exp": 225,
   "trophies": 789,
   "donations": 85,
-  "received": 174,
+  "received": 219,
   "warPreference": "in",
   "heroes": [
    {
@@ -2072,10 +2072,10 @@
   "clanTag": "#2R8G098CP",
   "role": "member",
   "th": 18,
-  "exp": 176,
+  "exp": 177,
   "trophies": 697,
-  "donations": 47,
-  "received": 85,
+  "donations": 92,
+  "received": 170,
   "warPreference": "in",
   "heroes": [
    {
@@ -2386,7 +2386,7 @@
   "th": 18,
   "exp": 202,
   "trophies": 732,
-  "donations": 0,
+  "donations": 85,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -2502,9 +2502,9 @@
   "role": "admin",
   "th": 18,
   "exp": 241,
-  "trophies": 385,
-  "donations": 197,
-  "received": 416,
+  "trophies": 537,
+  "donations": 287,
+  "received": 484,
   "warPreference": "in",
   "heroes": [
    {
@@ -2581,7 +2581,7 @@
   "th": 18,
   "exp": 234,
   "trophies": 0,
-  "donations": 0,
+  "donations": 4,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -2603,7 +2603,7 @@
    },
    {
     "name": "Minion Prince",
-    "level": 90
+    "level": 91
    },
    {
     "name": "Dragon Duke",
@@ -2634,7 +2634,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 76
+    "level": 78
    },
    {
     "name": "Royal Champion",
