@@ -1,11 +1,4 @@
 {
- "#2G0Q00Y8Y": {
-  "state": "ended",
-  "startTime": "2026-12-18T07:00:00.000Z",
-  "endTime": "2026-12-21T07:00:00.000Z",
-  "members": [],
-  "last": null
- },
  "#2JL02Y00L": {
   "state": "ongoing",
   "startTime": "2027-01-01T07:00:00.000Z",
@@ -67,17 +60,103 @@
    ]
   }
  },
- "#9JP888QL": {
+ "#2G0Q00Y8Y": {
   "state": "ended",
-  "startTime": "2026-12-11T07:00:00.000Z",
-  "endTime": "2026-12-14T07:00:00.000Z",
+  "startTime": "2026-12-18T07:00:00.000Z",
+  "endTime": "2026-12-21T07:00:00.000Z",
   "members": [],
   "last": null
+ },
+ "#2GRCVJQ2C": {
+  "state": "ongoing",
+  "startTime": "2027-01-01T07:00:00.000Z",
+  "endTime": "2027-01-04T07:00:00.000Z",
+  "members": [
+   {
+    "tag": "#2PPUPVQJ9",
+    "name": "김형수",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#R0U29JUUY",
+    "name": "런던지원계정",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#CGV0YL22",
+    "name": "Bisu",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#8PQ2C020C",
+    "name": "ＴＲＵＳＴ",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#G82YJC9UR",
+    "name": "남풍",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#9J2JQUGP",
+    "name": "졸렬BoY",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#R282YVGRJ",
+    "name": "또히낭군",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#LQY0R2P88",
+    "name": "RUNVANCE",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#QP80YRR9",
+    "name": "파이리리자몽",
+    "attacks": 4,
+    "limit": 6
+   },
+   {
+    "tag": "#GPV9Q9PVP",
+    "name": "바람",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GYGG2L0GR",
+    "name": "런던",
+    "attacks": 6,
+    "limit": 6
+   }
+  ],
+  "last": {
+   "state": "ended",
+   "startTime": "2026-12-25T07:00:00.000Z",
+   "endTime": "2026-12-28T07:00:00.000Z",
+   "members": []
+  }
  },
  "#2RVVU0PQR": {
   "state": "ended",
   "startTime": "2026-12-04T07:00:00.000Z",
   "endTime": "2026-12-07T07:00:00.000Z",
+  "members": [],
+  "last": null
+ },
+ "#9JP888QL": {
+  "state": "ended",
+  "startTime": "2026-12-11T07:00:00.000Z",
+  "endTime": "2026-12-14T07:00:00.000Z",
   "members": [],
   "last": null
  },
@@ -157,85 +236,6 @@
    {
     "tag": "#290GQU0V2",
     "name": "니니니",
-    "attacks": 6,
-    "limit": 6
-   }
-  ],
-  "last": {
-   "state": "ended",
-   "startTime": "2026-12-25T07:00:00.000Z",
-   "endTime": "2026-12-28T07:00:00.000Z",
-   "members": []
-  }
- },
- "#2GRCVJQ2C": {
-  "state": "ongoing",
-  "startTime": "2027-01-01T07:00:00.000Z",
-  "endTime": "2027-01-04T07:00:00.000Z",
-  "members": [
-   {
-    "tag": "#2PPUPVQJ9",
-    "name": "김형수",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#R0U29JUUY",
-    "name": "런던지원계정",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#CGV0YL22",
-    "name": "Bisu",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#8PQ2C020C",
-    "name": "ＴＲＵＳＴ",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#G82YJC9UR",
-    "name": "남풍",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#9J2JQUGP",
-    "name": "졸렬BoY",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#R282YVGRJ",
-    "name": "또히낭군",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#LQY0R2P88",
-    "name": "RUNVANCE",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#QP80YRR9",
-    "name": "파이리리자몽",
-    "attacks": 4,
-    "limit": 6
-   },
-   {
-    "tag": "#GPV9Q9PVP",
-    "name": "바람",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#GYGG2L0GR",
-    "name": "런던",
     "attacks": 6,
     "limit": 6
    }
