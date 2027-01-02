@@ -2716,5 +2716,14 @@
   "clanTag": "#2JQUQ2CPL",
   "from": "#2GRCVJQ2C",
   "th": 19
+ },
+ {
+  "type": "move",
+  "at": "2027-01-02T10:30:18.131Z",
+  "tag": "#82QQY2UCL",
+  "name": "가시나무새",
+  "clanTag": "#2GRCVJQ2C",
+  "from": "#2JQUQ2CPL",
+  "th": 19
  }
 ]

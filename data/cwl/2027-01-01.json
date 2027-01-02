@@ -46,13 +46,13 @@
      "teamSize": 15,
      "endTime": "2027-01-03T08:28:52.000Z",
      "result": null,
-     "stars": 9,
-     "destruction": 20,
+     "stars": 15,
+     "destruction": 33.333333333333336,
      "opponent": {
       "tag": "#2PQLC0RVL",
       "name": "Thần Long",
-      "stars": 3,
-      "destruction": 6.666666666666667
+      "stars": 6,
+      "destruction": 13.333333333333334
      },
      "members": [
       {
@@ -61,7 +61,7 @@
        "th": 19,
        "pos": 1,
        "attack": null,
-       "defenseStars": 0
+       "defenseStars": 3
       },
       {
        "tag": "#QP80YRR9",
@@ -137,7 +137,12 @@
        "name": "찐찐대장님",
        "th": 19,
        "pos": 10,
-       "attack": null,
+       "attack": {
+        "stars": 3,
+        "destruction": 100,
+        "targetPos": 1,
+        "targetTh": 19
+       },
        "defenseStars": 0
       },
       {
@@ -187,7 +192,12 @@
        "name": "공든탑",
        "th": 19,
        "pos": 17,
-       "attack": null,
+       "attack": {
+        "stars": 3,
+        "destruction": 100,
+        "targetPos": 17,
+        "targetTh": 18
+       },
        "defenseStars": 3
       }
      ]
@@ -377,13 +387,13 @@
      "teamSize": 15,
      "endTime": "2027-01-03T08:11:22.000Z",
      "result": null,
-     "stars": 8,
-     "destruction": 19,
+     "stars": 15,
+     "destruction": 37.93333333333333,
      "opponent": {
       "tag": "#2R88888GY",
       "name": "云梦泽",
-      "stars": 9,
-      "destruction": 20
+      "stars": 12,
+      "destruction": 26.666666666666668
      },
      "members": [
       {
@@ -391,7 +401,12 @@
        "name": "우라공",
        "th": 19,
        "pos": 1,
-       "attack": null,
+       "attack": {
+        "stars": 3,
+        "destruction": 100,
+        "targetPos": 1,
+        "targetTh": 19
+       },
        "defenseStars": 3
       },
       {
@@ -399,7 +414,12 @@
        "name": "니니니",
        "th": 19,
        "pos": 2,
-       "attack": null,
+       "attack": {
+        "stars": 3,
+        "destruction": 100,
+        "targetPos": 2,
+        "targetTh": 19
+       },
        "defenseStars": 0
       },
       {
@@ -423,7 +443,12 @@
        "name": "은지최고",
        "th": 19,
        "pos": 6,
-       "attack": null,
+       "attack": {
+        "stars": 1,
+        "destruction": 84,
+        "targetPos": 5,
+        "targetTh": 19
+       },
        "defenseStars": 0
       },
       {
@@ -490,7 +515,7 @@
        "th": 19,
        "pos": 13,
        "attack": null,
-       "defenseStars": 0
+       "defenseStars": 3
       },
       {
        "tag": "#PLQ9008LP",
@@ -708,8 +733,8 @@
      "teamSize": 15,
      "endTime": "2027-01-03T08:09:05.000Z",
      "result": null,
-     "stars": 8,
-     "destruction": 19.533333333333335,
+     "stars": 11,
+     "destruction": 26.2,
      "opponent": {
       "tag": "#902022PG",
       "name": "devil45",
@@ -825,7 +850,12 @@
        "name": "공든탑v2",
        "th": 19,
        "pos": 12,
-       "attack": null,
+       "attack": {
+        "stars": 3,
+        "destruction": 100,
+        "targetPos": 13,
+        "targetTh": 19
+       },
        "defenseStars": 0
       },
       {
@@ -1039,13 +1069,13 @@
      "teamSize": 30,
      "endTime": "2027-01-03T08:54:13.000Z",
      "result": null,
-     "stars": 2,
-     "destruction": 3.1333333333333333,
+     "stars": 5,
+     "destruction": 6.466666666666667,
      "opponent": {
       "tag": "#2CUU2L88P",
       "name": "Red Zone 4",
-      "stars": 6,
-      "destruction": 6.666666666666667
+      "stars": 9,
+      "destruction": 10
      },
      "members": [
       {
@@ -1126,7 +1156,7 @@
        "th": 18,
        "pos": 10,
        "attack": null,
-       "defenseStars": 0
+       "defenseStars": 3
       },
       {
        "tag": "#8PGU29YR2",
@@ -1149,7 +1179,12 @@
        "name": "Alexio",
        "th": 19,
        "pos": 13,
-       "attack": null,
+       "attack": {
+        "stars": 3,
+        "destruction": 100,
+        "targetPos": 13,
+        "targetTh": 18
+       },
        "defenseStars": 0
       },
       {
@@ -1556,5 +1591,5 @@
    ]
   }
  },
- "updatedAt": "2027-01-02T09:33:04.020Z"
+ "updatedAt": "2027-01-02T10:30:18.131Z"
 }
