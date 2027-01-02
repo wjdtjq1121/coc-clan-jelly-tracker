@@ -435,7 +435,7 @@
   "role": "admin",
   "th": 19,
   "exp": 252,
-  "trophies": 210,
+  "trophies": 218,
   "donations": 523,
   "received": 0,
   "warPreference": "in",
@@ -513,7 +513,7 @@
   "role": "admin",
   "th": 19,
   "exp": 224,
-  "trophies": 80,
+  "trophies": 120,
   "donations": 90,
   "received": 0,
   "warPreference": "in",
@@ -1060,7 +1060,7 @@
   "th": 19,
   "exp": 229,
   "trophies": 0,
-  "donations": 195,
+  "donations": 247,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1136,10 +1136,10 @@
   "clanTag": "#2GRCVJQ2C",
   "role": "coLeader",
   "th": 19,
-  "exp": 159,
+  "exp": 160,
   "trophies": 189,
   "donations": 0,
-  "received": 93,
+  "received": 187,
   "warPreference": "in",
   "heroes": [
    {
@@ -1148,7 +1148,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 99
+    "level": 100
    },
    {
     "name": "Grand Warden",
@@ -1256,7 +1256,7 @@
   "exp": 234,
   "trophies": 310,
   "donations": 70,
-  "received": 137,
+  "received": 177,
   "warPreference": "in",
   "heroes": [
    {
@@ -1294,7 +1294,7 @@
   "th": 19,
   "exp": 215,
   "trophies": 134,
-  "donations": 0,
+  "donations": 43,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1332,9 +1332,9 @@
   "role": "admin",
   "th": 19,
   "exp": 223,
-  "trophies": 500,
+  "trophies": 527,
   "donations": 152,
-  "received": 641,
+  "received": 705,
   "warPreference": "in",
   "heroes": [
    {
@@ -1372,7 +1372,7 @@
   "th": 19,
   "exp": 252,
   "trophies": 729,
-  "donations": 218,
+  "donations": 282,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1489,7 +1489,7 @@
   "th": 19,
   "exp": 253,
   "trophies": 1106,
-  "donations": 400,
+  "donations": 494,
   "received": 324,
   "warPreference": "in",
   "heroes": [
@@ -2504,7 +2504,7 @@
   "exp": 241,
   "trophies": 385,
   "donations": 197,
-  "received": 414,
+  "received": 416,
   "warPreference": "in",
   "heroes": [
    {
@@ -2775,7 +2775,7 @@
   "role": "admin",
   "th": 17,
   "exp": 162,
-  "trophies": 178,
+  "trophies": 254,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -2794,7 +2794,7 @@
    },
    {
     "name": "Royal Champion",
-    "level": 48
+    "level": 49
    },
    {
     "name": "Minion Prince",
@@ -2815,7 +2815,7 @@
   "th": 17,
   "exp": 192,
   "trophies": 0,
-  "donations": 0,
+  "donations": 30,
   "received": 0,
   "warPreference": "out",
   "heroes": [
@@ -3284,7 +3284,7 @@
   "exp": 176,
   "trophies": 514,
   "donations": 0,
-  "received": 0,
+  "received": 83,
   "warPreference": "in",
   "heroes": [
    {
