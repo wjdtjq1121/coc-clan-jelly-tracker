@@ -110,6 +110,64 @@
    "members": []
   }
  },
+ "#2RVVU0PQR": {
+  "state": "ended",
+  "startTime": "2026-12-04T07:00:00.000Z",
+  "endTime": "2026-12-07T07:00:00.000Z",
+  "members": [],
+  "last": null
+ },
+ "#9JP888QL": {
+  "state": "ended",
+  "startTime": "2026-12-11T07:00:00.000Z",
+  "endTime": "2026-12-14T07:00:00.000Z",
+  "members": [],
+  "last": null
+ },
+ "#2R8G098CP": {
+  "state": "ongoing",
+  "startTime": "2027-01-01T07:00:00.000Z",
+  "endTime": "2027-01-04T07:00:00.000Z",
+  "members": [
+   {
+    "tag": "#Q8922PC0J",
+    "name": "츤데레 아재",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#QJYLLR9QC",
+    "name": "마파두부",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#VRQ88VV2",
+    "name": "피순대",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#9YP9LY00L",
+    "name": "jason",
+    "attacks": 2,
+    "limit": 6
+   }
+  ],
+  "last": {
+   "state": "ended",
+   "startTime": "2026-12-25T07:00:00.000Z",
+   "endTime": "2026-12-28T07:00:00.000Z",
+   "members": []
+  }
+ },
+ "#2G9LQG029": {
+  "state": "ended",
+  "startTime": "2026-12-25T07:00:00.000Z",
+  "endTime": "2026-12-28T07:00:00.000Z",
+  "members": [],
+  "last": null
+ },
  "#2GRCVJQ2C": {
   "state": "ongoing",
   "startTime": "2027-01-01T07:00:00.000Z",
@@ -176,63 +234,5 @@
    "endTime": "2026-12-28T07:00:00.000Z",
    "members": []
   }
- },
- "#2RVVU0PQR": {
-  "state": "ended",
-  "startTime": "2026-12-04T07:00:00.000Z",
-  "endTime": "2026-12-07T07:00:00.000Z",
-  "members": [],
-  "last": null
- },
- "#9JP888QL": {
-  "state": "ended",
-  "startTime": "2026-12-11T07:00:00.000Z",
-  "endTime": "2026-12-14T07:00:00.000Z",
-  "members": [],
-  "last": null
- },
- "#2R8G098CP": {
-  "state": "ongoing",
-  "startTime": "2027-01-01T07:00:00.000Z",
-  "endTime": "2027-01-04T07:00:00.000Z",
-  "members": [
-   {
-    "tag": "#Q8922PC0J",
-    "name": "츤데레 아재",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#QJYLLR9QC",
-    "name": "마파두부",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#VRQ88VV2",
-    "name": "피순대",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#9YP9LY00L",
-    "name": "jason",
-    "attacks": 2,
-    "limit": 6
-   }
-  ],
-  "last": {
-   "state": "ended",
-   "startTime": "2026-12-25T07:00:00.000Z",
-   "endTime": "2026-12-28T07:00:00.000Z",
-   "members": []
-  }
- },
- "#2G9LQG029": {
-  "state": "ended",
-  "startTime": "2026-12-25T07:00:00.000Z",
-  "endTime": "2026-12-28T07:00:00.000Z",
-  "members": [],
-  "last": null
  }
 }

@@ -200,7 +200,7 @@
   "clanTag": "#2RVVU0PQR",
   "role": "admin",
   "th": 19,
-  "exp": 227,
+  "exp": 228,
   "trophies": 370,
   "donations": 0,
   "received": 0,
@@ -228,7 +228,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 23
+    "level": 24
    }
   ],
   "firstSeen": "2026-12-31T03:15:54.259Z"
@@ -240,7 +240,7 @@
   "role": "admin",
   "th": 19,
   "exp": 218,
-  "trophies": 140,
+  "trophies": 169,
   "donations": 0,
   "received": 94,
   "warPreference": "in",
@@ -357,7 +357,7 @@
   "role": "admin",
   "th": 19,
   "exp": 244,
-  "trophies": 501,
+  "trophies": 530,
   "donations": 180,
   "received": 0,
   "warPreference": "in",
@@ -903,7 +903,7 @@
   "role": "admin",
   "th": 19,
   "exp": 221,
-  "trophies": 642,
+  "trophies": 652,
   "donations": 148,
   "received": 76,
   "warPreference": "in",
@@ -2307,7 +2307,7 @@
   "role": "admin",
   "th": 18,
   "exp": 201,
-  "trophies": 253,
+  "trophies": 282,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -2326,7 +2326,7 @@
    },
    {
     "name": "Royal Champion",
-    "level": 51
+    "level": 52
    },
    {
     "name": "Minion Prince",
@@ -2357,7 +2357,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 100
+    "level": 101
    },
    {
     "name": "Grand Warden",
@@ -2775,7 +2775,7 @@
   "role": "admin",
   "th": 17,
   "exp": 162,
-  "trophies": 254,
+  "trophies": 317,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -3141,7 +3141,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 67
+    "level": 68
    },
    {
     "name": "Royal Champion",
