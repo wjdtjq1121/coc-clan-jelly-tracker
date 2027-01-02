@@ -514,7 +514,7 @@
   "th": 19,
   "exp": 224,
   "trophies": 160,
-  "donations": 90,
+  "donations": 156,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -641,7 +641,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 95
+    "level": 96
    },
    {
     "name": "Grand Warden",
@@ -3284,7 +3284,7 @@
   "exp": 176,
   "trophies": 514,
   "donations": 0,
-  "received": 83,
+  "received": 149,
   "warPreference": "in",
   "heroes": [
    {

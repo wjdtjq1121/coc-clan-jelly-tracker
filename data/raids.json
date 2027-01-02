@@ -1,52 +1,63 @@
 {
- "#2G0Q00Y8Y": {
-  "state": "ended",
-  "startTime": "2026-12-18T07:00:00.000Z",
-  "endTime": "2026-12-21T07:00:00.000Z",
-  "members": [],
-  "last": null
- },
- "#2JQUQ2CPL": {
+ "#2JL02Y00L": {
   "state": "ongoing",
   "startTime": "2027-01-01T07:00:00.000Z",
   "endTime": "2027-01-04T07:00:00.000Z",
-  "members": [
-   {
-    "tag": "#20U9800YC",
-    "name": "온타임피트니스",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#UG9R2098",
-    "name": "은지최고",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#GYLPLCC9",
-    "name": "bins",
-    "attacks": 2,
-    "limit": 6
-   },
-   {
-    "tag": "#L290QYR2Q",
-    "name": "우라공",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#290GQU0V2",
-    "name": "니니니",
-    "attacks": 6,
-    "limit": 6
-   }
-  ],
+  "members": [],
   "last": {
    "state": "ended",
    "startTime": "2026-12-25T07:00:00.000Z",
    "endTime": "2026-12-28T07:00:00.000Z",
-   "members": []
+   "members": [
+    {
+     "tag": "#2GPVGJ8GQ",
+     "name": "ミ GYOSU 彡",
+     "attacks": 6,
+     "limit": 6
+    },
+    {
+     "tag": "#80Y2G0C09",
+     "name": "ミ DEALS 彡",
+     "attacks": 6,
+     "limit": 6
+    },
+    {
+     "tag": "#L9U80VVQ",
+     "name": "ミ SANTA 彡",
+     "attacks": 6,
+     "limit": 6
+    },
+    {
+     "tag": "#LPUVG8UCQ",
+     "name": "ミ PURGE 彡",
+     "attacks": 6,
+     "limit": 6
+    },
+    {
+     "tag": "#9PCCCGVQY",
+     "name": "ミ BLACK 彡",
+     "attacks": 6,
+     "limit": 6
+    },
+    {
+     "tag": "#Q98GQYYYC",
+     "name": "ミ JUDGE 彡",
+     "attacks": 6,
+     "limit": 6
+    },
+    {
+     "tag": "#R8Y29YYJU",
+     "name": "ミ DEPOT 彡",
+     "attacks": 6,
+     "limit": 6
+    },
+    {
+     "tag": "#LVQGUYGCP",
+     "name": "ミ RULER 彡",
+     "attacks": 6,
+     "limit": 6
+    }
+   ]
   }
  },
  "#2GRCVJQ2C": {
@@ -134,71 +145,17 @@
    "members": []
   }
  },
- "#2JL02Y00L": {
-  "state": "ongoing",
-  "startTime": "2027-01-01T07:00:00.000Z",
-  "endTime": "2027-01-04T07:00:00.000Z",
-  "members": [],
-  "last": {
-   "state": "ended",
-   "startTime": "2026-12-25T07:00:00.000Z",
-   "endTime": "2026-12-28T07:00:00.000Z",
-   "members": [
-    {
-     "tag": "#2GPVGJ8GQ",
-     "name": "ミ GYOSU 彡",
-     "attacks": 6,
-     "limit": 6
-    },
-    {
-     "tag": "#80Y2G0C09",
-     "name": "ミ DEALS 彡",
-     "attacks": 6,
-     "limit": 6
-    },
-    {
-     "tag": "#L9U80VVQ",
-     "name": "ミ SANTA 彡",
-     "attacks": 6,
-     "limit": 6
-    },
-    {
-     "tag": "#LPUVG8UCQ",
-     "name": "ミ PURGE 彡",
-     "attacks": 6,
-     "limit": 6
-    },
-    {
-     "tag": "#9PCCCGVQY",
-     "name": "ミ BLACK 彡",
-     "attacks": 6,
-     "limit": 6
-    },
-    {
-     "tag": "#Q98GQYYYC",
-     "name": "ミ JUDGE 彡",
-     "attacks": 6,
-     "limit": 6
-    },
-    {
-     "tag": "#R8Y29YYJU",
-     "name": "ミ DEPOT 彡",
-     "attacks": 6,
-     "limit": 6
-    },
-    {
-     "tag": "#LVQGUYGCP",
-     "name": "ミ RULER 彡",
-     "attacks": 6,
-     "limit": 6
-    }
-   ]
-  }
- },
- "#2RVVU0PQR": {
+ "#2G0Q00Y8Y": {
   "state": "ended",
-  "startTime": "2026-12-04T07:00:00.000Z",
-  "endTime": "2026-12-07T07:00:00.000Z",
+  "startTime": "2026-12-18T07:00:00.000Z",
+  "endTime": "2026-12-21T07:00:00.000Z",
+  "members": [],
+  "last": null
+ },
+ "#9JP888QL": {
+  "state": "ended",
+  "startTime": "2026-12-11T07:00:00.000Z",
+  "endTime": "2026-12-14T07:00:00.000Z",
   "members": [],
   "last": null
  },
@@ -239,12 +196,55 @@
    "members": []
   }
  },
- "#9JP888QL": {
+ "#2RVVU0PQR": {
   "state": "ended",
-  "startTime": "2026-12-11T07:00:00.000Z",
-  "endTime": "2026-12-14T07:00:00.000Z",
+  "startTime": "2026-12-04T07:00:00.000Z",
+  "endTime": "2026-12-07T07:00:00.000Z",
   "members": [],
   "last": null
+ },
+ "#2JQUQ2CPL": {
+  "state": "ongoing",
+  "startTime": "2027-01-01T07:00:00.000Z",
+  "endTime": "2027-01-04T07:00:00.000Z",
+  "members": [
+   {
+    "tag": "#20U9800YC",
+    "name": "온타임피트니스",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#UG9R2098",
+    "name": "은지최고",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GYLPLCC9",
+    "name": "bins",
+    "attacks": 2,
+    "limit": 6
+   },
+   {
+    "tag": "#L290QYR2Q",
+    "name": "우라공",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#290GQU0V2",
+    "name": "니니니",
+    "attacks": 6,
+    "limit": 6
+   }
+  ],
+  "last": {
+   "state": "ended",
+   "startTime": "2026-12-25T07:00:00.000Z",
+   "endTime": "2026-12-28T07:00:00.000Z",
+   "members": []
+  }
  },
  "#2G9LQG029": {
   "state": "ended",
