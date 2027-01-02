@@ -46,8 +46,8 @@
      "teamSize": 15,
      "endTime": "2027-01-03T08:28:52.000Z",
      "result": null,
-     "stars": 3,
-     "destruction": 6.666666666666667,
+     "stars": 9,
+     "destruction": 20,
      "opponent": {
       "tag": "#2PQLC0RVL",
       "name": "Thần Long",
@@ -145,7 +145,12 @@
        "name": "Bisu",
        "th": 19,
        "pos": 11,
-       "attack": null,
+       "attack": {
+        "stars": 3,
+        "destruction": 100,
+        "targetPos": 12,
+        "targetTh": 19
+       },
        "defenseStars": 0
       },
       {
@@ -153,7 +158,12 @@
        "name": "가시나무새",
        "th": 19,
        "pos": 12,
-       "attack": null,
+       "attack": {
+        "stars": 3,
+        "destruction": 100,
+        "targetPos": 13,
+        "targetTh": 19
+       },
        "defenseStars": 0
       },
       {
@@ -367,8 +377,8 @@
      "teamSize": 15,
      "endTime": "2027-01-03T08:11:22.000Z",
      "result": null,
-     "stars": 5,
-     "destruction": 12.333333333333334,
+     "stars": 8,
+     "destruction": 19,
      "opponent": {
       "tag": "#2R88888GY",
       "name": "云梦泽",
@@ -487,7 +497,12 @@
        "name": "가시나무새2",
        "th": 19,
        "pos": 15,
-       "attack": null,
+       "attack": {
+        "stars": 3,
+        "destruction": 100,
+        "targetPos": 9,
+        "targetTh": 19
+       },
        "defenseStars": 0
       },
       {
@@ -698,8 +713,8 @@
      "opponent": {
       "tag": "#902022PG",
       "name": "devil45",
-      "stars": 6,
-      "destruction": 13.333333333333334
+      "stars": 9,
+      "destruction": 20
      },
      "members": [
       {
@@ -835,7 +850,7 @@
        "th": 19,
        "pos": 17,
        "attack": null,
-       "defenseStars": 0
+       "defenseStars": 3
       }
      ]
     },
@@ -1024,13 +1039,13 @@
      "teamSize": 30,
      "endTime": "2027-01-03T08:54:13.000Z",
      "result": null,
-     "stars": 0,
-     "destruction": 0,
+     "stars": 2,
+     "destruction": 3.1333333333333333,
      "opponent": {
       "tag": "#2CUU2L88P",
       "name": "Red Zone 4",
-      "stars": 0,
-      "destruction": 0
+      "stars": 6,
+      "destruction": 6.666666666666667
      },
      "members": [
       {
@@ -1063,7 +1078,7 @@
        "th": 19,
        "pos": 4,
        "attack": null,
-       "defenseStars": 0
+       "defenseStars": 3
       },
       {
        "tag": "#9UVR9U2GJ",
@@ -1175,7 +1190,7 @@
        "th": 17,
        "pos": 18,
        "attack": null,
-       "defenseStars": 0
+       "defenseStars": 3
       },
       {
        "tag": "#GYPV2PLU8",
@@ -1246,7 +1261,12 @@
        "name": "토고",
        "th": 16,
        "pos": 28,
-       "attack": null,
+       "attack": {
+        "stars": 2,
+        "destruction": 94,
+        "targetPos": 27,
+        "targetTh": 16
+       },
        "defenseStars": 0
       },
       {
@@ -1536,5 +1556,5 @@
    ]
   }
  },
- "updatedAt": "2027-01-02T08:59:03.822Z"
+ "updatedAt": "2027-01-02T09:33:04.020Z"
 }

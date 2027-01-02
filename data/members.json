@@ -743,13 +743,13 @@
  {
   "tag": "#82QQY2UCL",
   "name": "가시나무새",
-  "clanTag": "#2GRCVJQ2C",
-  "role": "admin",
+  "clanTag": "#2JQUQ2CPL",
+  "role": "member",
   "th": 19,
   "exp": 223,
   "trophies": 0,
-  "donations": 1300,
-  "received": 188,
+  "donations": 0,
+  "received": 92,
   "warPreference": "in",
   "heroes": [
    {
@@ -777,7 +777,7 @@
     "level": 30
    }
   ],
-  "firstSeen": "2026-12-30T10:40:21.543Z"
+  "firstSeen": "2027-01-02T09:33:04.020Z"
  },
  {
   "tag": "#PLQ9008LP",
@@ -1372,7 +1372,7 @@
   "th": 19,
   "exp": 252,
   "trophies": 751,
-  "donations": 287,
+  "donations": 379,
   "received": 0,
   "warPreference": "in",
   "heroes": [

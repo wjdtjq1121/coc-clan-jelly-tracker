@@ -60,6 +60,13 @@
    ]
   }
  },
+ "#2G0Q00Y8Y": {
+  "state": "ended",
+  "startTime": "2026-12-18T07:00:00.000Z",
+  "endTime": "2026-12-21T07:00:00.000Z",
+  "members": [],
+  "last": null
+ },
  "#2GRCVJQ2C": {
   "state": "ongoing",
   "startTime": "2027-01-01T07:00:00.000Z",
@@ -132,6 +139,12 @@
     "limit": 6
    },
    {
+    "tag": "#GRPCV0JVL",
+    "name": "공든탑",
+    "attacks": 2,
+    "limit": 5
+   },
+   {
     "tag": "#GYGG2L0GR",
     "name": "런던",
     "attacks": 6,
@@ -145,17 +158,66 @@
    "members": []
   }
  },
- "#2G0Q00Y8Y": {
-  "state": "ended",
-  "startTime": "2026-12-18T07:00:00.000Z",
-  "endTime": "2026-12-21T07:00:00.000Z",
-  "members": [],
-  "last": null
- },
  "#9JP888QL": {
   "state": "ended",
   "startTime": "2026-12-11T07:00:00.000Z",
   "endTime": "2026-12-14T07:00:00.000Z",
+  "members": [],
+  "last": null
+ },
+ "#2JQUQ2CPL": {
+  "state": "ongoing",
+  "startTime": "2027-01-01T07:00:00.000Z",
+  "endTime": "2027-01-04T07:00:00.000Z",
+  "members": [
+   {
+    "tag": "#20U9800YC",
+    "name": "온타임피트니스",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#UG9R2098",
+    "name": "은지최고",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#GYLPLCC9",
+    "name": "bins",
+    "attacks": 2,
+    "limit": 6
+   },
+   {
+    "tag": "#82QQY2UCL",
+    "name": "가시나무새",
+    "attacks": 3,
+    "limit": 6
+   },
+   {
+    "tag": "#L290QYR2Q",
+    "name": "우라공",
+    "attacks": 6,
+    "limit": 6
+   },
+   {
+    "tag": "#290GQU0V2",
+    "name": "니니니",
+    "attacks": 6,
+    "limit": 6
+   }
+  ],
+  "last": {
+   "state": "ended",
+   "startTime": "2026-12-25T07:00:00.000Z",
+   "endTime": "2026-12-28T07:00:00.000Z",
+   "members": []
+  }
+ },
+ "#2RVVU0PQR": {
+  "state": "ended",
+  "startTime": "2026-12-04T07:00:00.000Z",
+  "endTime": "2026-12-07T07:00:00.000Z",
   "members": [],
   "last": null
  },
@@ -185,56 +247,6 @@
    {
     "tag": "#9YP9LY00L",
     "name": "jason",
-    "attacks": 6,
-    "limit": 6
-   }
-  ],
-  "last": {
-   "state": "ended",
-   "startTime": "2026-12-25T07:00:00.000Z",
-   "endTime": "2026-12-28T07:00:00.000Z",
-   "members": []
-  }
- },
- "#2RVVU0PQR": {
-  "state": "ended",
-  "startTime": "2026-12-04T07:00:00.000Z",
-  "endTime": "2026-12-07T07:00:00.000Z",
-  "members": [],
-  "last": null
- },
- "#2JQUQ2CPL": {
-  "state": "ongoing",
-  "startTime": "2027-01-01T07:00:00.000Z",
-  "endTime": "2027-01-04T07:00:00.000Z",
-  "members": [
-   {
-    "tag": "#20U9800YC",
-    "name": "온타임피트니스",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#UG9R2098",
-    "name": "은지최고",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#GYLPLCC9",
-    "name": "bins",
-    "attacks": 2,
-    "limit": 6
-   },
-   {
-    "tag": "#L290QYR2Q",
-    "name": "우라공",
-    "attacks": 6,
-    "limit": 6
-   },
-   {
-    "tag": "#290GQU0V2",
-    "name": "니니니",
     "attacks": 6,
     "limit": 6
    }
