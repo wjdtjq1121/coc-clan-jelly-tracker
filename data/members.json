@@ -7,7 +7,7 @@
   "th": 19,
   "exp": 242,
   "trophies": 0,
-  "donations": 0,
+  "donations": 60,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -201,7 +201,7 @@
   "role": "admin",
   "th": 19,
   "exp": 228,
-  "trophies": 370,
+  "trophies": 389,
   "donations": 0,
   "received": 0,
   "warPreference": "in",
@@ -242,7 +242,7 @@
   "exp": 218,
   "trophies": 169,
   "donations": 0,
-  "received": 154,
+  "received": 184,
   "warPreference": "in",
   "heroes": [
    {
@@ -275,13 +275,13 @@
  {
   "tag": "#2QVRQU0GQ",
   "name": "God bless you⚡️",
-  "clanTag": "#2GRCVJQ2C",
-  "role": "admin",
+  "clanTag": "#2G0Q00Y8Y",
+  "role": "member",
   "th": 19,
   "exp": 233,
   "trophies": 1096,
   "donations": 0,
-  "received": 247,
+  "received": 64,
   "warPreference": "in",
   "heroes": [
    {
@@ -309,7 +309,7 @@
     "level": 30
    }
   ],
-  "firstSeen": "2026-12-31T23:40:14.946Z"
+  "firstSeen": "2027-01-02T08:50:18.261Z"
  },
  {
   "tag": "#G8LGR2YCJ",
@@ -552,8 +552,8 @@
   "role": "admin",
   "th": 19,
   "exp": 199,
-  "trophies": 182,
-  "donations": 55,
+  "trophies": 446,
+  "donations": 119,
   "received": 0,
   "warPreference": "out",
   "heroes": [
@@ -669,7 +669,7 @@
   "role": "admin",
   "th": 19,
   "exp": 232,
-  "trophies": 196,
+  "trophies": 219,
   "donations": 114,
   "received": 0,
   "warPreference": "in",
@@ -905,7 +905,7 @@
   "exp": 221,
   "trophies": 652,
   "donations": 148,
-  "received": 76,
+  "received": 203,
   "warPreference": "in",
   "heroes": [
    {
@@ -1021,8 +1021,8 @@
   "th": 19,
   "exp": 230,
   "trophies": 790,
-  "donations": 276,
-  "received": 310,
+  "donations": 279,
+  "received": 315,
   "warPreference": "in",
   "heroes": [
    {
@@ -1371,8 +1371,8 @@
   "role": "admin",
   "th": 19,
   "exp": 252,
-  "trophies": 742,
-  "donations": 282,
+  "trophies": 751,
+  "donations": 287,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1645,7 +1645,7 @@
   "th": 19,
   "exp": 238,
   "trophies": 0,
-  "donations": 191,
+  "donations": 231,
   "received": 0,
   "warPreference": "in",
   "heroes": [
@@ -1913,13 +1913,13 @@
  {
   "tag": "#RL8CQRVU",
   "name": "Good luck⭐️",
-  "clanTag": "#2R8G098CP",
-  "role": "admin",
+  "clanTag": "#2G0Q00Y8Y",
+  "role": "member",
   "th": 18,
   "exp": 225,
   "trophies": 789,
-  "donations": 85,
-  "received": 219,
+  "donations": 0,
+  "received": 47,
   "warPreference": "in",
   "heroes": [
    {
@@ -1947,7 +1947,7 @@
     "level": 25
    }
   ],
-  "firstSeen": "2027-01-01T06:44:45.372Z"
+  "firstSeen": "2027-01-02T08:50:18.261Z"
  },
  {
   "tag": "#9YP9LY00L",
@@ -1956,7 +1956,7 @@
   "role": "admin",
   "th": 18,
   "exp": 231,
-  "trophies": 564,
+  "trophies": 644,
   "donations": 32,
   "received": 0,
   "warPreference": "in",
@@ -2069,13 +2069,13 @@
  {
   "tag": "#2L28PLUYQ",
   "name": "Pray for you ⭐️",
-  "clanTag": "#2R8G098CP",
+  "clanTag": "#2G0Q00Y8Y",
   "role": "member",
   "th": 18,
   "exp": 177,
   "trophies": 723,
-  "donations": 92,
-  "received": 170,
+  "donations": 111,
+  "received": 0,
   "warPreference": "in",
   "heroes": [
    {
@@ -2103,7 +2103,7 @@
     "level": 25
    }
   ],
-  "firstSeen": "2026-12-31T23:40:14.946Z"
+  "firstSeen": "2027-01-02T08:50:18.261Z"
  },
  {
   "tag": "#8PQ2C020C",
@@ -2236,7 +2236,7 @@
   "heroes": [
    {
     "name": "Barbarian King",
-    "level": 96
+    "level": 97
    },
    {
     "name": "Archer Queen",
